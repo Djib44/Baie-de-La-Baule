@@ -1,8 +1,8 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-11-28T18:33:09.103289+01:00",
-  "coverage_start": "2026-11-28",
-  "coverage_end": "2027-02-26",
+  "updated": "2026-11-29T00:41:08.193315+01:00",
+  "coverage_start": "2026-11-29",
+  "coverage_end": "2027-02-27",
   "sources": [
     {
       "name": "Pornichet Tourisme",
@@ -32,60 +32,10 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 41
+      "count": 28
     }
   ],
   "events": [
-    {
-      "title": "Animations et défilé de tracteurs illuminés",
-      "place": "Assérac",
-      "date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "date_label": "28/11/2026",
-      "url": "https://www.labaule-guerande.com/offres/animations-et-defile-de-tracteurs-illumines-asserac-fr-6892033/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Concours de belote",
-      "place": "Camoël",
-      "date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "date_label": "28/11/2026",
-      "url": "https://www.labaule-guerande.com/offres/concours-de-belote-camoel-fr-6835086/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Fest-Noz",
-      "place": "Férel",
-      "date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "date_label": "28/11/2026",
-      "url": "https://www.labaule-guerande.com/offres/fest-noz-ferel-fr-6323960/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Jeux vidéo - Tournoi Moving out",
-      "place": "Guérande",
-      "date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "date_label": "28/11/2026",
-      "url": "https://www.labaule-guerande.com/offres/jeux-video-tournoi-moving-out-guerande-fr-6785769/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Marché de Noël de l'association Mirabelle",
-      "place": "Guérande",
-      "date": "2026-11-27",
-      "end_date": "2026-11-28",
-      "date_label": "Du 27/11/2026 au 28/11/2026",
-      "url": "https://www.labaule-guerande.com/offres/marche-de-noel-de-lassociation-mirabelle-guerande-fr-6912366/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
     {
       "title": "Ouvrons les livres avec les Bébés - à La Madeleine",
       "place": "Guérande",
@@ -117,32 +67,12 @@
       "source_key": "tourism"
     },
     {
-      "title": "Brière en Jeu - Festival international de jeu",
-      "place": "Herbignac",
-      "date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "date_label": "28/11/2026",
-      "url": "https://www.labaule-guerande.com/offres/briere-en-jeu-festival-international-de-jeu-herbignac-fr-6075593/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Jeu de piste numérique Baludik - Herbignac",
       "place": "Herbignac",
       "date": "2026-01-01",
       "end_date": "2026-12-31",
       "date_label": "Du 01/01/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/jeu-de-piste-numerique-baludik-herbignac-herbignac-fr-6030066/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Carmen - ballet Julien Lestel",
-      "place": "La Baule-Escoublac",
-      "date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "date_label": "28/11/2026",
-      "url": "https://www.labaule-guerande.com/offres/carmen-ballet-julien-lestel-la-baule-escoublac-fr-6786968/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -187,16 +117,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Vente du 28 Novembre 2026",
-      "place": "La Baule-Escoublac",
-      "date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "date_label": "28/11/2026",
-      "url": "https://www.labaule-guerande.com/offres/vente-du-28-novembre-2026-la-baule-escoublac-fr-6911373/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Après-midi : Club lecture",
       "place": "La Turballe",
       "date": "2026-09-09",
@@ -233,16 +153,6 @@
       "end_date": "2026-12-04",
       "date_label": "Du 24/11/2026 au 04/12/2026",
       "url": "https://www.labaule-guerande.com/offres/collecte-de-jeux-et-jouets-la-turballe-fr-6783578/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Exposition de Novembre : Michel MOREAU",
-      "place": "La Turballe",
-      "date": "2026-11-03",
-      "end_date": "2026-11-28",
-      "date_label": "Du 03/11/2026 au 28/11/2026",
-      "url": "https://www.labaule-guerande.com/offres/exposition-de-novembre-michel-moreau-la-turballe-fr-6759151/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -297,12 +207,12 @@
       "source_key": "tourism"
     },
     {
-      "title": "Le chalet du lutin farceur",
+      "title": "Les indispensables du cinéma - Lawrence d'Arabie",
       "place": "Le Croisic",
-      "date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "date_label": "28/11/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1802075/le-chalet-du-lutin-farceur",
+      "date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "date_label": "29/11/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1942592/les-indispensables-du-cinema-lawrence-d-arabie",
       "source": "Ville du Croisic",
       "source_key": "croisic"
     },
@@ -317,24 +227,24 @@
       "source_key": "croisic"
     },
     {
-      "title": "Musée numérique : nouvelle collection",
-      "place": "Le Pouliguen",
-      "date": "2026-11-18",
-      "end_date": "2026-11-28",
-      "date_label": "Du 18/11/2026 au 28/11/2026",
-      "url": "https://www.labaule-guerande.com/offres/musee-numerique-nouvelle-collection-le-pouliguen-fr-6870861/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
+      "title": "Téléthon - Tournoi de ping-pong",
+      "place": "Le Croisic",
+      "date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "date_label": "29/11/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/2024219/telethon-tournoi-de-ping-pong",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
     },
     {
-      "title": "Théâtre - Mystère au manoir Vallandry",
+      "title": "Concours de belote",
       "place": "Le Pouliguen",
-      "date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "date_label": "28/11/2026",
-      "url": "https://reservation.labaule-guerande.com/theatre-mystere-au-manoir-vallandry.html",
-      "source": "Office de tourisme — billetterie",
-      "source_key": "tickets"
+      "date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "date_label": "29/11/2026",
+      "url": "https://www.lepouliguen.fr/evenements/concours-de-belote/",
+      "source": "Ville du Pouliguen",
+      "source_key": "pouliguen"
     },
     {
       "title": "Exposition de Guillaume QUERRE",
@@ -369,9 +279,9 @@
     {
       "title": "Théâtre - Les Caprices de Cupidon",
       "place": "Mesquer Quimiac",
-      "date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "date_label": "28/11/2026",
+      "date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "date_label": "29/11/2026",
       "url": "https://reservation.labaule-guerande.com/theatre-les-caprices-de-cupidon.html",
       "source": "Office de tourisme — billetterie",
       "source_key": "tickets"
@@ -407,41 +317,11 @@
       "source_key": "pornichet"
     },
     {
-      "title": "Atelier zéro déchet - atelier pâtes de fruits",
-      "place": "Pénestin",
-      "date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "date_label": "28/11/2026",
-      "url": "https://www.labaule-guerande.com/offres/atelier-zero-dechet-atelier-pates-de-fruits-penestin-fr-6851689/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Marche aquatique",
-      "place": "Pénestin",
-      "date": "2026-11-28",
-      "end_date": "2026-11-28",
-      "date_label": "28/11/2026",
-      "url": "https://www.labaule-guerande.com/offres/marche-aquatique-penestin-fr-6916548/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Pièce \"Coup de théâtre\"",
       "place": "Pénestin",
       "date": "2026-11-15",
       "end_date": "2026-11-29",
       "date_label": "Du 15/11/2026 au 29/11/2026",
-      "url": "https://www.labaule-guerande.com/offres/piece-coup-de-theatre-penestin-fr-6824657/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Pièce \"Coup de théâtre\"",
-      "place": "Pénestin",
-      "date": "2026-11-14",
-      "end_date": "2026-11-28",
-      "date_label": "Du 14/11/2026 au 28/11/2026",
       "url": "https://www.labaule-guerande.com/offres/piece-coup-de-theatre-penestin-fr-6824657/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
@@ -495,36 +375,6 @@
       "url": "https://www.labaule-guerande.com/offres/parcours-permanent-dorientation-ppo-au-lac-de-saint-lyphard-saint-lyphard-fr-6190944/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
-    },
-    {
-      "title": "Les indispensables du cinéma - Lawrence d'Arabie",
-      "place": "Le Croisic",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "date_label": "29/11/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1942592/les-indispensables-du-cinema-lawrence-d-arabie",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
-      "title": "Téléthon - Tournoi de ping-pong",
-      "place": "Le Croisic",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "date_label": "29/11/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/2024219/telethon-tournoi-de-ping-pong",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
-      "title": "Concours de belote",
-      "place": "Le Pouliguen",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "date_label": "29/11/2026",
-      "url": "https://www.lepouliguen.fr/evenements/concours-de-belote/",
-      "source": "Ville du Pouliguen",
-      "source_key": "pouliguen"
     },
     {
       "title": "Tournoi de Padel Loisir 3",
@@ -663,6 +513,16 @@
       "end_date": "2026-12-08",
       "date_label": "08/12/2026",
       "url": "https://www.lecroisic.fr/fr/ev/748477/393837/cafe-litteraire-7",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
+    },
+    {
+      "title": "Changer l'eau des fleurs - Avant-première",
+      "place": "Le Croisic",
+      "date": "2026-12-08",
+      "end_date": "2026-12-08",
+      "date_label": "08/12/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1593503/changer-l-eau-des-fleurs-avant-premiere",
       "source": "Ville du Croisic",
       "source_key": "croisic"
     },
@@ -843,6 +703,16 @@
       "end_date": "2027-02-23",
       "date_label": "23/02/2027",
       "url": "https://reservation.labaule-guerande.com/spectacle-familial-mister-pink-le-dandy-magnifique-mardis-de-baudry.html",
+      "source": "Office de tourisme — billetterie",
+      "source_key": "tickets"
+    },
+    {
+      "title": "Humour - Banquettes arrières",
+      "place": "Pénestin",
+      "date": "2027-02-27",
+      "end_date": "2027-02-27",
+      "date_label": "27/02/2027",
+      "url": "https://reservation.labaule-guerande.com/humour-banquettes-arrieres.html",
       "source": "Office de tourisme — billetterie",
       "source_key": "tickets"
     }
