@@ -1,20 +1,20 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-11-29T08:28:02.859176+01:00",
+  "updated": "2026-11-29T18:52:02.708778+01:00",
   "coverage_start": "2026-11-29",
   "coverage_end": "2027-02-27",
   "sources": [
-    {
-      "name": "Pornichet Tourisme",
-      "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
-      "status": "ok",
-      "count": 25
-    },
     {
       "name": "Ville du Croisic",
       "url": "https://www.lecroisic.fr/fr/",
       "status": "ok",
       "count": 12
+    },
+    {
+      "name": "Pornichet Tourisme",
+      "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
+      "status": "ok",
+      "count": 25
     },
     {
       "name": "Office de tourisme — billetterie",
@@ -32,7 +32,7 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 28
+      "count": 36
     }
   ],
   "events": [
@@ -167,6 +167,16 @@
       "source_key": "tourism"
     },
     {
+      "title": "Marché de noël d'Handi Cap Atlantic Les Amis de Pen-Bron",
+      "place": "La Turballe",
+      "date": "2026-10-29",
+      "end_date": "2026-11-29",
+      "date_label": "Du 29/10/2026 au 29/11/2026",
+      "url": "https://www.labaule-guerande.com/offres/marche-de-noel-dhandi-cap-atlantic-les-amis-de-pen-bron-la-turballe-fr-6844509/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Programmation Cinéma Atlantic du 25 novembre au 22 décembre",
       "place": "La Turballe",
       "date": "2026-11-25",
@@ -215,6 +225,16 @@
       "url": "https://www.lecroisic.fr/fr/ev/748477/1942592/les-indispensables-du-cinema-lawrence-d-arabie",
       "source": "Ville du Croisic",
       "source_key": "croisic"
+    },
+    {
+      "title": "Les indispensables du cinéma : Lawrence d'Arabie",
+      "place": "Le Croisic",
+      "date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "date_label": "29/11/2026",
+      "url": "https://www.labaule-guerande.com/offres/les-indispensables-du-cinema-lawrence-darabie-le-croisic-fr-6884181/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
     },
     {
       "title": "Téléthon - Tournoi de ping-pong",
@@ -267,6 +287,26 @@
       "source_key": "tourism"
     },
     {
+      "title": "Théâtre : Les Caprices de Cupidon",
+      "place": "Mesquer",
+      "date": "2026-11-29",
+      "end_date": "2026-12-06",
+      "date_label": "Du 29/11/2026 au 06/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/theatre-les-caprices-de-cupidon-mesquer-fr-6844511/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Théâtre : Les Caprices de Cupidon",
+      "place": "Mesquer",
+      "date": "2026-11-27",
+      "end_date": "2026-12-05",
+      "date_label": "Du 27/11/2026 au 05/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/theatre-les-caprices-de-cupidon-mesquer-fr-6844511/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Théâtre - Les Caprices de Cupidon",
       "place": "Mesquer Quimiac",
       "date": "2026-11-29",
@@ -297,6 +337,16 @@
       "source_key": "tourism"
     },
     {
+      "title": "Vide-greniers",
+      "place": "Piriac-sur-Mer",
+      "date": "2026-11-29",
+      "end_date": "2026-11-29",
+      "date_label": "29/11/2026",
+      "url": "https://www.labaule-guerande.com/offres/vide-greniers-piriac-sur-mer-fr-6855650/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Rencontres gourmandes",
       "place": "Pornichet",
       "date": "2026-11-28",
@@ -305,6 +355,16 @@
       "url": "https://www.pornichet.fr/agenda/rencontres-gourmandes",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
+    },
+    {
+      "title": "Exposition Pénest'art au coeur de l'hiver",
+      "place": "Pénestin",
+      "date": "2026-11-28",
+      "end_date": "2026-11-29",
+      "date_label": "Du 28/11/2026 au 29/11/2026",
+      "url": "https://www.labaule-guerande.com/offres/exposition-penestart-au-coeur-de-lhiver-penestin-fr-6916549/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
     },
     {
       "title": "Pièce \"Coup de théâtre\"",
@@ -363,6 +423,16 @@
       "end_date": "2026-12-31",
       "date_label": "Du 01/01/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/parcours-permanent-dorientation-ppo-au-lac-de-saint-lyphard-saint-lyphard-fr-6190944/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Marché de Noël",
+      "place": "Saint-Molf",
+      "date": "2026-11-28",
+      "end_date": "2026-11-29",
+      "date_label": "Du 28/11/2026 au 29/11/2026",
+      "url": "https://www.labaule-guerande.com/offres/marche-de-noel-saint-molf-fr-6030451/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
