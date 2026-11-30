@@ -1,8 +1,8 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-11-29T18:52:02.708778+01:00",
-  "coverage_start": "2026-11-29",
-  "coverage_end": "2027-02-27",
+  "updated": "2026-11-30T01:17:07.323914+01:00",
+  "coverage_start": "2026-11-30",
+  "coverage_end": "2027-02-28",
   "sources": [
     {
       "name": "Ville du Croisic",
@@ -14,7 +14,13 @@
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
-      "count": 25
+      "count": 27
+    },
+    {
+      "name": "Ville du Pouliguen",
+      "url": "https://www.lepouliguen.fr/evenements/",
+      "status": "unavailable",
+      "count": 0
     },
     {
       "name": "Office de tourisme — billetterie",
@@ -23,16 +29,10 @@
       "count": 14
     },
     {
-      "name": "Ville du Pouliguen",
-      "url": "https://www.lepouliguen.fr/evenements/",
-      "status": "ok",
-      "count": 1
-    },
-    {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 36
+      "count": 27
     }
   ],
   "events": [
@@ -107,16 +107,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Festival de théâtre \"Rencontres en bord de mer\"",
-      "place": "La Baule-Escoublac",
-      "date": "2026-11-27",
-      "end_date": "2026-11-29",
-      "date_label": "Du 27/11/2026 au 29/11/2026",
-      "url": "https://www.labaule-guerande.com/offres/festival-de-theatre-rencontres-en-bord-de-mer-la-baule-escoublac-fr-6801046/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Après-midi : Club lecture",
       "place": "La Turballe",
       "date": "2026-09-09",
@@ -153,26 +143,6 @@
       "end_date": "2026-12-04",
       "date_label": "Du 24/11/2026 au 04/12/2026",
       "url": "https://www.labaule-guerande.com/offres/collecte-de-jeux-et-jouets-la-turballe-fr-6783578/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Exposition de peinture",
-      "place": "La Turballe",
-      "date": "2026-11-27",
-      "end_date": "2026-11-29",
-      "date_label": "Du 27/11/2026 au 29/11/2026",
-      "url": "https://www.labaule-guerande.com/offres/exposition-de-peinture-la-turballe-fr-6835076/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Marché de noël d'Handi Cap Atlantic Les Amis de Pen-Bron",
-      "place": "La Turballe",
-      "date": "2026-10-29",
-      "end_date": "2026-11-29",
-      "date_label": "Du 29/10/2026 au 29/11/2026",
-      "url": "https://www.labaule-guerande.com/offres/marche-de-noel-dhandi-cap-atlantic-les-amis-de-pen-bron-la-turballe-fr-6844509/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -217,46 +187,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Les indispensables du cinéma - Lawrence d'Arabie",
-      "place": "Le Croisic",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "date_label": "29/11/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1942592/les-indispensables-du-cinema-lawrence-d-arabie",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
-      "title": "Les indispensables du cinéma : Lawrence d'Arabie",
-      "place": "Le Croisic",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "date_label": "29/11/2026",
-      "url": "https://www.labaule-guerande.com/offres/les-indispensables-du-cinema-lawrence-darabie-le-croisic-fr-6884181/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Téléthon - Tournoi de ping-pong",
-      "place": "Le Croisic",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "date_label": "29/11/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/2024219/telethon-tournoi-de-ping-pong",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
-      "title": "Concours de belote",
-      "place": "Le Pouliguen",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "date_label": "29/11/2026",
-      "url": "https://www.lepouliguen.fr/evenements/concours-de-belote/",
-      "source": "Ville du Pouliguen",
-      "source_key": "pouliguen"
-    },
-    {
       "title": "Exposition de Guillaume QUERRE",
       "place": "Mesquer",
       "date": "2026-11-21",
@@ -289,16 +219,6 @@
     {
       "title": "Théâtre : Les Caprices de Cupidon",
       "place": "Mesquer",
-      "date": "2026-11-29",
-      "end_date": "2026-12-06",
-      "date_label": "Du 29/11/2026 au 06/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/theatre-les-caprices-de-cupidon-mesquer-fr-6844511/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Théâtre : Les Caprices de Cupidon",
-      "place": "Mesquer",
       "date": "2026-11-27",
       "end_date": "2026-12-05",
       "date_label": "Du 27/11/2026 au 05/12/2026",
@@ -307,14 +227,14 @@
       "source_key": "tourism"
     },
     {
-      "title": "Théâtre - Les Caprices de Cupidon",
-      "place": "Mesquer Quimiac",
+      "title": "Théâtre : Les Caprices de Cupidon",
+      "place": "Mesquer",
       "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "date_label": "29/11/2026",
-      "url": "https://reservation.labaule-guerande.com/theatre-les-caprices-de-cupidon.html",
-      "source": "Office de tourisme — billetterie",
-      "source_key": "tickets"
+      "end_date": "2026-12-06",
+      "date_label": "Du 29/11/2026 au 06/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/theatre-les-caprices-de-cupidon-mesquer-fr-6844511/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
     },
     {
       "title": "Exposition \"Trait Cool\"",
@@ -337,44 +257,14 @@
       "source_key": "tourism"
     },
     {
-      "title": "Vide-greniers",
-      "place": "Piriac-sur-Mer",
-      "date": "2026-11-29",
-      "end_date": "2026-11-29",
-      "date_label": "29/11/2026",
-      "url": "https://www.labaule-guerande.com/offres/vide-greniers-piriac-sur-mer-fr-6855650/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Rencontres gourmandes",
+      "title": "Tournoi de Padel Loisir 3",
       "place": "Pornichet",
-      "date": "2026-11-28",
-      "end_date": "2026-11-29",
-      "date_label": "Du samedi 28 au dimanche 29 novembre 2026 le samedi de 11h à 20h. Le dimanche de 10h à 18h.",
-      "url": "https://www.pornichet.fr/agenda/rencontres-gourmandes",
+      "date": "2026-11-30",
+      "end_date": "2026-11-30",
+      "date_label": "Lundi 30 novembre 2026 de 17h45 à 22h15.",
+      "url": "https://www.pornichet.fr/agenda/tournoi-de-padel-loisir-3-0",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
-    },
-    {
-      "title": "Exposition Pénest'art au coeur de l'hiver",
-      "place": "Pénestin",
-      "date": "2026-11-28",
-      "end_date": "2026-11-29",
-      "date_label": "Du 28/11/2026 au 29/11/2026",
-      "url": "https://www.labaule-guerande.com/offres/exposition-penestart-au-coeur-de-lhiver-penestin-fr-6916549/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Pièce \"Coup de théâtre\"",
-      "place": "Pénestin",
-      "date": "2026-11-15",
-      "end_date": "2026-11-29",
-      "date_label": "Du 15/11/2026 au 29/11/2026",
-      "url": "https://www.labaule-guerande.com/offres/piece-coup-de-theatre-penestin-fr-6824657/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
     },
     {
       "title": "Puzzle Participatif",
@@ -425,26 +315,6 @@
       "url": "https://www.labaule-guerande.com/offres/parcours-permanent-dorientation-ppo-au-lac-de-saint-lyphard-saint-lyphard-fr-6190944/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
-    },
-    {
-      "title": "Marché de Noël",
-      "place": "Saint-Molf",
-      "date": "2026-11-28",
-      "end_date": "2026-11-29",
-      "date_label": "Du 28/11/2026 au 29/11/2026",
-      "url": "https://www.labaule-guerande.com/offres/marche-de-noel-saint-molf-fr-6030451/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Tournoi de Padel Loisir 3",
-      "place": "Pornichet",
-      "date": "2026-11-30",
-      "end_date": "2026-11-30",
-      "date_label": "Lundi 30 novembre 2026 de 17h45 à 22h15.",
-      "url": "https://www.pornichet.fr/agenda/tournoi-de-padel-loisir-3-0",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
     },
     {
       "title": "Les bêtises du lutin farceur",
@@ -527,6 +397,16 @@
       "source_key": "croisic"
     },
     {
+      "title": "Théâtre - Les Caprices de Cupidon",
+      "place": "Mesquer Quimiac",
+      "date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "date_label": "04/12/2026",
+      "url": "https://reservation.labaule-guerande.com/theatre-les-caprices-de-cupidon.html",
+      "source": "Office de tourisme — billetterie",
+      "source_key": "tickets"
+    },
+    {
       "title": "Atelier d'écriture",
       "place": "Le Croisic",
       "date": "2026-12-05",
@@ -547,12 +427,32 @@
       "source_key": "croisic"
     },
     {
+      "title": "Contexte - Complet",
+      "place": "Pornichet",
+      "date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "date_label": "Samedi 5 décembre 2026 à partir de 20h30.",
+      "url": "https://www.pornichet.fr/agenda/contexte-complet",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
       "title": "Courses de galop",
       "place": "Pornichet",
       "date": "2026-12-05",
       "end_date": "2026-12-05",
       "date_label": "Samedi 5 décembre 2026",
       "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "M le Maudit",
+      "place": "Pornichet",
+      "date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "date_label": "Samedi 5 décembre 2026 à partir de 17h15.",
+      "url": "https://www.pornichet.fr/agenda/m-le-maudit",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
     },
@@ -565,6 +465,16 @@
       "url": "https://www.lecroisic.fr/fr/ev/748477/1954929/film-mystere-coup-de-coeur-surprise",
       "source": "Ville du Croisic",
       "source_key": "croisic"
+    },
+    {
+      "title": "Avant-première surprise !",
+      "place": "Pornichet",
+      "date": "2026-12-07",
+      "end_date": "2026-12-07",
+      "date_label": "Lundi 7 décembre 2026.",
+      "url": "https://www.pornichet.fr/agenda/avant-premiere-surprise",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
     },
     {
       "title": "Café littéraire",
@@ -613,6 +523,26 @@
       "end_date": "2026-12-15",
       "date_label": "15/12/2026",
       "url": "https://www.lecroisic.fr/fr/ev/748477/1874095/les-indispensables-du-cinema-le-labyrinthe-de-pan",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
+    },
+    {
+      "title": "Les p'tits dévoreurs",
+      "place": "Le Croisic",
+      "date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "date_label": "16/12/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/336494/les-ptits-devoreurs-2",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
+    },
+    {
+      "title": "Thé dansant",
+      "place": "Le Croisic",
+      "date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "date_label": "16/12/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/2031759/the-dansant-85",
       "source": "Ville du Croisic",
       "source_key": "croisic"
     },
