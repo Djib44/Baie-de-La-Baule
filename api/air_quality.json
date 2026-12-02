@@ -2,16 +2,16 @@
   "source": "Air Pays de la Loire",
   "reference": "Saint-Nazaire",
   "code_zone": "44184",
-  "updated": "2026-12-01T16:27:23.507+01:00",
-  "date": "2026-12-01",
+  "updated": "2026-12-02T15:14:51.187+01:00",
+  "date": "2026-12-02",
   "index": 2,
   "label": "moyen",
   "color": "#50ccaa",
   "pollutants": {
-    "NO2": 2,
-    "O3": 2,
+    "NO2": 1,
+    "O3": 1,
     "PM10": 1,
-    "PM2.5": 1,
+    "PM2.5": 2,
     "SO2": 1
   }
 }

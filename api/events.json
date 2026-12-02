@@ -1,8 +1,8 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-01T17:05:32.133819+01:00",
-  "coverage_start": "2026-12-01",
-  "coverage_end": "2027-03-01",
+  "updated": "2026-12-02T16:07:48.053161+01:00",
+  "coverage_start": "2026-12-02",
+  "coverage_end": "2027-03-02",
   "sources": [
     {
       "name": "Pornichet Tourisme",
@@ -17,32 +17,42 @@
       "count": 12
     },
     {
-      "name": "Ville du Pouliguen",
-      "url": "https://www.lepouliguen.fr/evenements/",
-      "status": "unavailable",
-      "count": 0
-    },
-    {
       "name": "Office de tourisme — billetterie",
       "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
       "status": "ok",
       "count": 14
     },
     {
+      "name": "Ville du Pouliguen",
+      "url": "https://www.lepouliguen.fr/evenements/",
+      "status": "unavailable",
+      "count": 0
+    },
+    {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 32
+      "count": 38
     }
   ],
   "events": [
     {
-      "title": "Boîte aux lettres du Père Noël",
+      "title": "Enquête dans le bourg",
       "place": "Batz-sur-Mer",
-      "date": "2026-12-01",
-      "end_date": "2026-12-01",
-      "date_label": "01/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/boite-aux-lettres-du-pere-noel-batz-sur-mer-fr-6925074/",
+      "date": "2026-07-28",
+      "end_date": "2026-12-02",
+      "date_label": "Du 28/07/2026 au 02/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/enquete-dans-le-bourg-batz-sur-mer-fr-6425148/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Conférence - Crise ou mutation de la démocratie ?",
+      "place": "Guérande",
+      "date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "date_label": "02/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/conference-crise-ou-mutation-de-la-democratie-guerande-fr-6853771/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -77,16 +87,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Spectacle - Paradoxal",
-      "place": "Guérande",
-      "date": "2026-12-01",
-      "end_date": "2026-12-01",
-      "date_label": "01/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/spectacle-paradoxal-guerande-fr-6911366/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Visite jeu La chasse au trésor en autonomie",
       "place": "Guérande",
       "date": "2026-01-02",
@@ -107,22 +107,22 @@
       "source_key": "tourism"
     },
     {
+      "title": "Repair Café L'Explo",
+      "place": "Herbignac",
+      "date": "2026-10-07",
+      "end_date": "2026-12-02",
+      "date_label": "Du 07/10/2026 au 02/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/repair-cafe-lexplo-herbignac-fr-6030345/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Collecte de jouets au profit du Secours Poulaire",
       "place": "La Baule-Escoublac",
       "date": "2026-11-23",
       "end_date": "2026-12-24",
       "date_label": "Du 23/11/2026 au 24/12/2026",
       "url": "https://www.labaule-guerande.com/offres/collecte-de-jouets-au-profit-du-secours-poulaire-la-baule-escoublac-fr-6914281/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Conférence - Attente des jeunes diplômés et impact de l'IA sur leur premier emploi",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-01",
-      "end_date": "2026-12-01",
-      "date_label": "01/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/conference-attente-des-jeunes-diplomes-et-impact-de-lia-sur-leur-premier-emploi-la-baule-escoublac-fr-6912352/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -143,6 +143,16 @@
       "end_date": "2026-12-30",
       "date_label": "Du 02/11/2026 au 30/12/2026",
       "url": "https://www.labaule-guerande.com/offres/exposition-sacad-la-baule-escoublac-fr-6860483/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Noël magique ! Spectacle Flocon, Neige et Tourbillon",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "date_label": "02/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/noel-magique-spectacle-flocon-neige-et-tourbillon-la-baule-escoublac-fr-6925080/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -217,6 +227,26 @@
       "source_key": "tourism"
     },
     {
+      "title": "Atelier - Création d'une haie bocagère",
+      "place": "Le Croisic",
+      "date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "date_label": "02/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/atelier-creation-dune-haie-bocagere-le-croisic-fr-6928826/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Atelier - Création d'une haie sèche",
+      "place": "Le Croisic",
+      "date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "date_label": "02/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/atelier-creation-dune-haie-seche-le-croisic-fr-6837390/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Café littéraire",
       "place": "Le Croisic",
       "date": "2026-09-29",
@@ -235,6 +265,26 @@
       "url": "https://www.lecroisic.fr/fr/ev/748477/1969931/les-betises-du-lutin-farceur",
       "source": "Ville du Croisic",
       "source_key": "croisic"
+    },
+    {
+      "title": "Les rendez vous du Port : Catherine Vadon - Les maitres des océans",
+      "place": "Le Pouliguen",
+      "date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "date_label": "02/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/les-rendez-vous-du-port-catherine-vadon-les-maitres-des-oceans-le-pouliguen-fr-6842532/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Musée numérique : Nouvelle collection",
+      "place": "Le Pouliguen",
+      "date": "2026-12-02",
+      "end_date": "2026-12-09",
+      "date_label": "Du 02/12/2026 au 09/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/musee-numerique-nouvelle-collection-le-pouliguen-fr-6870861/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
     },
     {
       "title": "Exposition de Guillaume QUERRE",
@@ -279,16 +329,6 @@
     {
       "title": "Théâtre : Les Caprices de Cupidon",
       "place": "Mesquer",
-      "date": "2026-11-27",
-      "end_date": "2026-12-05",
-      "date_label": "Du 27/11/2026 au 05/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/theatre-les-caprices-de-cupidon-mesquer-fr-6844511/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Théâtre : Les Caprices de Cupidon",
-      "place": "Mesquer",
       "date": "2026-11-29",
       "end_date": "2026-12-06",
       "date_label": "Du 29/11/2026 au 06/12/2026",
@@ -297,12 +337,12 @@
       "source_key": "tourism"
     },
     {
-      "title": "Exposition \"Trait Cool\"",
-      "place": "Piriac-sur-Mer",
-      "date": "2026-11-03",
-      "end_date": "2026-12-01",
-      "date_label": "Du 03/11/2026 au 01/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/exposition-trait-cool-piriac-sur-mer-fr-6853767/",
+      "title": "Théâtre : Les Caprices de Cupidon",
+      "place": "Mesquer",
+      "date": "2026-11-27",
+      "end_date": "2026-12-05",
+      "date_label": "Du 27/11/2026 au 05/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/theatre-les-caprices-de-cupidon-mesquer-fr-6844511/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -325,6 +365,26 @@
       "url": "https://www.pornichet.fr/agenda/exposition-dalex-w-inker",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
+    },
+    {
+      "title": "Grignote livres",
+      "place": "Pornichet",
+      "date": "2026-12-02",
+      "end_date": "2026-12-05",
+      "date_label": "Du mercredi 2 au samedi 5 décembre 2026 à partir de 10h30.",
+      "url": "https://www.pornichet.fr/agenda/grignote-livres",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Atelier cuir",
+      "place": "Pénestin",
+      "date": "2026-12-02",
+      "end_date": "2026-12-02",
+      "date_label": "02/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/atelier-cuir-penestin-fr-6888412/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
     },
     {
       "title": "Puzzle Participatif",
@@ -377,14 +437,14 @@
       "source_key": "tourism"
     },
     {
-      "title": "Grignote livres",
-      "place": "Pornichet",
+      "title": "Conférence cybersécurité",
+      "place": "Saint-Molf",
       "date": "2026-12-02",
-      "end_date": "2026-12-05",
-      "date_label": "Du mercredi 2 au samedi 5 décembre 2026 à partir de 10h30.",
-      "url": "https://www.pornichet.fr/agenda/grignote-livres",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
+      "end_date": "2026-12-02",
+      "date_label": "02/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/conference-cybersecurite-saint-molf-fr-6893936/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
     },
     {
       "title": "Présentation de la programmation",
