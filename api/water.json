@@ -1,14 +1,14 @@
 {
   "bay": {
-    "temperature": 11.6,
+    "temperature": 11.7,
     "source": "Ville de La Baule",
     "url": "https://www.labaule.fr/decouvrir-et-sortir/meteo/",
-    "date": "2026-12-02",
-    "updated": "2026-12-02T16:07:40.593174+01:00"
+    "date": "2026-12-03",
+    "updated": "2026-12-03T18:18:09.979588+01:00"
   },
   "buoy": {
-    "temperature": 12.9,
-    "observed": "2026-11-29T17:30:00+01:00",
+    "temperature": 13.8,
+    "observed": "2026-12-03T16:00:00+01:00",
     "source": "Cerema — bouée Plateau du Four 04403, diffusée par Infoclimat",
     "url": "https://www.infoclimat.fr/mer/bouees.php?id=CETF04403"
   }

@@ -1,9 +1,15 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-02T16:07:48.053161+01:00",
-  "coverage_start": "2026-12-02",
-  "coverage_end": "2027-03-02",
+  "updated": "2026-12-03T18:19:05.576309+01:00",
+  "coverage_start": "2026-12-03",
+  "coverage_end": "2027-03-03",
   "sources": [
+    {
+      "name": "Ville du Croisic",
+      "url": "https://www.lecroisic.fr/fr/",
+      "status": "ok",
+      "count": 12
+    },
     {
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
@@ -11,10 +17,10 @@
       "count": 32
     },
     {
-      "name": "Ville du Croisic",
-      "url": "https://www.lecroisic.fr/fr/",
+      "name": "Ville du Pouliguen",
+      "url": "https://www.lepouliguen.fr/evenements/",
       "status": "ok",
-      "count": 12
+      "count": 1
     },
     {
       "name": "Office de tourisme — billetterie",
@@ -23,39 +29,13 @@
       "count": 14
     },
     {
-      "name": "Ville du Pouliguen",
-      "url": "https://www.lepouliguen.fr/evenements/",
-      "status": "unavailable",
-      "count": 0
-    },
-    {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 38
+      "count": 32
     }
   ],
   "events": [
-    {
-      "title": "Enquête dans le bourg",
-      "place": "Batz-sur-Mer",
-      "date": "2026-07-28",
-      "end_date": "2026-12-02",
-      "date_label": "Du 28/07/2026 au 02/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/enquete-dans-le-bourg-batz-sur-mer-fr-6425148/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Conférence - Crise ou mutation de la démocratie ?",
-      "place": "Guérande",
-      "date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "date_label": "02/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/conference-crise-ou-mutation-de-la-democratie-guerande-fr-6853771/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
     {
       "title": "La Hotte du Père Noël",
       "place": "Guérande",
@@ -107,16 +87,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Repair Café L'Explo",
-      "place": "Herbignac",
-      "date": "2026-10-07",
-      "end_date": "2026-12-02",
-      "date_label": "Du 07/10/2026 au 02/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/repair-cafe-lexplo-herbignac-fr-6030345/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Collecte de jouets au profit du Secours Poulaire",
       "place": "La Baule-Escoublac",
       "date": "2026-11-23",
@@ -147,12 +117,22 @@
       "source_key": "tourism"
     },
     {
-      "title": "Noël magique ! Spectacle Flocon, Neige et Tourbillon",
+      "title": "Pen Bron, histoire de l'hôpital marin",
       "place": "La Baule-Escoublac",
-      "date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "date_label": "02/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/noel-magique-spectacle-flocon-neige-et-tourbillon-la-baule-escoublac-fr-6925080/",
+      "date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "date_label": "03/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/pen-bron-histoire-de-lhopital-marin-la-baule-escoublac-fr-6764499/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Soirée Courts Métrages 2026",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "date_label": "03/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/soiree-courts-metrages-2026-la-baule-escoublac-fr-6916547/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -227,26 +207,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Atelier - Création d'une haie bocagère",
-      "place": "Le Croisic",
-      "date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "date_label": "02/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/atelier-creation-dune-haie-bocagere-le-croisic-fr-6928826/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Atelier - Création d'une haie sèche",
-      "place": "Le Croisic",
-      "date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "date_label": "02/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/atelier-creation-dune-haie-seche-le-croisic-fr-6837390/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Café littéraire",
       "place": "Le Croisic",
       "date": "2026-09-29",
@@ -267,14 +227,14 @@
       "source_key": "croisic"
     },
     {
-      "title": "Les rendez vous du Port : Catherine Vadon - Les maitres des océans",
-      "place": "Le Pouliguen",
-      "date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "date_label": "02/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/les-rendez-vous-du-port-catherine-vadon-les-maitres-des-oceans-le-pouliguen-fr-6842532/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
+      "title": "Présentation de la programmation",
+      "place": "Le Croisic",
+      "date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "date_label": "03/12/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1954851/presentation-de-la-programmation",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
     },
     {
       "title": "Musée numérique : Nouvelle collection",
@@ -329,9 +289,9 @@
     {
       "title": "Théâtre : Les Caprices de Cupidon",
       "place": "Mesquer",
-      "date": "2026-11-29",
-      "end_date": "2026-12-06",
-      "date_label": "Du 29/11/2026 au 06/12/2026",
+      "date": "2026-11-27",
+      "end_date": "2026-12-05",
+      "date_label": "Du 27/11/2026 au 05/12/2026",
       "url": "https://www.labaule-guerande.com/offres/theatre-les-caprices-de-cupidon-mesquer-fr-6844511/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
@@ -339,9 +299,9 @@
     {
       "title": "Théâtre : Les Caprices de Cupidon",
       "place": "Mesquer",
-      "date": "2026-11-27",
-      "end_date": "2026-12-05",
-      "date_label": "Du 27/11/2026 au 05/12/2026",
+      "date": "2026-11-29",
+      "end_date": "2026-12-06",
+      "date_label": "Du 29/11/2026 au 06/12/2026",
       "url": "https://www.labaule-guerande.com/offres/theatre-les-caprices-de-cupidon-mesquer-fr-6844511/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
@@ -377,14 +337,24 @@
       "source_key": "pornichet"
     },
     {
-      "title": "Atelier cuir",
-      "place": "Pénestin",
-      "date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "date_label": "02/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/atelier-cuir-penestin-fr-6888412/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
+      "title": "Les RDV Cash",
+      "place": "Pornichet",
+      "date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "date_label": "Jeudi 3 décembre 2026 de 18h à 19h.",
+      "url": "https://www.pornichet.fr/agenda/les-rdv-cash",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Yoga du visage",
+      "place": "Pornichet",
+      "date": "2026-12-03",
+      "end_date": "2026-12-03",
+      "date_label": "Jeudi 3 décembre 2026 de 19h30 à 20h30.",
+      "url": "https://www.pornichet.fr/agenda/yoga-du-visage",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
     },
     {
       "title": "Puzzle Participatif",
@@ -435,46 +405,6 @@
       "url": "https://www.labaule-guerande.com/offres/parcours-permanent-dorientation-ppo-au-lac-de-saint-lyphard-saint-lyphard-fr-6190944/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
-    },
-    {
-      "title": "Conférence cybersécurité",
-      "place": "Saint-Molf",
-      "date": "2026-12-02",
-      "end_date": "2026-12-02",
-      "date_label": "02/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/conference-cybersecurite-saint-molf-fr-6893936/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Présentation de la programmation",
-      "place": "Le Croisic",
-      "date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "date_label": "03/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1954851/presentation-de-la-programmation",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
-      "title": "Les RDV Cash",
-      "place": "Pornichet",
-      "date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "date_label": "Jeudi 3 décembre 2026 de 18h à 19h.",
-      "url": "https://www.pornichet.fr/agenda/les-rdv-cash",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
-      "title": "Yoga du visage",
-      "place": "Pornichet",
-      "date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "date_label": "Jeudi 3 décembre 2026 de 19h30 à 20h30.",
-      "url": "https://www.pornichet.fr/agenda/yoga-du-visage",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
     },
     {
       "title": "Les Apéros Bal du Croisic",
@@ -715,6 +645,16 @@
       "url": "https://www.pornichet.fr/agenda/courses-de-galop",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
+    },
+    {
+      "title": "Conférence • Micro-Folie",
+      "place": "Le Pouliguen",
+      "date": "2027-01-03",
+      "end_date": "2027-01-03",
+      "date_label": "03/01/2027",
+      "url": "https://www.lepouliguen.fr/evenements/conference-micro-folie-2/",
+      "source": "Ville du Pouliguen",
+      "source_key": "pouliguen"
     },
     {
       "title": "Concert - Soirée conservatoire de Cap Atlantique : Paris - New York",

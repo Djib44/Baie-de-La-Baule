@@ -1,51 +1,23 @@
 {
   "source": "maree.info Pornichet / fallback Ville de Pornichet",
-  "updated": "2026-12-02T16:08:01.336207+01:00",
+  "updated": "2026-12-03T18:19:25.115045+01:00",
   "next": [
     {
       "type": "BM",
-      "date": "2026-12-02",
-      "time": "17:30",
+      "date": "2026-12-03",
+      "time": "18:36",
       "height": 1.84,
       "coefficient": 53
     },
     {
       "type": "PM",
-      "date": "2026-12-03",
-      "time": "00:29",
-      "height": 4.45,
-      "coefficient": 52
+      "date": "2026-12-04",
+      "time": "01:19",
+      "height": 4.54,
+      "coefficient": 54
     }
   ],
   "week": [
-    {
-      "type": "BM",
-      "date": "2026-12-02",
-      "time": "17:30",
-      "height": 1.84,
-      "coefficient": 53
-    },
-    {
-      "type": "PM",
-      "date": "2026-12-03",
-      "time": "00:29",
-      "height": 4.45,
-      "coefficient": 52
-    },
-    {
-      "type": "BM",
-      "date": "2026-12-03",
-      "time": "05:51",
-      "height": 1.94,
-      "coefficient": 52
-    },
-    {
-      "type": "PM",
-      "date": "2026-12-03",
-      "time": "12:50",
-      "height": 4.63,
-      "coefficient": 53
-    },
     {
       "type": "BM",
       "date": "2026-12-03",
@@ -192,6 +164,34 @@
       "time": "22:31",
       "height": 1.53,
       "coefficient": 73
+    },
+    {
+      "type": "PM",
+      "date": "2026-12-09",
+      "time": "04:14",
+      "height": 5.18,
+      "coefficient": 74
+    },
+    {
+      "type": "BM",
+      "date": "2026-12-09",
+      "time": "10:53",
+      "height": 1.53,
+      "coefficient": 74
+    },
+    {
+      "type": "PM",
+      "date": "2026-12-09",
+      "time": "16:40",
+      "height": 5.0,
+      "coefficient": 74
+    },
+    {
+      "type": "BM",
+      "date": "2026-12-09",
+      "time": "23:06",
+      "height": 1.56,
+      "coefficient": 74
     }
   ]
 }
