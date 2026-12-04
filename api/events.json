@@ -1,6 +1,6 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-04T10:41:08.678870+01:00",
+  "updated": "2026-12-04T21:51:04.084216+01:00",
   "coverage_start": "2026-12-04",
   "coverage_end": "2027-03-04",
   "sources": [
@@ -32,10 +32,20 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 27
+      "count": 37
     }
   ],
   "events": [
+    {
+      "title": "Défi soupe",
+      "place": "Férel",
+      "date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "date_label": "04/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/defi-soupe-ferel-fr-6916558/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
     {
       "title": "La Hotte du Père Noël",
       "place": "Guérande",
@@ -67,12 +77,32 @@
       "source_key": "tourism"
     },
     {
+      "title": "Soirée raclette",
+      "place": "Guérande",
+      "date": "2026-12-04",
+      "end_date": "2026-12-05",
+      "date_label": "Du 04/12/2026 au 05/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/soiree-raclette-guerande-fr-6754019/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Visite jeu La chasse au trésor en autonomie",
       "place": "Guérande",
       "date": "2026-01-02",
       "end_date": "2026-12-31",
       "date_label": "Du 02/01/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/visite-jeu-la-chasse-au-tresor-en-autonomie-guerande-fr-6263383/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Conférence - Mars y aller ou pas ?",
+      "place": "Herbignac",
+      "date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "date_label": "04/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/conference-mars-y-aller-ou-pas-herbignac-fr-6937529/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -147,6 +177,16 @@
       "source_key": "tourism"
     },
     {
+      "title": "Lancement des illuminations",
+      "place": "La Turballe",
+      "date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "date_label": "04/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/lancement-des-illuminations-la-turballe-fr-6868652/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Programmation Cinéma Atlantic du 25 novembre au 22 décembre",
       "place": "La Turballe",
       "date": "2026-11-25",
@@ -207,12 +247,42 @@
       "source_key": "croisic"
     },
     {
+      "title": "Téléthon 2026 Le Croisic",
+      "place": "Le Croisic",
+      "date": "2026-12-04",
+      "end_date": "2026-12-06",
+      "date_label": "Du 04/12/2026 au 06/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/telethon-2026-le-croisic-le-croisic-fr-6473672/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Conférence en Folie",
+      "place": "Le Pouliguen",
+      "date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "date_label": "04/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/conference-en-folie-le-pouliguen-fr-6176032/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Musée numérique : Nouvelle collection",
       "place": "Le Pouliguen",
       "date": "2026-12-02",
       "end_date": "2026-12-09",
       "date_label": "Du 02/12/2026 au 09/12/2026",
       "url": "https://www.labaule-guerande.com/offres/musee-numerique-nouvelle-collection-le-pouliguen-fr-6870861/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Soirée Brunch et jeux de société",
+      "place": "Le Pouliguen",
+      "date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "date_label": "04/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/soiree-brunch-et-jeux-de-societe-le-pouliguen-fr-6892032/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -259,9 +329,9 @@
     {
       "title": "Théâtre : Les Caprices de Cupidon",
       "place": "Mesquer",
-      "date": "2026-11-27",
-      "end_date": "2026-12-05",
-      "date_label": "Du 27/11/2026 au 05/12/2026",
+      "date": "2026-11-29",
+      "end_date": "2026-12-06",
+      "date_label": "Du 29/11/2026 au 06/12/2026",
       "url": "https://www.labaule-guerande.com/offres/theatre-les-caprices-de-cupidon-mesquer-fr-6844511/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
@@ -269,9 +339,9 @@
     {
       "title": "Théâtre : Les Caprices de Cupidon",
       "place": "Mesquer",
-      "date": "2026-11-29",
-      "end_date": "2026-12-06",
-      "date_label": "Du 29/11/2026 au 06/12/2026",
+      "date": "2026-11-27",
+      "end_date": "2026-12-05",
+      "date_label": "Du 27/11/2026 au 05/12/2026",
       "url": "https://www.labaule-guerande.com/offres/theatre-les-caprices-de-cupidon-mesquer-fr-6844511/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
@@ -293,6 +363,26 @@
       "end_date": "2026-12-31",
       "date_label": "Du 01/01/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/exposition-permanente-jean-paul-belmondo-piriac-sur-mer-fr-6500516/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Goûter solidaire",
+      "place": "Piriac-sur-Mer",
+      "date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "date_label": "04/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/gouter-solidaire-piriac-sur-mer-fr-6912353/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Inauguration des illuminations de Noël",
+      "place": "Piriac-sur-Mer",
+      "date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "date_label": "04/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/inauguration-des-illuminations-de-noel-piriac-sur-mer-fr-6090067/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -363,6 +453,16 @@
       "end_date": "2026-12-31",
       "date_label": "Du 01/01/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/parcours-permanent-dorientation-ppo-au-lac-de-saint-lyphard-saint-lyphard-fr-6190944/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Récit Théâtral - Humour - Ma Distinction",
+      "place": "Saint-Lyphard",
+      "date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "date_label": "04/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/recit-theatral-humour-ma-distinction-saint-lyphard-fr-6681870/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
