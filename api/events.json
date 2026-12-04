@@ -1,9 +1,15 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-03T18:19:05.576309+01:00",
-  "coverage_start": "2026-12-03",
-  "coverage_end": "2027-03-03",
+  "updated": "2026-12-04T10:41:08.678870+01:00",
+  "coverage_start": "2026-12-04",
+  "coverage_end": "2027-03-04",
   "sources": [
+    {
+      "name": "Pornichet Tourisme",
+      "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
+      "status": "ok",
+      "count": 33
+    },
     {
       "name": "Ville du Croisic",
       "url": "https://www.lecroisic.fr/fr/",
@@ -11,10 +17,10 @@
       "count": 12
     },
     {
-      "name": "Pornichet Tourisme",
-      "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
+      "name": "Office de tourisme — billetterie",
+      "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
       "status": "ok",
-      "count": 32
+      "count": 15
     },
     {
       "name": "Ville du Pouliguen",
@@ -23,16 +29,10 @@
       "count": 1
     },
     {
-      "name": "Office de tourisme — billetterie",
-      "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
-      "status": "ok",
-      "count": 14
-    },
-    {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 32
+      "count": 27
     }
   ],
   "events": [
@@ -117,26 +117,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Pen Bron, histoire de l'hôpital marin",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "date_label": "03/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/pen-bron-histoire-de-lhopital-marin-la-baule-escoublac-fr-6764499/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Soirée Courts Métrages 2026",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "date_label": "03/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/soiree-courts-metrages-2026-la-baule-escoublac-fr-6916547/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Après-midi : Club lecture",
       "place": "La Turballe",
       "date": "2026-09-09",
@@ -153,16 +133,6 @@
       "end_date": "2026-12-07",
       "date_label": "Du 02/11/2026 au 07/12/2026",
       "url": "https://www.labaule-guerande.com/offres/atelier-numerique-tablette-et-smartphone-la-turballe-fr-6761750/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Boîtes solidaires de Noël",
-      "place": "La Turballe",
-      "date": "2026-11-16",
-      "end_date": "2026-12-03",
-      "date_label": "Du 16/11/2026 au 03/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/boites-solidaires-de-noel-la-turballe-fr-6906798/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -197,16 +167,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Repair café",
-      "place": "La Turballe",
-      "date": "2026-09-03",
-      "end_date": "2026-12-03",
-      "date_label": "Du 03/09/2026 au 03/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/repair-cafe-la-turballe-fr-6030199/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Café littéraire",
       "place": "Le Croisic",
       "date": "2026-09-29",
@@ -215,6 +175,16 @@
       "url": "https://www.labaule-guerande.com/offres/cafe-litteraire-le-croisic-fr-6402803/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
+    },
+    {
+      "title": "Les Apéros Bal du Croisic",
+      "place": "Le Croisic",
+      "date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "date_label": "04/12/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1969671/les-aperos-bal-du-croisic",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
     },
     {
       "title": "Les bêtises du lutin farceur",
@@ -227,12 +197,12 @@
       "source_key": "croisic"
     },
     {
-      "title": "Présentation de la programmation",
+      "title": "Téléthon 2026",
       "place": "Le Croisic",
-      "date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "date_label": "03/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1954851/presentation-de-la-programmation",
+      "date": "2026-12-04",
+      "end_date": "2026-12-06",
+      "date_label": "Du 04/12/2026 au 06/12/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1779806/telethon-2026-1",
       "source": "Ville du Croisic",
       "source_key": "croisic"
     },
@@ -307,6 +277,16 @@
       "source_key": "tourism"
     },
     {
+      "title": "Théâtre - Les Caprices de Cupidon",
+      "place": "Mesquer Quimiac",
+      "date": "2026-12-04",
+      "end_date": "2026-12-04",
+      "date_label": "04/12/2026",
+      "url": "https://reservation.labaule-guerande.com/theatre-les-caprices-de-cupidon.html",
+      "source": "Office de tourisme — billetterie",
+      "source_key": "tickets"
+    },
+    {
       "title": "Exposition permanente \"Jean-Paul Belmondo\"",
       "place": "Piriac-sur-Mer",
       "date": "2026-01-01",
@@ -333,26 +313,6 @@
       "end_date": "2026-12-05",
       "date_label": "Du mercredi 2 au samedi 5 décembre 2026 à partir de 10h30.",
       "url": "https://www.pornichet.fr/agenda/grignote-livres",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
-      "title": "Les RDV Cash",
-      "place": "Pornichet",
-      "date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "date_label": "Jeudi 3 décembre 2026 de 18h à 19h.",
-      "url": "https://www.pornichet.fr/agenda/les-rdv-cash",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
-      "title": "Yoga du visage",
-      "place": "Pornichet",
-      "date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "date_label": "Jeudi 3 décembre 2026 de 19h30 à 20h30.",
-      "url": "https://www.pornichet.fr/agenda/yoga-du-visage",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
     },
@@ -405,36 +365,6 @@
       "url": "https://www.labaule-guerande.com/offres/parcours-permanent-dorientation-ppo-au-lac-de-saint-lyphard-saint-lyphard-fr-6190944/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
-    },
-    {
-      "title": "Les Apéros Bal du Croisic",
-      "place": "Le Croisic",
-      "date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "date_label": "04/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1969671/les-aperos-bal-du-croisic",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
-      "title": "Téléthon 2026",
-      "place": "Le Croisic",
-      "date": "2026-12-04",
-      "end_date": "2026-12-06",
-      "date_label": "Du 04/12/2026 au 06/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1779806/telethon-2026-1",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
-      "title": "Théâtre - Les Caprices de Cupidon",
-      "place": "Mesquer Quimiac",
-      "date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "date_label": "04/12/2026",
-      "url": "https://reservation.labaule-guerande.com/theatre-les-caprices-de-cupidon.html",
-      "source": "Office de tourisme — billetterie",
-      "source_key": "tickets"
     },
     {
       "title": "Atelier d'écriture",
@@ -547,6 +477,16 @@
       "source_key": "pornichet"
     },
     {
+      "title": "Matinée jeux",
+      "place": "Pornichet",
+      "date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "date_label": "Vendredi 11 décembre 2026 de 10h à 12h30.",
+      "url": "https://www.pornichet.fr/agenda/matinee-jeux",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
       "title": "Goûter de Noël",
       "place": "Le Croisic",
       "date": "2026-12-15",
@@ -573,6 +513,16 @@
       "end_date": "2026-12-16",
       "date_label": "16/12/2026",
       "url": "https://www.lecroisic.fr/fr/ev/748477/336494/les-ptits-devoreurs-2",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
+    },
+    {
+      "title": "Thé dansant",
+      "place": "Le Croisic",
+      "date": "2026-12-16",
+      "end_date": "2026-12-16",
+      "date_label": "16/12/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/2031759/the-dansant-85",
       "source": "Ville du Croisic",
       "source_key": "croisic"
     },
@@ -657,6 +607,16 @@
       "source_key": "pouliguen"
     },
     {
+      "title": "Matinée jeux",
+      "place": "Pornichet",
+      "date": "2027-01-15",
+      "end_date": "2027-01-15",
+      "date_label": "Vendredi 15 janvier 2027 de 10h à 12h30.",
+      "url": "https://www.pornichet.fr/agenda/matinee-jeux",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
       "title": "Concert - Soirée conservatoire de Cap Atlantique : Paris - New York",
       "place": "Pénestin",
       "date": "2027-01-16",
@@ -685,6 +645,16 @@
       "url": "https://reservation.labaule-guerande.com/humour-musical-oldelaf.html",
       "source": "Office de tourisme — billetterie",
       "source_key": "tickets"
+    },
+    {
+      "title": "Matinée jeux",
+      "place": "Pornichet",
+      "date": "2027-02-12",
+      "end_date": "2027-02-12",
+      "date_label": "Vendredi 12 février 2027 de 10h à 12h30.",
+      "url": "https://www.pornichet.fr/agenda/matinee-jeux",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
     },
     {
       "title": "Humour - Soirée stand-up",
@@ -753,6 +723,16 @@
       "end_date": "2027-02-27",
       "date_label": "27/02/2027",
       "url": "https://reservation.labaule-guerande.com/humour-banquettes-arrieres.html",
+      "source": "Office de tourisme — billetterie",
+      "source_key": "tickets"
+    },
+    {
+      "title": "Lecture musicale et piano - Le roman d'Anna - Jeudis de la chapelle",
+      "place": "Le Pouliguen",
+      "date": "2027-03-04",
+      "end_date": "2027-03-04",
+      "date_label": "04/03/2027",
+      "url": "https://reservation.labaule-guerande.com/lecture-musicale-et-piano-le-roman-d-anna-jeudis-de-la-chapelle.html",
       "source": "Office de tourisme — billetterie",
       "source_key": "tickets"
     }
