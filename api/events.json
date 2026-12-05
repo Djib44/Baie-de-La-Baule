@@ -1,15 +1,9 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-04T21:51:04.084216+01:00",
-  "coverage_start": "2026-12-04",
-  "coverage_end": "2027-03-04",
+  "updated": "2026-12-05T03:54:50.856028+01:00",
+  "coverage_start": "2026-12-05",
+  "coverage_end": "2027-03-05",
   "sources": [
-    {
-      "name": "Pornichet Tourisme",
-      "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
-      "status": "ok",
-      "count": 33
-    },
     {
       "name": "Ville du Croisic",
       "url": "https://www.lecroisic.fr/fr/",
@@ -17,10 +11,10 @@
       "count": 12
     },
     {
-      "name": "Office de tourisme — billetterie",
-      "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
+      "name": "Pornichet Tourisme",
+      "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
-      "count": 15
+      "count": 34
     },
     {
       "name": "Ville du Pouliguen",
@@ -29,23 +23,19 @@
       "count": 1
     },
     {
+      "name": "Office de tourisme — billetterie",
+      "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
+      "status": "ok",
+      "count": 15
+    },
+    {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 37
+      "count": 28
     }
   ],
   "events": [
-    {
-      "title": "Défi soupe",
-      "place": "Férel",
-      "date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "date_label": "04/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/defi-soupe-ferel-fr-6916558/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
     {
       "title": "La Hotte du Père Noël",
       "place": "Guérande",
@@ -93,16 +83,6 @@
       "end_date": "2026-12-31",
       "date_label": "Du 02/01/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/visite-jeu-la-chasse-au-tresor-en-autonomie-guerande-fr-6263383/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Conférence - Mars y aller ou pas ?",
-      "place": "Herbignac",
-      "date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "date_label": "04/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/conference-mars-y-aller-ou-pas-herbignac-fr-6937529/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -167,26 +147,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Collecte de jeux et jouets",
-      "place": "La Turballe",
-      "date": "2026-11-24",
-      "end_date": "2026-12-04",
-      "date_label": "Du 24/11/2026 au 04/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/collecte-de-jeux-et-jouets-la-turballe-fr-6783578/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Lancement des illuminations",
-      "place": "La Turballe",
-      "date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "date_label": "04/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/lancement-des-illuminations-la-turballe-fr-6868652/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Programmation Cinéma Atlantic du 25 novembre au 22 décembre",
       "place": "La Turballe",
       "date": "2026-11-25",
@@ -207,6 +167,16 @@
       "source_key": "tourism"
     },
     {
+      "title": "Atelier d'écriture",
+      "place": "Le Croisic",
+      "date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "date_label": "05/12/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1844884/atelier-decriture-9-1",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
+    },
+    {
       "title": "Café littéraire",
       "place": "Le Croisic",
       "date": "2026-09-29",
@@ -217,12 +187,12 @@
       "source_key": "tourism"
     },
     {
-      "title": "Les Apéros Bal du Croisic",
+      "title": "Hommage aux Morts pour la France",
       "place": "Le Croisic",
-      "date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "date_label": "04/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1969671/les-aperos-bal-du-croisic",
+      "date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "date_label": "05/12/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1784382/hommage-aux-morts-pour-la-france",
       "source": "Ville du Croisic",
       "source_key": "croisic"
     },
@@ -257,32 +227,12 @@
       "source_key": "tourism"
     },
     {
-      "title": "Conférence en Folie",
-      "place": "Le Pouliguen",
-      "date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "date_label": "04/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/conference-en-folie-le-pouliguen-fr-6176032/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Musée numérique : Nouvelle collection",
       "place": "Le Pouliguen",
       "date": "2026-12-02",
       "end_date": "2026-12-09",
       "date_label": "Du 02/12/2026 au 09/12/2026",
       "url": "https://www.labaule-guerande.com/offres/musee-numerique-nouvelle-collection-le-pouliguen-fr-6870861/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Soirée Brunch et jeux de société",
-      "place": "Le Pouliguen",
-      "date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "date_label": "04/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/soiree-brunch-et-jeux-de-societe-le-pouliguen-fr-6892032/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -349,9 +299,9 @@
     {
       "title": "Théâtre - Les Caprices de Cupidon",
       "place": "Mesquer Quimiac",
-      "date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "date_label": "04/12/2026",
+      "date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "date_label": "05/12/2026",
       "url": "https://reservation.labaule-guerande.com/theatre-les-caprices-de-cupidon.html",
       "source": "Office de tourisme — billetterie",
       "source_key": "tickets"
@@ -367,24 +317,24 @@
       "source_key": "tourism"
     },
     {
-      "title": "Goûter solidaire",
-      "place": "Piriac-sur-Mer",
-      "date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "date_label": "04/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/gouter-solidaire-piriac-sur-mer-fr-6912353/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
+      "title": "Contexte - Complet",
+      "place": "Pornichet",
+      "date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "date_label": "Samedi 5 décembre 2026 à partir de 20h30.",
+      "url": "https://www.pornichet.fr/agenda/contexte-complet",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
     },
     {
-      "title": "Inauguration des illuminations de Noël",
-      "place": "Piriac-sur-Mer",
-      "date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "date_label": "04/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/inauguration-des-illuminations-de-noel-piriac-sur-mer-fr-6090067/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
+      "title": "Courses de galop",
+      "place": "Pornichet",
+      "date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "date_label": "Samedi 5 décembre 2026",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
     },
     {
       "title": "Exposition d'Alex W. Inker",
@@ -403,6 +353,26 @@
       "end_date": "2026-12-05",
       "date_label": "Du mercredi 2 au samedi 5 décembre 2026 à partir de 10h30.",
       "url": "https://www.pornichet.fr/agenda/grignote-livres",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "M le Maudit",
+      "place": "Pornichet",
+      "date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "date_label": "Samedi 5 décembre 2026 à partir de 17h15.",
+      "url": "https://www.pornichet.fr/agenda/m-le-maudit",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Un Avant goût de Noël",
+      "place": "Pornichet",
+      "date": "2026-12-04",
+      "end_date": "2026-12-06",
+      "date_label": "Du vendredi 4 au dimanche 6 décembre 2026, de 10h à 12h et de 14h à 18h.",
+      "url": "https://www.pornichet.fr/agenda/un-avant-gout-de-noel",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
     },
@@ -455,66 +425,6 @@
       "url": "https://www.labaule-guerande.com/offres/parcours-permanent-dorientation-ppo-au-lac-de-saint-lyphard-saint-lyphard-fr-6190944/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
-    },
-    {
-      "title": "Récit Théâtral - Humour - Ma Distinction",
-      "place": "Saint-Lyphard",
-      "date": "2026-12-04",
-      "end_date": "2026-12-04",
-      "date_label": "04/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/recit-theatral-humour-ma-distinction-saint-lyphard-fr-6681870/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Atelier d'écriture",
-      "place": "Le Croisic",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "05/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1844884/atelier-decriture-9-1",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
-      "title": "Hommage aux Morts pour la France",
-      "place": "Le Croisic",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "05/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1784382/hommage-aux-morts-pour-la-france",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
-      "title": "Contexte - Complet",
-      "place": "Pornichet",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "Samedi 5 décembre 2026 à partir de 20h30.",
-      "url": "https://www.pornichet.fr/agenda/contexte-complet",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
-      "title": "Courses de galop",
-      "place": "Pornichet",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "Samedi 5 décembre 2026",
-      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
-      "title": "M le Maudit",
-      "place": "Pornichet",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "Samedi 5 décembre 2026 à partir de 17h15.",
-      "url": "https://www.pornichet.fr/agenda/m-le-maudit",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
     },
     {
       "title": "Film mystère ? Coup de cœur surprise",
@@ -637,6 +547,16 @@
       "source_key": "pornichet"
     },
     {
+      "title": "Pull en fête",
+      "place": "Le Croisic",
+      "date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "date_label": "18/12/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1969957/pull-en-fete",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
+    },
+    {
       "title": "Humour - Jean-Luc Lemoine - Liquidation",
       "place": "Le Pouliguen",
       "date": "2026-12-18",
@@ -645,16 +565,6 @@
       "url": "https://reservation.labaule-guerande.com/humour-jean-luc-lemoine-liquidation.html",
       "source": "Office de tourisme — billetterie",
       "source_key": "tickets"
-    },
-    {
-      "title": "Yoga du visage",
-      "place": "Pornichet",
-      "date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "date_label": "Vendredi 18 décembre 2026 de 10h45 à 11h45.",
-      "url": "https://www.pornichet.fr/agenda/yoga-du-visage",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
     },
     {
       "title": "Voyage dans le temps",
@@ -697,12 +607,12 @@
       "source_key": "pornichet"
     },
     {
-      "title": "Conférence • Micro-Folie",
+      "title": "Cérémonie patriotique",
       "place": "Le Pouliguen",
       "date": "2027-01-03",
       "end_date": "2027-01-03",
       "date_label": "03/01/2027",
-      "url": "https://www.lepouliguen.fr/evenements/conference-micro-folie-2/",
+      "url": "https://www.lepouliguen.fr/evenements/hommage-aux-morts-pour-la-france/",
       "source": "Ville du Pouliguen",
       "source_key": "pouliguen"
     },
