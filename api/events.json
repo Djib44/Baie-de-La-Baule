@@ -1,6 +1,6 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-05T03:54:50.856028+01:00",
+  "updated": "2026-12-05T12:57:58.409136+01:00",
   "coverage_start": "2026-12-05",
   "coverage_end": "2027-03-05",
   "sources": [
@@ -14,7 +14,7 @@
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
-      "count": 34
+      "count": 33
     },
     {
       "name": "Ville du Pouliguen",
@@ -32,10 +32,40 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 28
+      "count": 40
     }
   ],
   "events": [
+    {
+      "title": "Marché de Noël à Batz-sur-Mer",
+      "place": "Batz-sur-Mer",
+      "date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "date_label": "05/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/marche-de-noel-a-batz-sur-mer-batz-sur-mer-fr-6870863/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Marché de Noël et défilé de tracteurs illuminés",
+      "place": "Camoël",
+      "date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "date_label": "05/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/marche-de-noel-et-defile-de-tracteurs-illumines-camoel-fr-6912356/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Bourse aux jouets",
+      "place": "Guérande",
+      "date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "date_label": "05/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/bourse-aux-jouets-guerande-fr-6912363/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
     {
       "title": "La Hotte du Père Noël",
       "place": "Guérande",
@@ -63,6 +93,16 @@
       "end_date": "2026-12-21",
       "date_label": "Du 18/05/2026 au 21/12/2026",
       "url": "https://www.labaule-guerande.com/offres/ouvrons-les-livres-avec-les-bebes-a-saille-guerande-fr-6263394/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Remparts en lumière - Soirée de lancement des illuminations",
+      "place": "Guérande",
+      "date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "date_label": "05/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/remparts-en-lumiere-soiree-de-lancement-des-illuminations-guerande-fr-6911368/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -127,6 +167,36 @@
       "source_key": "tourism"
     },
     {
+      "title": "Journée nationale d'hommage aux Morts pour la France pendant la guerre d'Algérie et les combats du Maroc et de la Tunisie",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "date_label": "05/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/journee-nationale-dhommage-aux-morts-pour-la-france-pendant-la-guerre-dalgerie-et-les-combats-du-maroc-et-de-la-tunisie-la-baule-escoublac-fr-6833362/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Spectacle pour tout petits « Cabanes »",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "date_label": "05/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/spectacle-pour-tout-petits-cabanes-la-baule-escoublac-fr-6934100/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Téléthon : Un tour, un défi, un don",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "date_label": "05/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/telethon-un-tour-un-defi-un-don-la-baule-escoublac-fr-6931833/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Après-midi : Club lecture",
       "place": "La Turballe",
       "date": "2026-09-09",
@@ -143,6 +213,16 @@
       "end_date": "2026-12-07",
       "date_label": "Du 02/11/2026 au 07/12/2026",
       "url": "https://www.labaule-guerande.com/offres/atelier-numerique-tablette-et-smartphone-la-turballe-fr-6761750/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Bébé bouge !",
+      "place": "La Turballe",
+      "date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "date_label": "05/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/bebe-bouge-la-turballe-fr-6783576/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -175,6 +255,16 @@
       "url": "https://www.lecroisic.fr/fr/ev/748477/1844884/atelier-decriture-9-1",
       "source": "Ville du Croisic",
       "source_key": "croisic"
+    },
+    {
+      "title": "Atelier d'écriture",
+      "place": "Le Croisic",
+      "date": "2026-10-10",
+      "end_date": "2026-12-05",
+      "date_label": "Du 10/10/2026 au 05/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/atelier-decriture-le-croisic-fr-6818117/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
     },
     {
       "title": "Café littéraire",
@@ -317,6 +407,16 @@
       "source_key": "tourism"
     },
     {
+      "title": "Téléthon",
+      "place": "Piriac-sur-Mer",
+      "date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "date_label": "05/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/telethon-piriac-sur-mer-fr-6030289/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Contexte - Complet",
       "place": "Pornichet",
       "date": "2026-12-05",
@@ -375,6 +475,26 @@
       "url": "https://www.pornichet.fr/agenda/un-avant-gout-de-noel",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
+    },
+    {
+      "title": "Atelier tricot & Co",
+      "place": "Pénestin",
+      "date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "date_label": "05/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/atelier-tricot-co-penestin-fr-6176828/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Bal Folk",
+      "place": "Pénestin",
+      "date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "date_label": "05/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/bal-folk-penestin-fr-6178233/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
     },
     {
       "title": "Puzzle Participatif",
@@ -483,6 +603,26 @@
       "end_date": "2026-12-08",
       "date_label": "Mardi 8 décembre 2026",
       "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Bal gourmand",
+      "place": "Pornichet",
+      "date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "date_label": "Vendredi 11 décembre 2026, à partir de 14h30.",
+      "url": "https://www.pornichet.fr/agenda/bal-gourmand",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Du vent dans le rythme",
+      "place": "Pornichet",
+      "date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "date_label": "Vendredi 11 décembre 2026 à partir de 18h.",
+      "url": "https://www.pornichet.fr/agenda/du-vent-dans-le-rythme",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
     },
