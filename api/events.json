@@ -1,15 +1,9 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-05T12:57:58.409136+01:00",
+  "updated": "2026-12-05T21:29:57.599591+01:00",
   "coverage_start": "2026-12-05",
   "coverage_end": "2027-03-05",
   "sources": [
-    {
-      "name": "Ville du Croisic",
-      "url": "https://www.lecroisic.fr/fr/",
-      "status": "ok",
-      "count": 12
-    },
     {
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
@@ -17,16 +11,22 @@
       "count": 33
     },
     {
-      "name": "Ville du Pouliguen",
-      "url": "https://www.lepouliguen.fr/evenements/",
+      "name": "Ville du Croisic",
+      "url": "https://www.lecroisic.fr/fr/",
       "status": "ok",
-      "count": 1
+      "count": 12
     },
     {
       "name": "Office de tourisme — billetterie",
       "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
       "status": "ok",
       "count": 15
+    },
+    {
+      "name": "Ville du Pouliguen",
+      "url": "https://www.lepouliguen.fr/evenements/",
+      "status": "ok",
+      "count": 1
     },
     {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
@@ -369,9 +369,9 @@
     {
       "title": "Théâtre : Les Caprices de Cupidon",
       "place": "Mesquer",
-      "date": "2026-11-29",
-      "end_date": "2026-12-06",
-      "date_label": "Du 29/11/2026 au 06/12/2026",
+      "date": "2026-11-27",
+      "end_date": "2026-12-05",
+      "date_label": "Du 27/11/2026 au 05/12/2026",
       "url": "https://www.labaule-guerande.com/offres/theatre-les-caprices-de-cupidon-mesquer-fr-6844511/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
@@ -379,9 +379,9 @@
     {
       "title": "Théâtre : Les Caprices de Cupidon",
       "place": "Mesquer",
-      "date": "2026-11-27",
-      "end_date": "2026-12-05",
-      "date_label": "Du 27/11/2026 au 05/12/2026",
+      "date": "2026-11-29",
+      "end_date": "2026-12-06",
+      "date_label": "Du 29/11/2026 au 06/12/2026",
       "url": "https://www.labaule-guerande.com/offres/theatre-les-caprices-de-cupidon-mesquer-fr-6844511/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
