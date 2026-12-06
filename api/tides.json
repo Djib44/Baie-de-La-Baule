@@ -1,30 +1,23 @@
 {
   "source": "maree.info Pornichet / fallback Ville de Pornichet",
-  "updated": "2026-12-05T21:30:09.114039+01:00",
+  "updated": "2026-12-06T03:21:26.134988+01:00",
   "next": [
-    {
-      "type": "PM",
-      "date": "2026-12-06",
-      "time": "02:27",
-      "height": 4.83,
-      "coefficient": 64
-    },
     {
       "type": "BM",
       "date": "2026-12-06",
       "time": "08:47",
       "height": 1.69,
       "coefficient": 64
-    }
-  ],
-  "week": [
+    },
     {
       "type": "PM",
       "date": "2026-12-06",
-      "time": "02:27",
-      "height": 4.83,
-      "coefficient": 64
-    },
+      "time": "14:54",
+      "height": 4.85,
+      "coefficient": 66
+    }
+  ],
+  "week": [
     {
       "type": "BM",
       "date": "2026-12-06",
@@ -178,6 +171,34 @@
       "time": "17:43",
       "height": 4.89,
       "coefficient": 71
+    },
+    {
+      "type": "BM",
+      "date": "2026-12-12",
+      "time": "00:15",
+      "height": 1.71,
+      "coefficient": 69
+    },
+    {
+      "type": "PM",
+      "date": "2026-12-12",
+      "time": "05:56",
+      "height": 5.08,
+      "coefficient": 69
+    },
+    {
+      "type": "BM",
+      "date": "2026-12-12",
+      "time": "12:40",
+      "height": 1.63,
+      "coefficient": 69
+    },
+    {
+      "type": "PM",
+      "date": "2026-12-12",
+      "time": "18:15",
+      "height": 4.79,
+      "coefficient": 67
     }
   ]
 }

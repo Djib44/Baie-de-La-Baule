@@ -1,14 +1,14 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-05T21:29:57.599591+01:00",
-  "coverage_start": "2026-12-05",
-  "coverage_end": "2027-03-05",
+  "updated": "2026-12-06T03:21:18.362063+01:00",
+  "coverage_start": "2026-12-06",
+  "coverage_end": "2027-03-06",
   "sources": [
     {
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
-      "count": 33
+      "count": 28
     },
     {
       "name": "Ville du Croisic",
@@ -20,7 +20,7 @@
       "name": "Office de tourisme — billetterie",
       "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
       "status": "ok",
-      "count": 15
+      "count": 16
     },
     {
       "name": "Ville du Pouliguen",
@@ -32,40 +32,10 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 40
+      "count": 26
     }
   ],
   "events": [
-    {
-      "title": "Marché de Noël à Batz-sur-Mer",
-      "place": "Batz-sur-Mer",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "05/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/marche-de-noel-a-batz-sur-mer-batz-sur-mer-fr-6870863/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Marché de Noël et défilé de tracteurs illuminés",
-      "place": "Camoël",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "05/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/marche-de-noel-et-defile-de-tracteurs-illumines-camoel-fr-6912356/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Bourse aux jouets",
-      "place": "Guérande",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "05/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/bourse-aux-jouets-guerande-fr-6912363/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
     {
       "title": "La Hotte du Père Noël",
       "place": "Guérande",
@@ -93,26 +63,6 @@
       "end_date": "2026-12-21",
       "date_label": "Du 18/05/2026 au 21/12/2026",
       "url": "https://www.labaule-guerande.com/offres/ouvrons-les-livres-avec-les-bebes-a-saille-guerande-fr-6263394/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Remparts en lumière - Soirée de lancement des illuminations",
-      "place": "Guérande",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "05/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/remparts-en-lumiere-soiree-de-lancement-des-illuminations-guerande-fr-6911368/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Soirée raclette",
-      "place": "Guérande",
-      "date": "2026-12-04",
-      "end_date": "2026-12-05",
-      "date_label": "Du 04/12/2026 au 05/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/soiree-raclette-guerande-fr-6754019/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -167,36 +117,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Journée nationale d'hommage aux Morts pour la France pendant la guerre d'Algérie et les combats du Maroc et de la Tunisie",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "05/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/journee-nationale-dhommage-aux-morts-pour-la-france-pendant-la-guerre-dalgerie-et-les-combats-du-maroc-et-de-la-tunisie-la-baule-escoublac-fr-6833362/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Spectacle pour tout petits « Cabanes »",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "05/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/spectacle-pour-tout-petits-cabanes-la-baule-escoublac-fr-6934100/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Téléthon : Un tour, un défi, un don",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "05/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/telethon-un-tour-un-defi-un-don-la-baule-escoublac-fr-6931833/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Après-midi : Club lecture",
       "place": "La Turballe",
       "date": "2026-09-09",
@@ -213,16 +133,6 @@
       "end_date": "2026-12-07",
       "date_label": "Du 02/11/2026 au 07/12/2026",
       "url": "https://www.labaule-guerande.com/offres/atelier-numerique-tablette-et-smartphone-la-turballe-fr-6761750/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Bébé bouge !",
-      "place": "La Turballe",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "05/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/bebe-bouge-la-turballe-fr-6783576/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -247,26 +157,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Atelier d'écriture",
-      "place": "Le Croisic",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "05/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1844884/atelier-decriture-9-1",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
-      "title": "Atelier d'écriture",
-      "place": "Le Croisic",
-      "date": "2026-10-10",
-      "end_date": "2026-12-05",
-      "date_label": "Du 10/10/2026 au 05/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/atelier-decriture-le-croisic-fr-6818117/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Café littéraire",
       "place": "Le Croisic",
       "date": "2026-09-29",
@@ -277,32 +167,12 @@
       "source_key": "tourism"
     },
     {
-      "title": "Hommage aux Morts pour la France",
-      "place": "Le Croisic",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "05/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1784382/hommage-aux-morts-pour-la-france",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
       "title": "Les bêtises du lutin farceur",
       "place": "Le Croisic",
       "date": "2026-12-01",
       "end_date": "2026-12-31",
       "date_label": "Du 01/12/2026 au 31/12/2026",
       "url": "https://www.lecroisic.fr/fr/ev/748477/1969931/les-betises-du-lutin-farceur",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
-      "title": "Téléthon 2026",
-      "place": "Le Croisic",
-      "date": "2026-12-04",
-      "end_date": "2026-12-06",
-      "date_label": "Du 04/12/2026 au 06/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1779806/telethon-2026-1",
       "source": "Ville du Croisic",
       "source_key": "croisic"
     },
@@ -369,16 +239,6 @@
     {
       "title": "Théâtre : Les Caprices de Cupidon",
       "place": "Mesquer",
-      "date": "2026-11-27",
-      "end_date": "2026-12-05",
-      "date_label": "Du 27/11/2026 au 05/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/theatre-les-caprices-de-cupidon-mesquer-fr-6844511/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Théâtre : Les Caprices de Cupidon",
-      "place": "Mesquer",
       "date": "2026-11-29",
       "end_date": "2026-12-06",
       "date_label": "Du 29/11/2026 au 06/12/2026",
@@ -389,9 +249,9 @@
     {
       "title": "Théâtre - Les Caprices de Cupidon",
       "place": "Mesquer Quimiac",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "05/12/2026",
+      "date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "date_label": "06/12/2026",
       "url": "https://reservation.labaule-guerande.com/theatre-les-caprices-de-cupidon.html",
       "source": "Office de tourisme — billetterie",
       "source_key": "tickets"
@@ -407,36 +267,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Téléthon",
-      "place": "Piriac-sur-Mer",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "05/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/telethon-piriac-sur-mer-fr-6030289/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Contexte - Complet",
-      "place": "Pornichet",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "Samedi 5 décembre 2026 à partir de 20h30.",
-      "url": "https://www.pornichet.fr/agenda/contexte-complet",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
-      "title": "Courses de galop",
-      "place": "Pornichet",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "Samedi 5 décembre 2026",
-      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
       "title": "Exposition d'Alex W. Inker",
       "place": "Pornichet",
       "date": "2026-12-01",
@@ -447,22 +277,12 @@
       "source_key": "pornichet"
     },
     {
-      "title": "Grignote livres",
+      "title": "Marché de Noël",
       "place": "Pornichet",
-      "date": "2026-12-02",
-      "end_date": "2026-12-05",
-      "date_label": "Du mercredi 2 au samedi 5 décembre 2026 à partir de 10h30.",
-      "url": "https://www.pornichet.fr/agenda/grignote-livres",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
-      "title": "M le Maudit",
-      "place": "Pornichet",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "Samedi 5 décembre 2026 à partir de 17h15.",
-      "url": "https://www.pornichet.fr/agenda/m-le-maudit",
+      "date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "date_label": "Dimanche 6 décembre 2026, de 11h à 21h.",
+      "url": "https://www.pornichet.fr/agenda/marche-de-noel-0",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
     },
@@ -475,26 +295,6 @@
       "url": "https://www.pornichet.fr/agenda/un-avant-gout-de-noel",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
-    },
-    {
-      "title": "Atelier tricot & Co",
-      "place": "Pénestin",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "05/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/atelier-tricot-co-penestin-fr-6176828/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Bal Folk",
-      "place": "Pénestin",
-      "date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_label": "05/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/bal-folk-penestin-fr-6178233/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
     },
     {
       "title": "Puzzle Participatif",
@@ -707,6 +507,36 @@
       "source_key": "tickets"
     },
     {
+      "title": "Papoutsi",
+      "place": "Le Croisic",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_label": "19/12/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1969970/papoutsi",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
+    },
+    {
+      "title": "Un Noël de Breizh",
+      "place": "Le Croisic",
+      "date": "2026-12-19",
+      "end_date": "2026-12-22",
+      "date_label": "Du 19/12/2026 au 22/12/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/2029757/un-noel-de-breizh",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
+    },
+    {
+      "title": "Vide-dressing",
+      "place": "Le Croisic",
+      "date": "2026-12-19",
+      "end_date": "2026-12-20",
+      "date_label": "Du 19/12/2026 au 20/12/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1936612/vide-dressing-18",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
+    },
+    {
       "title": "Voyage dans le temps",
       "place": "Pornichet",
       "date": "2026-12-19",
@@ -747,12 +577,12 @@
       "source_key": "pornichet"
     },
     {
-      "title": "Cérémonie patriotique",
+      "title": "Nouvelle collection • Micro-Folie",
       "place": "Le Pouliguen",
       "date": "2027-01-03",
       "end_date": "2027-01-03",
       "date_label": "03/01/2027",
-      "url": "https://www.lepouliguen.fr/evenements/hommage-aux-morts-pour-la-france/",
+      "url": "https://www.lepouliguen.fr/evenements/nouvelle-collection-micro-folie-4/",
       "source": "Ville du Pouliguen",
       "source_key": "pouliguen"
     },
@@ -883,6 +713,16 @@
       "end_date": "2027-03-04",
       "date_label": "04/03/2027",
       "url": "https://reservation.labaule-guerande.com/lecture-musicale-et-piano-le-roman-d-anna-jeudis-de-la-chapelle.html",
+      "source": "Office de tourisme — billetterie",
+      "source_key": "tickets"
+    },
+    {
+      "title": "Concert - Le choeur des femmes + Duo Circelles",
+      "place": "Pénestin",
+      "date": "2027-03-06",
+      "end_date": "2027-03-06",
+      "date_label": "06/03/2027",
+      "url": "https://reservation.labaule-guerande.com/concert-le-choeur-des-femmes-duo-circelles.html",
       "source": "Office de tourisme — billetterie",
       "source_key": "tickets"
     }

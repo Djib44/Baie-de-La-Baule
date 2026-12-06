@@ -3,13 +3,13 @@
   "reference": "Saint-Nazaire",
   "code_zone": "44184",
   "updated": "2026-12-05T16:16:34.860+01:00",
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "index": 4,
   "label": "mauvais",
   "color": "#ff5050",
   "pollutants": {
     "NO2": 1,
-    "O3": 2,
+    "O3": 1,
     "PM10": 2,
     "PM2.5": 4,
     "SO2": 1
