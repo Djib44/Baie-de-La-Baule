@@ -1,20 +1,20 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-06T03:21:18.362063+01:00",
+  "updated": "2026-12-06T12:55:05.955975+01:00",
   "coverage_start": "2026-12-06",
   "coverage_end": "2027-03-06",
   "sources": [
-    {
-      "name": "Pornichet Tourisme",
-      "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
-      "status": "ok",
-      "count": 28
-    },
     {
       "name": "Ville du Croisic",
       "url": "https://www.lecroisic.fr/fr/",
       "status": "ok",
       "count": 12
+    },
+    {
+      "name": "Pornichet Tourisme",
+      "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
+      "status": "ok",
+      "count": 28
     },
     {
       "name": "Office de tourisme — billetterie",
@@ -32,10 +32,50 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 26
+      "count": 37
     }
   ],
   "events": [
+    {
+      "title": "Marché de Noël école Jacques Raux",
+      "place": "Assérac",
+      "date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "date_label": "06/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/marche-de-noel-ecole-jacques-raux-asserac-fr-6912355/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Marches pour le Téléthon",
+      "place": "Férel",
+      "date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "date_label": "06/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/marches-pour-le-telethon-ferel-fr-6916559/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Marché de Noël",
+      "place": "Férel",
+      "date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "date_label": "06/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/marche-de-noel-ferel-fr-6893940/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Concert de Noël",
+      "place": "Guérande",
+      "date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "date_label": "06/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/concert-de-noel-guerande-fr-6879269/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
     {
       "title": "La Hotte du Père Noël",
       "place": "Guérande",
@@ -117,6 +157,26 @@
       "source_key": "tourism"
     },
     {
+      "title": "Les Ateliers Cocktail au Saint-Christophe",
+      "place": "La Baule-Escoublac",
+      "date": "2026-09-27",
+      "end_date": "2026-12-06",
+      "date_label": "Du 27/09/2026 au 06/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/les-ateliers-cocktail-au-saint-christophe-la-baule-escoublac-fr-6030077/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Offenbach, en folie",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "date_label": "06/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/offenbach-en-folie-la-baule-escoublac-fr-6273669/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Après-midi : Club lecture",
       "place": "La Turballe",
       "date": "2026-09-09",
@@ -133,6 +193,26 @@
       "end_date": "2026-12-07",
       "date_label": "Du 02/11/2026 au 07/12/2026",
       "url": "https://www.labaule-guerande.com/offres/atelier-numerique-tablette-et-smartphone-la-turballe-fr-6761750/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Concert de Noël Les Choralines - Korholen à l'église Sainte-Anne La Turballe",
+      "place": "La Turballe",
+      "date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "date_label": "06/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/concert-de-noel-les-choralines-korholen-a-leglise-sainte-anne-la-turballe-la-turballe-fr-6943184/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Marché de Noël",
+      "place": "La Turballe",
+      "date": "2026-12-05",
+      "end_date": "2026-12-06",
+      "date_label": "Du 05/12/2026 au 06/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/marche-de-noel-la-turballe-fr-6030151/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -183,6 +263,16 @@
       "end_date": "2026-12-06",
       "date_label": "Du 04/12/2026 au 06/12/2026",
       "url": "https://www.labaule-guerande.com/offres/telethon-2026-le-croisic-le-croisic-fr-6473672/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Micro-visite",
+      "place": "Le Pouliguen",
+      "date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "date_label": "06/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/micro-visite-le-pouliguen-fr-6940285/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -297,6 +387,16 @@
       "source_key": "pornichet"
     },
     {
+      "title": "Brunch dominical au Bateau Livre",
+      "place": "Pénestin",
+      "date": "2026-11-01",
+      "end_date": "2026-12-06",
+      "date_label": "Du 01/11/2026 au 06/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/brunch-dominical-au-bateau-livre-penestin-fr-6357028/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Puzzle Participatif",
       "place": "Pénestin",
       "date": "2026-01-01",
@@ -343,6 +443,16 @@
       "end_date": "2026-12-31",
       "date_label": "Du 01/01/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/parcours-permanent-dorientation-ppo-au-lac-de-saint-lyphard-saint-lyphard-fr-6190944/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Village de Noël de Kerhinet",
+      "place": "Saint-Lyphard",
+      "date": "2026-12-05",
+      "end_date": "2026-12-06",
+      "date_label": "Du 05/12/2026 au 06/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/village-de-noel-de-kerhinet-saint-lyphard-fr-6877498/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
