@@ -1,8 +1,8 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-08T19:26:46.788543+01:00",
-  "coverage_start": "2026-12-08",
-  "coverage_end": "2027-03-08",
+  "updated": "2026-12-09T06:46:33.891353+01:00",
+  "coverage_start": "2026-12-09",
+  "coverage_end": "2027-03-09",
   "sources": [
     {
       "name": "Ville du Croisic",
@@ -14,13 +14,13 @@
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
-      "count": 30
+      "count": 27
     },
     {
       "name": "Office de tourisme — billetterie",
       "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
       "status": "ok",
-      "count": 15
+      "count": 14
     },
     {
       "name": "Ville du Pouliguen",
@@ -32,7 +32,7 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 30
+      "count": 32
     }
   ],
   "events": [
@@ -47,12 +47,32 @@
       "source_key": "tourism"
     },
     {
-      "title": "Concert - Souvenirs de Grèce",
+      "title": "Exposition Couleurs de Noël",
+      "place": "Batz-sur-Mer",
+      "date": "2026-12-09",
+      "end_date": "2026-12-15",
+      "date_label": "Du 09/12/2026 au 15/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/exposition-couleurs-de-noel-batz-sur-mer-fr-6918609/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Jeux XXL à Batz-sur-Mer !",
+      "place": "Batz-sur-Mer",
+      "date": "2026-08-01",
+      "end_date": "2026-12-09",
+      "date_label": "Du 01/08/2026 au 09/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/jeux-xxl-a-batz-sur-mer-batz-sur-mer-fr-6210405/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Ciné m'accueille - \"Astérix et le royaume de Nubie\"",
       "place": "Guérande",
-      "date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "date_label": "08/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/concert-souvenirs-de-grece-guerande-fr-6422382/",
+      "date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "date_label": "09/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/cine-maccueille-asterix-et-le-royaume-de-nubie-guerande-fr-6912373/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -93,6 +113,16 @@
       "end_date": "2026-12-21",
       "date_label": "Du 18/05/2026 au 21/12/2026",
       "url": "https://www.labaule-guerande.com/offres/ouvrons-les-livres-avec-les-bebes-a-saille-guerande-fr-6263394/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "P'tit déj pour bébés lecteurs - Spécial Noël",
+      "place": "Guérande",
+      "date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "date_label": "09/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/ptit-dej-pour-bebes-lecteurs-special-noel-guerande-fr-6912367/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -147,6 +177,16 @@
       "source_key": "tourism"
     },
     {
+      "title": "Le repas des aînés baulois 2026",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-09",
+      "end_date": "2026-12-11",
+      "date_label": "Du 09/12/2026 au 11/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/le-repas-des-aines-baulois-2026-la-baule-escoublac-fr-6916565/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Après-midi : Club lecture",
       "place": "La Turballe",
       "date": "2026-09-09",
@@ -177,46 +217,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Avant-première : Changer l'eau des fleurs",
-      "place": "Le Croisic",
-      "date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "date_label": "08/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/avant-premiere-changer-leau-des-fleurs-le-croisic-fr-6928839/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Café littéraire",
-      "place": "Le Croisic",
-      "date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "date_label": "08/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/393837/cafe-litteraire-7",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
-      "title": "Café littéraire",
-      "place": "Le Croisic",
-      "date": "2026-09-29",
-      "end_date": "2026-12-08",
-      "date_label": "Du 29/09/2026 au 08/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/cafe-litteraire-le-croisic-fr-6402803/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Changer l'eau des fleurs - Avant-première",
-      "place": "Le Croisic",
-      "date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "date_label": "08/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1593503/changer-l-eau-des-fleurs-avant-premiere",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
       "title": "Les bêtises du lutin farceur",
       "place": "Le Croisic",
       "date": "2026-12-01",
@@ -235,16 +235,6 @@
       "url": "https://www.labaule-guerande.com/offres/musee-numerique-nouvelle-collection-le-pouliguen-fr-6870861/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
-    },
-    {
-      "title": "Théâtre - Les étoile filantes ne font que passer - Mardis de Baudry",
-      "place": "Le Pouliguen",
-      "date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "date_label": "08/12/2026",
-      "url": "https://reservation.labaule-guerande.com/theatre-les-etoile-filantes-ne-font-que-passer-mardis-de-baudry.html",
-      "source": "Office de tourisme — billetterie",
-      "source_key": "tickets"
     },
     {
       "title": "Exposition de Guillaume QUERRE",
@@ -307,16 +297,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Courses de galop",
-      "place": "Pornichet",
-      "date": "2026-12-08",
-      "end_date": "2026-12-08",
-      "date_label": "Mardi 8 décembre 2026",
-      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
       "title": "Exposition d'Alex W. Inker",
       "place": "Pornichet",
       "date": "2026-12-01",
@@ -353,6 +333,16 @@
       "end_date": "2026-12-12",
       "date_label": "Du 01/09/2026 au 12/12/2026",
       "url": "https://www.labaule-guerande.com/offres/zicotek-penestin-fr-6713885/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Cinéma tout public : La Vénus Électrique",
+      "place": "Saint-Lyphard",
+      "date": "2026-12-09",
+      "end_date": "2026-12-09",
+      "date_label": "09/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/cinema-tout-public-la-venus-electrique-saint-lyphard-fr-6030103/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -517,6 +507,16 @@
       "source_key": "tickets"
     },
     {
+      "title": "Atelier créatif",
+      "place": "Le Croisic",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_label": "19/12/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1661467/atelier-creatif-27",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
+    },
+    {
       "title": "Papoutsi",
       "place": "Le Croisic",
       "date": "2026-12-19",
@@ -575,6 +575,16 @@
       "url": "https://reservation.labaule-guerande.com/theatre-je-t-aime-banane.html",
       "source": "Office de tourisme — billetterie",
       "source_key": "tickets"
+    },
+    {
+      "title": "Créneaux Switch Noël",
+      "place": "Le Croisic",
+      "date": "2026-12-22",
+      "end_date": "2027-01-02",
+      "date_label": "Du 22/12/2026 au 02/01/2027",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1969996/creneaux-switch-noel",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
     },
     {
       "title": "Courses de galop",
