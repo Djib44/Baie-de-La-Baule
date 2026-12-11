@@ -1,8 +1,8 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-11T06:53:16.868689+01:00",
-  "coverage_start": "2026-12-11",
-  "coverage_end": "2027-03-11",
+  "updated": "2026-12-12T00:30:50.952488+01:00",
+  "coverage_start": "2026-12-12",
+  "coverage_end": "2027-03-12",
   "sources": [
     {
       "name": "Ville du Croisic",
@@ -14,13 +14,7 @@
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
-      "count": 26
-    },
-    {
-      "name": "Ville du Pouliguen",
-      "url": "https://www.lepouliguen.fr/evenements/",
-      "status": "ok",
-      "count": 1
+      "count": 22
     },
     {
       "name": "Office de tourisme — billetterie",
@@ -29,10 +23,16 @@
       "count": 14
     },
     {
+      "name": "Ville du Pouliguen",
+      "url": "https://www.lepouliguen.fr/evenements/",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 27
+      "count": 26
     }
   ],
   "events": [
@@ -147,16 +147,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Le repas des aînés baulois 2026",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-09",
-      "end_date": "2026-12-11",
-      "date_label": "Du 09/12/2026 au 11/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/le-repas-des-aines-baulois-2026-la-baule-escoublac-fr-6916565/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Noël magique ! 13e Marché de Noël d'Escoublac",
       "place": "La Baule-Escoublac",
       "date": "2026-12-10",
@@ -257,22 +247,12 @@
       "source_key": "tourism"
     },
     {
-      "title": "Bal gourmand",
+      "title": "Bask'in Pornichet",
       "place": "Pornichet",
-      "date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "date_label": "Vendredi 11 décembre 2026, à partir de 14h30.",
-      "url": "https://www.pornichet.fr/agenda/bal-gourmand",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
-      "title": "Du vent dans le rythme",
-      "place": "Pornichet",
-      "date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "date_label": "Vendredi 11 décembre 2026 à partir de 18h.",
-      "url": "https://www.pornichet.fr/agenda/du-vent-dans-le-rythme",
+      "date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "date_label": "Samedi 12 décembre 2026, à 14h.",
+      "url": "https://www.pornichet.fr/agenda/baskin-pornichet",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
     },
@@ -287,22 +267,12 @@
       "source_key": "pornichet"
     },
     {
-      "title": "Matinée jeux",
+      "title": "Les Nocturnes d'entre plages et chemins creux",
       "place": "Pornichet",
-      "date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "date_label": "Vendredi 11 décembre 2026 de 10h à 12h30.",
-      "url": "https://www.pornichet.fr/agenda/matinee-jeux",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
-      "title": "Soirée Jeux de Société",
-      "place": "Pornichet",
-      "date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "date_label": "Vendredi 11 décembre 2026, à partir de 20h.",
-      "url": "https://www.pornichet.fr/agenda/soiree-jeux-de-societe",
+      "date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "date_label": "Samedi 12 décembre 2026.",
+      "url": "https://www.pornichet.fr/agenda/les-nocturnes-dentre-plages-et-chemins-creux",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
     },
@@ -467,21 +437,11 @@
       "source_key": "tickets"
     },
     {
-      "title": "Marché de Noël",
-      "place": "Pornichet",
-      "date": "2026-12-18",
-      "end_date": "2026-12-27",
-      "date_label": "Du 18/12 au 27/12/2026, tous les jours de 10h à 22h.",
-      "url": "https://www.pornichet.fr/agenda/marche-de-noel",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
       "title": "Yoga du visage",
       "place": "Pornichet",
       "date": "2026-12-18",
       "end_date": "2026-12-18",
-      "date_label": "Vendredi 18 décembre 2026 de 10h45 à 11h45.",
+      "date_label": "Vendredi 18 décembre 2026, de 10h45 à 11h45.",
       "url": "https://www.pornichet.fr/agenda/yoga-du-visage",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
@@ -541,7 +501,7 @@
       "place": "Pornichet",
       "date": "2026-12-19",
       "end_date": "2026-12-19",
-      "date_label": "Samedi 19 décembre 2026 de 14h30 à 16h.",
+      "date_label": "Samedi 19 décembre 2026, de 14h30 à 16h.",
       "url": "https://www.pornichet.fr/agenda/voyage-dans-le-temps",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
@@ -601,7 +561,7 @@
       "place": "Pornichet",
       "date": "2027-01-15",
       "end_date": "2027-01-15",
-      "date_label": "Vendredi 15 janvier 2027 de 10h à 12h30.",
+      "date_label": "Vendredi 15 janvier 2027, de 10h à 12h30.",
       "url": "https://www.pornichet.fr/agenda/matinee-jeux",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
@@ -641,7 +601,7 @@
       "place": "Pornichet",
       "date": "2027-02-12",
       "end_date": "2027-02-12",
-      "date_label": "Vendredi 12 février 2027 de 10h à 12h30.",
+      "date_label": "Vendredi 12 février 2027, de 10h à 12h30.",
       "url": "https://www.pornichet.fr/agenda/matinee-jeux",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
