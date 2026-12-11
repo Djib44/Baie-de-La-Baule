@@ -1,8 +1,8 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-10T10:38:36.518404+01:00",
-  "coverage_start": "2026-12-10",
-  "coverage_end": "2027-03-10",
+  "updated": "2026-12-11T06:53:16.868689+01:00",
+  "coverage_start": "2026-12-11",
+  "coverage_end": "2027-03-11",
   "sources": [
     {
       "name": "Ville du Croisic",
@@ -14,7 +14,7 @@
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
-      "count": 25
+      "count": 26
     },
     {
       "name": "Ville du Pouliguen",
@@ -32,7 +32,7 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 29
+      "count": 27
     }
   ],
   "events": [
@@ -113,16 +113,6 @@
       "end_date": "2026-12-31",
       "date_label": "Du 01/01/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/jeu-de-piste-numerique-baludik-herbignac-herbignac-fr-6030066/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Beethoven, génie et révolution",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "date_label": "10/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/beethoven-genie-et-revolution-la-baule-escoublac-fr-6764500/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -247,16 +237,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Randos Douces",
-      "place": "Mesquer",
-      "date": "2026-10-01",
-      "end_date": "2026-12-10",
-      "date_label": "Du 01/10/2026 au 10/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/randos-douces-mesquer-fr-6030101/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Boîte aux lettres du Père Noël",
       "place": "Piriac-sur-Mer",
       "date": "2026-12-04",
@@ -277,12 +257,52 @@
       "source_key": "tourism"
     },
     {
+      "title": "Bal gourmand",
+      "place": "Pornichet",
+      "date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "date_label": "Vendredi 11 décembre 2026, à partir de 14h30.",
+      "url": "https://www.pornichet.fr/agenda/bal-gourmand",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Du vent dans le rythme",
+      "place": "Pornichet",
+      "date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "date_label": "Vendredi 11 décembre 2026 à partir de 18h.",
+      "url": "https://www.pornichet.fr/agenda/du-vent-dans-le-rythme",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
       "title": "Exposition d'Alex W. Inker",
       "place": "Pornichet",
       "date": "2026-12-01",
       "end_date": "2026-12-31",
       "date_label": "Du 01/12 au 31/12/2026 le mardi et mercredi de 10h à 12h30 et de 15h30 à 18h. Le jeudi de 10h à 14h. Le vendredi de 10h à 12h30 et de 15h30 à 19h. Le samedi de 10h à 12h30 et de 15h30 à 18h.",
       "url": "https://www.pornichet.fr/agenda/exposition-dalex-w-inker",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Matinée jeux",
+      "place": "Pornichet",
+      "date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "date_label": "Vendredi 11 décembre 2026 de 10h à 12h30.",
+      "url": "https://www.pornichet.fr/agenda/matinee-jeux",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Soirée Jeux de Société",
+      "place": "Pornichet",
+      "date": "2026-12-11",
+      "end_date": "2026-12-11",
+      "date_label": "Vendredi 11 décembre 2026, à partir de 20h.",
+      "url": "https://www.pornichet.fr/agenda/soiree-jeux-de-societe",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
     },
@@ -345,46 +365,6 @@
       "url": "https://www.labaule-guerande.com/offres/parcours-permanent-dorientation-ppo-au-lac-de-saint-lyphard-saint-lyphard-fr-6190944/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
-    },
-    {
-      "title": "Bal gourmand",
-      "place": "Pornichet",
-      "date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "date_label": "Vendredi 11 décembre 2026, à partir de 14h30.",
-      "url": "https://www.pornichet.fr/agenda/bal-gourmand",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
-      "title": "Du vent dans le rythme",
-      "place": "Pornichet",
-      "date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "date_label": "Vendredi 11 décembre 2026 à partir de 18h.",
-      "url": "https://www.pornichet.fr/agenda/du-vent-dans-le-rythme",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
-      "title": "Matinée jeux",
-      "place": "Pornichet",
-      "date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "date_label": "Vendredi 11 décembre 2026 de 10h à 12h30.",
-      "url": "https://www.pornichet.fr/agenda/matinee-jeux",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
-      "title": "Soirée Jeux de Société",
-      "place": "Pornichet",
-      "date": "2026-12-11",
-      "end_date": "2026-12-11",
-      "date_label": "Vendredi 11 décembre 2026, à partir de 20h.",
-      "url": "https://www.pornichet.fr/agenda/soiree-jeux-de-societe",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
     },
     {
       "title": "Goûter de Noël",
@@ -485,6 +465,26 @@
       "url": "https://reservation.labaule-guerande.com/humour-jean-luc-lemoine-liquidation.html",
       "source": "Office de tourisme — billetterie",
       "source_key": "tickets"
+    },
+    {
+      "title": "Marché de Noël",
+      "place": "Pornichet",
+      "date": "2026-12-18",
+      "end_date": "2026-12-27",
+      "date_label": "Du 18/12 au 27/12/2026, tous les jours de 10h à 22h.",
+      "url": "https://www.pornichet.fr/agenda/marche-de-noel",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Yoga du visage",
+      "place": "Pornichet",
+      "date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "date_label": "Vendredi 18 décembre 2026 de 10h45 à 11h45.",
+      "url": "https://www.pornichet.fr/agenda/yoga-du-visage",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
     },
     {
       "title": "Atelier créatif",
