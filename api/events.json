@@ -1,20 +1,20 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-12T00:30:50.952488+01:00",
+  "updated": "2026-12-12T15:48:30.349837+01:00",
   "coverage_start": "2026-12-12",
   "coverage_end": "2027-03-12",
   "sources": [
+    {
+      "name": "Pornichet Tourisme",
+      "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
+      "status": "ok",
+      "count": 27
+    },
     {
       "name": "Ville du Croisic",
       "url": "https://www.lecroisic.fr/fr/",
       "status": "ok",
       "count": 12
-    },
-    {
-      "name": "Pornichet Tourisme",
-      "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
-      "status": "ok",
-      "count": 22
     },
     {
       "name": "Office de tourisme — billetterie",
@@ -32,7 +32,7 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 26
+      "count": 37
     }
   ],
   "events": [
@@ -157,6 +157,16 @@
       "source_key": "tourism"
     },
     {
+      "title": "The Lord of the Rings & The Hobbit - A Symphonic expérience",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "date_label": "12/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/the-lord-of-the-rings-the-hobbit-a-symphonic-experience-la-baule-escoublac-fr-6928845/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Après-midi : Club lecture",
       "place": "La Turballe",
       "date": "2026-09-09",
@@ -187,6 +197,26 @@
       "source_key": "tourism"
     },
     {
+      "title": "Repas partagé anti-gaspi",
+      "place": "La Turballe",
+      "date": "2026-11-07",
+      "end_date": "2026-12-12",
+      "date_label": "Du 07/11/2026 au 12/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/repas-partage-anti-gaspi-la-turballe-fr-6030350/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Téléthon Matchs de Handibasket",
+      "place": "La Turballe",
+      "date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "date_label": "12/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/telethon-matchs-de-handibasket-la-turballe-fr-6928843/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Les bêtises du lutin farceur",
       "place": "Le Croisic",
       "date": "2026-12-01",
@@ -195,6 +225,16 @@
       "url": "https://www.lecroisic.fr/fr/ev/748477/1969931/les-betises-du-lutin-farceur",
       "source": "Ville du Croisic",
       "source_key": "croisic"
+    },
+    {
+      "title": "Rendez-vous des lecteurs",
+      "place": "Le Pouliguen",
+      "date": "2026-10-03",
+      "end_date": "2026-12-12",
+      "date_label": "Du 03/10/2026 au 12/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/rendez-vous-des-lecteurs-le-pouliguen-fr-6812742/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
     },
     {
       "title": "Exposition de Guillaume QUERRE",
@@ -247,6 +287,16 @@
       "source_key": "tourism"
     },
     {
+      "title": "Noël en chansons avec Mosaïque",
+      "place": "Piriac-sur-Mer",
+      "date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "date_label": "12/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/noel-en-chansons-avec-mosaique-piriac-sur-mer-fr-6893935/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Bask'in Pornichet",
       "place": "Pornichet",
       "date": "2026-12-12",
@@ -277,6 +327,26 @@
       "source_key": "pornichet"
     },
     {
+      "title": "Atelier de Noël",
+      "place": "Pénestin",
+      "date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "date_label": "12/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/atelier-de-noel-penestin-fr-6890533/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Ateliers d'écriture",
+      "place": "Pénestin",
+      "date": "2026-10-10",
+      "end_date": "2026-12-12",
+      "date_label": "Du 10/10/2026 au 12/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/ateliers-decriture-penestin-fr-6357037/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Exposition Trésors des mers",
       "place": "Pénestin",
       "date": "2026-12-01",
@@ -297,12 +367,42 @@
       "source_key": "tourism"
     },
     {
+      "title": "Récital poétique",
+      "place": "Pénestin",
+      "date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "date_label": "12/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/recital-poetique-penestin-fr-6934099/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Zicotek",
       "place": "Pénestin",
       "date": "2026-09-01",
       "end_date": "2026-12-12",
       "date_label": "Du 01/09/2026 au 12/12/2026",
       "url": "https://www.labaule-guerande.com/offres/zicotek-penestin-fr-6713885/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Cinéma jeune public : Le Mystère de Lucy Lost",
+      "place": "Saint-Lyphard",
+      "date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "date_label": "12/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/cinema-jeune-public-le-mystere-de-lucy-lost-saint-lyphard-fr-6884185/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Cinéma tout public : L'Affaire Marie-Claire",
+      "place": "Saint-Lyphard",
+      "date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "date_label": "12/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/cinema-tout-public-laffaire-marie-claire-saint-lyphard-fr-6893928/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -323,6 +423,16 @@
       "end_date": "2026-12-31",
       "date_label": "Du 01/01/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/jeu-de-piste-numerique-baludik-a-kerhinet-saint-lyphard-fr-6030340/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Les samedis bébé lecteur",
+      "place": "Saint-Lyphard",
+      "date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "date_label": "12/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/les-samedis-bebe-lecteur-saint-lyphard-fr-6257410/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -387,16 +497,6 @@
       "source_key": "croisic"
     },
     {
-      "title": "Courses de galop",
-      "place": "Pornichet",
-      "date": "2026-12-16",
-      "end_date": "2026-12-16",
-      "date_label": "Mercredi 16 décembre 2026",
-      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
       "title": "Tadam ! Agnès et Youen fêtent Noël",
       "place": "Pornichet",
       "date": "2026-12-16",
@@ -435,6 +535,16 @@
       "url": "https://reservation.labaule-guerande.com/humour-jean-luc-lemoine-liquidation.html",
       "source": "Office de tourisme — billetterie",
       "source_key": "tickets"
+    },
+    {
+      "title": "Marché de Noël",
+      "place": "Pornichet",
+      "date": "2026-12-18",
+      "end_date": "2026-12-27",
+      "date_label": "Du 18/12 au 27/12/2026, tous les jours de 10h à 22h.",
+      "url": "https://www.pornichet.fr/agenda/marche-de-noel",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
     },
     {
       "title": "Yoga du visage",
@@ -497,6 +607,16 @@
       "source_key": "croisic"
     },
     {
+      "title": "Noël à Pornichet",
+      "place": "Pornichet",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_label": "Samedi 19 décembre 2026, de 15h à 19h.",
+      "url": "https://www.pornichet.fr/agenda/noel-pornichet",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
       "title": "Voyage dans le temps",
       "place": "Pornichet",
       "date": "2026-12-19",
@@ -531,7 +651,7 @@
       "place": "Pornichet",
       "date": "2026-12-22",
       "end_date": "2026-12-22",
-      "date_label": "Mardi 22 décembre 2026",
+      "date_label": "Mardi 22 décembre 2026.",
       "url": "https://www.pornichet.fr/agenda/courses-de-galop",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
@@ -541,28 +661,38 @@
       "place": "Pornichet",
       "date": "2026-12-28",
       "end_date": "2026-12-28",
-      "date_label": "Lundi 28 décembre 2026",
+      "date_label": "Lundi 28 décembre 2026.",
       "url": "https://www.pornichet.fr/agenda/courses-de-galop",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
     },
     {
-      "title": "Marché de Noël | Inauguration",
+      "title": "Balade à vélo « Découverte du territoire »",
       "place": "Le Pouliguen",
       "date": "2027-01-03",
       "end_date": "2027-01-03",
       "date_label": "03/01/2027",
-      "url": "https://www.lepouliguen.fr/evenements/marche-de-noel-inauguration/",
+      "url": "https://www.lepouliguen.fr/evenements/balade-a-velo-decouverte-du-territoire-5/",
       "source": "Ville du Pouliguen",
       "source_key": "pouliguen"
     },
     {
-      "title": "Matinée jeux",
+      "title": "Courses de galop",
       "place": "Pornichet",
-      "date": "2027-01-15",
-      "end_date": "2027-01-15",
-      "date_label": "Vendredi 15 janvier 2027, de 10h à 12h30.",
-      "url": "https://www.pornichet.fr/agenda/matinee-jeux",
+      "date": "2027-01-03",
+      "end_date": "2027-01-03",
+      "date_label": "Dimanche 3 janvier 2027.",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Courses de galop",
+      "place": "Pornichet",
+      "date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "date_label": "Dimanche 10 janvier 2027.",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
     },
@@ -597,12 +727,42 @@
       "source_key": "tickets"
     },
     {
-      "title": "Matinée jeux",
+      "title": "Courses de galop",
       "place": "Pornichet",
-      "date": "2027-02-12",
-      "end_date": "2027-02-12",
-      "date_label": "Vendredi 12 février 2027, de 10h à 12h30.",
-      "url": "https://www.pornichet.fr/agenda/matinee-jeux",
+      "date": "2027-01-25",
+      "end_date": "2027-01-25",
+      "date_label": "Lundi 25 janvier 2027.",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Courses de galop",
+      "place": "Pornichet",
+      "date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "date_label": "Samedi 30 janvier 2027.",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Courses de galop",
+      "place": "Pornichet",
+      "date": "2027-02-02",
+      "end_date": "2027-02-02",
+      "date_label": "Mardi 2 février 2027.",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Courses de galop",
+      "place": "Pornichet",
+      "date": "2027-02-11",
+      "end_date": "2027-02-11",
+      "date_label": "Jeudi 11 février 2027.",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
     },
@@ -667,6 +827,16 @@
       "source_key": "tickets"
     },
     {
+      "title": "Courses de galop",
+      "place": "Pornichet",
+      "date": "2027-02-24",
+      "end_date": "2027-02-24",
+      "date_label": "Mercredi 24 février 2027.",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
       "title": "Humour - Banquettes arrières",
       "place": "Pénestin",
       "date": "2027-02-27",
@@ -675,6 +845,16 @@
       "url": "https://reservation.labaule-guerande.com/humour-banquettes-arrieres.html",
       "source": "Office de tourisme — billetterie",
       "source_key": "tickets"
+    },
+    {
+      "title": "Courses de galop",
+      "place": "Pornichet",
+      "date": "2027-03-03",
+      "end_date": "2027-03-03",
+      "date_label": "Mercredi 3 mars 2027.",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
     },
     {
       "title": "Lecture musicale et piano - Le roman d'Anna - Jeudis de la chapelle",
