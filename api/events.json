@@ -1,6 +1,6 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-13T06:58:04.729340+01:00",
+  "updated": "2026-12-13T22:37:45.016557+01:00",
   "coverage_start": "2026-12-13",
   "coverage_end": "2027-03-13",
   "sources": [
@@ -17,22 +17,22 @@
       "count": 12
     },
     {
-      "name": "Ville du Pouliguen",
-      "url": "https://www.lepouliguen.fr/evenements/",
-      "status": "ok",
-      "count": 1
-    },
-    {
       "name": "Office de tourisme — billetterie",
       "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
       "status": "ok",
       "count": 14
     },
     {
+      "name": "Ville du Pouliguen",
+      "url": "https://www.lepouliguen.fr/evenements/",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 25
+      "count": 35
     }
   ],
   "events": [
@@ -77,12 +77,42 @@
       "source_key": "tourism"
     },
     {
+      "title": "La soupe des Chefs",
+      "place": "Guérande",
+      "date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "date_label": "Du 12/12/2026 au 13/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/la-soupe-des-chefs-guerande-fr-6925077/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Le passeport de Noël - La chasse aux nounours",
       "place": "Guérande",
       "date": "2026-12-01",
       "end_date": "2026-12-23",
       "date_label": "Du 01/12/2026 au 23/12/2026",
       "url": "https://www.labaule-guerande.com/offres/le-passeport-de-noel-la-chasse-aux-nounours-guerande-fr-6921068/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Marché de Noël des artisans et producteurs locaux",
+      "place": "Guérande",
+      "date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "date_label": "Du 12/12/2026 au 13/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/marche-de-noel-des-artisans-et-producteurs-locaux-guerande-fr-6912360/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Marché de Noël des comités de jumelage",
+      "place": "Guérande",
+      "date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "date_label": "Du 12/12/2026 au 13/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/marche-de-noel-des-comites-de-jumelage-guerande-fr-6911369/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -103,6 +133,26 @@
       "end_date": "2026-12-31",
       "date_label": "Du 02/01/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/visite-jeu-la-chasse-au-tresor-en-autonomie-guerande-fr-6263383/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "16ème édition du marché de Noël",
+      "place": "Herbignac",
+      "date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "date_label": "Du 12/12/2026 au 13/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/16eme-edition-du-marche-de-noel-herbignac-fr-6844517/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Chantier participatif - Plantation de Haie",
+      "place": "Herbignac",
+      "date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "date_label": "13/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/chantier-participatif-plantation-de-haie-herbignac-fr-6937530/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -147,6 +197,16 @@
       "source_key": "tourism"
     },
     {
+      "title": "Le concert de Noël solidaire",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "date_label": "13/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/le-concert-de-noel-solidaire-la-baule-escoublac-fr-6945648/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Noël magique ! 13e Marché de Noël d'Escoublac",
       "place": "La Baule-Escoublac",
       "date": "2026-12-10",
@@ -163,6 +223,16 @@
       "end_date": "2026-12-16",
       "date_label": "Du 09/09/2026 au 16/12/2026",
       "url": "https://www.labaule-guerande.com/offres/apres-midi-club-lecture-la-turballe-fr-6489380/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Concert de Noël Mosaïque",
+      "place": "La Turballe",
+      "date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "date_label": "13/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/concert-de-noel-mosaique-la-turballe-fr-6419760/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -195,6 +265,36 @@
       "url": "https://www.lecroisic.fr/fr/ev/748477/1969931/les-betises-du-lutin-farceur",
       "source": "Ville du Croisic",
       "source_key": "croisic"
+    },
+    {
+      "title": "Concert de Noël",
+      "place": "Le Pouliguen",
+      "date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "date_label": "13/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/concert-de-noel-le-pouliguen-fr-6837385/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Marché de Noël des associations",
+      "place": "Le Pouliguen",
+      "date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "date_label": "Du 12/12/2026 au 13/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/marche-de-noel-des-associations-le-pouliguen-fr-6916550/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Spectacle de Noël : \"L'univers du cirque avec Show Moalic\"",
+      "place": "Le Pouliguen",
+      "date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "date_label": "13/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/spectacle-de-noel-lunivers-du-cirque-avec-show-moalic-le-pouliguen-fr-6916562/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
     },
     {
       "title": "Exposition de Guillaume QUERRE",
