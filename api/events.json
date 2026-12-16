@@ -1,6 +1,6 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-16T06:57:26.893079+01:00",
+  "updated": "2026-12-16T18:14:53.587600+01:00",
   "coverage_start": "2026-12-16",
   "coverage_end": "2027-03-16",
   "sources": [
@@ -8,19 +8,19 @@
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
-      "count": 19
-    },
-    {
-      "name": "Ville du Croisic",
-      "url": "https://www.lecroisic.fr/fr/",
-      "status": "ok",
-      "count": 12
+      "count": 20
     },
     {
       "name": "Office de tourisme — billetterie",
       "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
       "status": "ok",
       "count": 15
+    },
+    {
+      "name": "Ville du Croisic",
+      "url": "https://www.lecroisic.fr/fr/",
+      "status": "ok",
+      "count": 12
     },
     {
       "name": "Ville du Pouliguen",
@@ -537,6 +537,16 @@
       "source_key": "croisic"
     },
     {
+      "title": "Kinder Joy of Moving Basket Day",
+      "place": "Pornichet",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_label": "Samedi 19 décembre 2026, à 13h30.",
+      "url": "https://www.pornichet.fr/agenda/kinder-joy-moving-basket-day",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
       "title": "Noël à Pornichet",
       "place": "Pornichet",
       "date": "2026-12-19",
@@ -575,6 +585,16 @@
       "url": "https://reservation.labaule-guerande.com/theatre-je-t-aime-banane.html",
       "source": "Office de tourisme — billetterie",
       "source_key": "tickets"
+    },
+    {
+      "title": "Chorale Cantadune",
+      "place": "Pornichet",
+      "date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_label": "Dimanche 20 décembre 2026, à partir de 16h.",
+      "url": "https://www.pornichet.fr/agenda/chorale-cantadune",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
     },
     {
       "title": "Créneaux Switch Noël",
