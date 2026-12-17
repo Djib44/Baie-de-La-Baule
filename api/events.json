@@ -1,6 +1,6 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-17T01:05:14.311169+01:00",
+  "updated": "2026-12-17T06:52:57.321512+01:00",
   "coverage_start": "2026-12-17",
   "coverage_end": "2027-03-17",
   "sources": [
@@ -9,6 +9,12 @@
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
       "count": 17
+    },
+    {
+      "name": "Ville du Pouliguen",
+      "url": "https://www.lepouliguen.fr/evenements/",
+      "status": "ok",
+      "count": 1
     },
     {
       "name": "Ville du Croisic",
@@ -23,16 +29,10 @@
       "count": 15
     },
     {
-      "name": "Ville du Pouliguen",
-      "url": "https://www.lepouliguen.fr/evenements/",
-      "status": "ok",
-      "count": 1
-    },
-    {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 25
+      "count": 28
     }
   ],
   "events": [
@@ -43,6 +43,16 @@
       "end_date": "2026-12-23",
       "date_label": "Du 21/11/2026 au 23/12/2026",
       "url": "https://www.labaule-guerande.com/offres/boite-aux-lettres-du-pere-noel-batz-sur-mer-fr-6945649/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Les lutins farceurs",
+      "place": "Batz-sur-Mer",
+      "date": "2026-12-01",
+      "end_date": "2026-12-25",
+      "date_label": "Du 01/12/2026 au 25/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/les-lutins-farceurs-batz-sur-mer-fr-6916546/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -63,6 +73,16 @@
       "end_date": "2026-12-23",
       "date_label": "Du 01/12/2026 au 23/12/2026",
       "url": "https://www.labaule-guerande.com/offres/le-passeport-de-noel-la-chasse-aux-nounours-guerande-fr-6921068/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Marché de Noël des Serres d'Olivier",
+      "place": "Guérande",
+      "date": "2026-12-17",
+      "end_date": "2026-12-19",
+      "date_label": "Du 17/12/2026 au 19/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/marche-de-noel-des-serres-dolivier-guerande-fr-6952567/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -123,6 +143,16 @@
       "end_date": "2026-12-30",
       "date_label": "Du 02/11/2026 au 30/12/2026",
       "url": "https://www.labaule-guerande.com/offres/exposition-sacad-la-baule-escoublac-fr-6860483/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Concert Snoopy 3",
+      "place": "La Turballe",
+      "date": "2026-12-17",
+      "end_date": "2026-12-17",
+      "date_label": "17/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/concert-snoopy-3-la-turballe-fr-6893933/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
