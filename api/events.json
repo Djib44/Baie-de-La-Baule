@@ -1,6 +1,6 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-17T06:52:57.321512+01:00",
+  "updated": "2026-12-17T14:05:09.190175+01:00",
   "coverage_start": "2026-12-17",
   "coverage_end": "2027-03-17",
   "sources": [
@@ -8,19 +8,19 @@
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
-      "count": 17
-    },
-    {
-      "name": "Ville du Pouliguen",
-      "url": "https://www.lepouliguen.fr/evenements/",
-      "status": "ok",
-      "count": 1
+      "count": 29
     },
     {
       "name": "Ville du Croisic",
       "url": "https://www.lecroisic.fr/fr/",
       "status": "ok",
       "count": 12
+    },
+    {
+      "name": "Ville du Pouliguen",
+      "url": "https://www.lepouliguen.fr/evenements/",
+      "status": "ok",
+      "count": 1
     },
     {
       "name": "Office de tourisme — billetterie",
@@ -447,7 +447,7 @@
       "source_key": "pornichet"
     },
     {
-      "title": "Noël à Pornichet",
+      "title": "Noël à Pornichet - ANNULE",
       "place": "Pornichet",
       "date": "2026-12-19",
       "end_date": "2026-12-19",
@@ -507,6 +507,16 @@
       "source_key": "croisic"
     },
     {
+      "title": "Courses de galop",
+      "place": "Pornichet",
+      "date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "date_label": "Mardi 22 décembre 2026.",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
       "title": "Ciné-goûter - Astérix, le royaume de Nubie",
       "place": "Le Croisic",
       "date": "2026-12-23",
@@ -547,6 +557,16 @@
       "source_key": "tourism"
     },
     {
+      "title": "Courses de galop",
+      "place": "Pornichet",
+      "date": "2026-12-28",
+      "end_date": "2026-12-28",
+      "date_label": "Lundi 28 décembre 2026.",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
       "title": "Exposition – Alain Thomas | Symphonie des couleurs",
       "place": "Le Pouliguen",
       "date": "2027-01-03",
@@ -555,6 +575,26 @@
       "url": "https://www.lepouliguen.fr/evenements/exposition-alain-thomas-symphonie-des-couleurs/",
       "source": "Ville du Pouliguen",
       "source_key": "pouliguen"
+    },
+    {
+      "title": "Courses de galop",
+      "place": "Pornichet",
+      "date": "2027-01-03",
+      "end_date": "2027-01-03",
+      "date_label": "Dimanche 3 janvier 2027.",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Courses de galop",
+      "place": "Pornichet",
+      "date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "date_label": "Dimanche 10 janvier 2027.",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
     },
     {
       "title": "Concert - Soirée conservatoire de Cap Atlantique : Paris - New York",
@@ -595,6 +635,46 @@
       "url": "https://reservation.labaule-guerande.com/humour-musical-oldelaf.html",
       "source": "Office de tourisme — billetterie",
       "source_key": "tickets"
+    },
+    {
+      "title": "Courses de galop",
+      "place": "Pornichet",
+      "date": "2027-01-25",
+      "end_date": "2027-01-25",
+      "date_label": "Lundi 25 janvier 2027.",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Courses de galop",
+      "place": "Pornichet",
+      "date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "date_label": "Samedi 30 janvier 2027.",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Courses de galop",
+      "place": "Pornichet",
+      "date": "2027-02-02",
+      "end_date": "2027-02-02",
+      "date_label": "Mardi 2 février 2027.",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Courses de galop",
+      "place": "Pornichet",
+      "date": "2027-02-11",
+      "end_date": "2027-02-11",
+      "date_label": "Jeudi 11 février 2027.",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
     },
     {
       "title": "Humour - Soirée stand-up",
@@ -667,6 +747,16 @@
       "source_key": "tickets"
     },
     {
+      "title": "Courses de galop",
+      "place": "Pornichet",
+      "date": "2027-02-24",
+      "end_date": "2027-02-24",
+      "date_label": "Mercredi 24 février 2027.",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
       "title": "Humour - Banquettes arrières",
       "place": "Pénestin",
       "date": "2027-02-27",
@@ -675,6 +765,16 @@
       "url": "https://reservation.labaule-guerande.com/humour-banquettes-arrieres.html",
       "source": "Office de tourisme — billetterie",
       "source_key": "tickets"
+    },
+    {
+      "title": "Courses de galop",
+      "place": "Pornichet",
+      "date": "2027-03-03",
+      "end_date": "2027-03-03",
+      "date_label": "Mercredi 3 mars 2027.",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
     },
     {
       "title": "Lecture musicale et piano - Le roman d'Anna - Jeudis de la chapelle",
