@@ -1,26 +1,26 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-17T20:45:01.502543+01:00",
-  "coverage_start": "2026-12-17",
-  "coverage_end": "2027-03-17",
+  "updated": "2026-12-18T01:35:31.249751+01:00",
+  "coverage_start": "2026-12-18",
+  "coverage_end": "2027-03-18",
   "sources": [
+    {
+      "name": "Ville du Croisic",
+      "url": "https://www.lecroisic.fr/fr/",
+      "status": "ok",
+      "count": 12
+    },
     {
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
-      "count": 29
+      "count": 28
     },
     {
       "name": "Ville du Pouliguen",
       "url": "https://www.lepouliguen.fr/evenements/",
       "status": "ok",
       "count": 1
-    },
-    {
-      "name": "Ville du Croisic",
-      "url": "https://www.lecroisic.fr/fr/",
-      "status": "ok",
-      "count": 12
     },
     {
       "name": "Office de tourisme — billetterie",
@@ -32,7 +32,7 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 28
+      "count": 27
     }
   ],
   "events": [
@@ -147,16 +147,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Concert Snoopy 3",
-      "place": "La Turballe",
-      "date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "date_label": "17/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/concert-snoopy-3-la-turballe-fr-6893933/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Programmation Cinéma Atlantic du 25 novembre au 22 décembre",
       "place": "La Turballe",
       "date": "2026-11-25",
@@ -177,6 +167,16 @@
       "source_key": "croisic"
     },
     {
+      "title": "Pull en fête",
+      "place": "Le Croisic",
+      "date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "date_label": "18/12/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1969957/pull-en-fete",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
+    },
+    {
       "title": "Exposition : Street-art de Noël",
       "place": "Le Pouliguen",
       "date": "2026-12-12",
@@ -185,6 +185,16 @@
       "url": "https://www.labaule-guerande.com/offres/exposition-street-art-de-noel-le-pouliguen-fr-6923894/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
+    },
+    {
+      "title": "Humour - Jean-Luc Lemoine - Liquidation",
+      "place": "Le Pouliguen",
+      "date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "date_label": "18/12/2026",
+      "url": "https://reservation.labaule-guerande.com/humour-jean-luc-lemoine-liquidation.html",
+      "source": "Office de tourisme — billetterie",
+      "source_key": "tickets"
     },
     {
       "title": "Exposition de Guillaume QUERRE",
@@ -257,12 +267,12 @@
       "source_key": "pornichet"
     },
     {
-      "title": "Le Mystère du Gant",
+      "title": "Marché de Noël",
       "place": "Pornichet",
-      "date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "date_label": "Jeudi 17 décembre 2026 à partir de 20h.",
-      "url": "https://www.pornichet.fr/agenda/le-mystere-du-gant",
+      "date": "2026-12-18",
+      "end_date": "2026-12-27",
+      "date_label": "Du 18/12 au 27/12/2026, tous les jours de 10h à 22h.",
+      "url": "https://www.pornichet.fr/agenda/marche-de-noel",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
     },
@@ -275,6 +285,26 @@
       "url": "https://www.labaule-guerande.com/offres/noel-a-valdys-pornichet-fr-6952569/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
+    },
+    {
+      "title": "The Woodpickers",
+      "place": "Pornichet",
+      "date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "date_label": "Vendredi 18 décembre 2026, à 21h.",
+      "url": "https://www.pornichet.fr/agenda/woodpickers",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Yoga du visage",
+      "place": "Pornichet",
+      "date": "2026-12-18",
+      "end_date": "2026-12-18",
+      "date_label": "Vendredi 18 décembre 2026, de 10h45 à 11h45.",
+      "url": "https://www.pornichet.fr/agenda/yoga-du-visage",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
     },
     {
       "title": "Exposition Trésors des mers",
@@ -325,56 +355,6 @@
       "url": "https://www.labaule-guerande.com/offres/parcours-permanent-dorientation-ppo-au-lac-de-saint-lyphard-saint-lyphard-fr-6190944/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
-    },
-    {
-      "title": "Pull en fête",
-      "place": "Le Croisic",
-      "date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "date_label": "18/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1969957/pull-en-fete",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
-      "title": "Humour - Jean-Luc Lemoine - Liquidation",
-      "place": "Le Pouliguen",
-      "date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "date_label": "18/12/2026",
-      "url": "https://reservation.labaule-guerande.com/humour-jean-luc-lemoine-liquidation.html",
-      "source": "Office de tourisme — billetterie",
-      "source_key": "tickets"
-    },
-    {
-      "title": "Marché de Noël",
-      "place": "Pornichet",
-      "date": "2026-12-18",
-      "end_date": "2026-12-27",
-      "date_label": "Du 18/12 au 27/12/2026, tous les jours de 10h à 22h.",
-      "url": "https://www.pornichet.fr/agenda/marche-de-noel",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
-      "title": "The Woodpickers",
-      "place": "Pornichet",
-      "date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "date_label": "Vendredi 18 décembre 2026, à 21h.",
-      "url": "https://www.pornichet.fr/agenda/woodpickers",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
-      "title": "Yoga du visage",
-      "place": "Pornichet",
-      "date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "date_label": "Vendredi 18 décembre 2026, de 10h45 à 11h45.",
-      "url": "https://www.pornichet.fr/agenda/yoga-du-visage",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
     },
     {
       "title": "Atelier créatif",
