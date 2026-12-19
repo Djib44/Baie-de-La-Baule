@@ -1,6 +1,6 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-19T06:13:19.798557+01:00",
+  "updated": "2026-12-19T13:08:00.741995+01:00",
   "coverage_start": "2026-12-19",
   "coverage_end": "2027-03-19",
   "sources": [
@@ -8,7 +8,7 @@
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
-      "count": 27
+      "count": 28
     },
     {
       "name": "Ville du Croisic",
@@ -17,25 +17,35 @@
       "count": 12
     },
     {
-      "name": "Ville du Pouliguen",
-      "url": "https://www.lepouliguen.fr/evenements/",
-      "status": "ok",
-      "count": 1
-    },
-    {
       "name": "Office de tourisme — billetterie",
       "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
       "status": "ok",
       "count": 14
     },
     {
+      "name": "Ville du Pouliguen",
+      "url": "https://www.lepouliguen.fr/evenements/",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 26
+      "count": 36
     }
   ],
   "events": [
+    {
+      "title": "Croisières déjeuner de fin d'année",
+      "place": "Arzal",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_label": "19/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/croisieres-dejeuner-de-fin-dannee-arzal-fr-6888408/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
     {
       "title": "Boîte aux lettres du Père Noël",
       "place": "Batz-sur-Mer",
@@ -47,12 +57,62 @@
       "source_key": "tourism"
     },
     {
+      "title": "Espace enfants",
+      "place": "Batz-sur-Mer",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_label": "19/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/espace-enfants-batz-sur-mer-fr-6952565/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Fest-Noz solidaire",
+      "place": "Batz-sur-Mer",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_label": "19/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/fest-noz-solidaire-batz-sur-mer-fr-6925076/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Les lutins farceurs",
       "place": "Batz-sur-Mer",
       "date": "2026-12-01",
       "end_date": "2026-12-25",
       "date_label": "Du 01/12/2026 au 25/12/2026",
       "url": "https://www.labaule-guerande.com/offres/les-lutins-farceurs-batz-sur-mer-fr-6916546/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Nedeleg Laouen à Férel",
+      "place": "Férel",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_label": "19/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/nedeleg-laouen-a-ferel-ferel-fr-6112983/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "A la rencontre du Père Noël",
+      "place": "Guérande",
+      "date": "2026-12-05",
+      "end_date": "2026-12-19",
+      "date_label": "Du 05/12/2026 au 19/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/a-la-rencontre-du-pere-noel-guerande-fr-6911367/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Contes - Un calendrier de l'avent pas comme les autres",
+      "place": "Guérande",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_label": "19/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/contes-un-calendrier-de-lavent-pas-comme-les-autres-guerande-fr-6925079/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -117,6 +177,16 @@
       "source_key": "tourism"
     },
     {
+      "title": "ANNULÉ - Noël magique ! Parade de Noël",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_label": "19/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/annule-noel-magique-parade-de-noel-la-baule-escoublac-fr-6925081/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Collecte de jouets au profit du Secours Poulaire",
       "place": "La Baule-Escoublac",
       "date": "2026-11-23",
@@ -143,6 +213,16 @@
       "end_date": "2026-12-30",
       "date_label": "Du 02/11/2026 au 30/12/2026",
       "url": "https://www.labaule-guerande.com/offres/exposition-sacad-la-baule-escoublac-fr-6860483/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Quatuor Voce - Rencontres Musicales de L’Hermitage",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_label": "19/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/quatuor-voce-rencontres-musicales-de-lhermitage-la-baule-escoublac-fr-6912369/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -357,6 +437,16 @@
       "source_key": "pornichet"
     },
     {
+      "title": "Comédie romantique : Je t'aime Banane !",
+      "place": "Pénestin",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_label": "19/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/comedie-romantique-je-taime-banane-penestin-fr-6712268/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Exposition Trésors des mers",
       "place": "Pénestin",
       "date": "2026-12-01",
@@ -385,6 +475,16 @@
       "url": "https://reservation.labaule-guerande.com/theatre-je-t-aime-banane.html",
       "source": "Office de tourisme — billetterie",
       "source_key": "tickets"
+    },
+    {
+      "title": "Animations de Noël des commerçants et artisans",
+      "place": "Saint-Lyphard",
+      "date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_label": "19/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/animations-de-noel-des-commercants-et-artisans-saint-lyphard-fr-6961263/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
     },
     {
       "title": "Jeu de piste numérique Baludik - Saint-Lyphard",
