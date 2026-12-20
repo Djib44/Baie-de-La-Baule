@@ -1,7 +1,12 @@
 {
   "source": "Copernicus Marine ZSD",
-  "updated": "2026-12-10T21:18:58.243379+00:00",
+  "updated": "2026-12-11T05:00:51.662678+00:00",
   "days": [
+    {
+      "date": "2026-12-11",
+      "value": 4.18,
+      "rating": "Bonne"
+    },
     {
       "date": "2026-12-04",
       "value": 2.53,
