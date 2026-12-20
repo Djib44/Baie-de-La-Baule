@@ -1,6 +1,6 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-20T06:00:37.310751+01:00",
+  "updated": "2026-12-20T13:16:53.431465+01:00",
   "coverage_start": "2026-12-20",
   "coverage_end": "2027-03-20",
   "sources": [
@@ -32,7 +32,7 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 23
+      "count": 34
     }
   ],
   "events": [
@@ -127,6 +127,56 @@
       "source_key": "tourism"
     },
     {
+      "title": "François Salque et Vincent Peirani - Rencontres Musicales de L’Hermitage",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_label": "20/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/francois-salque-et-vincent-peirani-rencontres-musicales-de-lhermitage-la-baule-escoublac-fr-6912372/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Quatuor Voce et François Salque - Rencontres Musicales de L’Hermitage",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_label": "20/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/quatuor-voce-et-francois-salque-rencontres-musicales-de-lhermitage-la-baule-escoublac-fr-6912371/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Rencontres Musicales de L’Hermitage",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-18",
+      "end_date": "2026-12-20",
+      "date_label": "Du 18/12/2026 au 20/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/rencontres-musicales-de-lhermitage-la-baule-escoublac-fr-6912354/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "La Nuit la plus longue",
+      "place": "La Turballe",
+      "date": "2026-12-19",
+      "end_date": "2026-12-20",
+      "date_label": "Du 19/12/2026 au 20/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/la-nuit-la-plus-longue-la-turballe-fr-6949320/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Musik'Arts",
+      "place": "La Turballe",
+      "date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_label": "20/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/musikarts-la-turballe-fr-6949322/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Programmation Cinéma Atlantic du 25 novembre au 22 décembre",
       "place": "La Turballe",
       "date": "2026-11-25",
@@ -157,12 +207,32 @@
       "source_key": "croisic"
     },
     {
+      "title": "Corrida de Noël - COMPLET",
+      "place": "Le Pouliguen",
+      "date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_label": "20/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/corrida-de-noel-complet-le-pouliguen-fr-6862618/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Exposition : Street-art de Noël",
       "place": "Le Pouliguen",
       "date": "2026-12-12",
       "end_date": "2026-12-22",
       "date_label": "Du 12/12/2026 au 22/12/2026",
       "url": "https://www.labaule-guerande.com/offres/exposition-street-art-de-noel-le-pouliguen-fr-6923894/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Ho, Ho, Ho ! Le Père Noël arrive !",
+      "place": "Le Pouliguen",
+      "date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_label": "20/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/ho-ho-ho-le-pere-noel-arrive-le-pouliguen-fr-6916557/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -187,6 +257,16 @@
       "source_key": "tourism"
     },
     {
+      "title": "Arbre de Noël et spectacle enfants : Zygomagique",
+      "place": "Piriac-sur-Mer",
+      "date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_label": "20/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/arbre-de-noel-et-spectacle-enfants-zygomagique-piriac-sur-mer-fr-6029977/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Boîte aux lettres du Père Noël",
       "place": "Piriac-sur-Mer",
       "date": "2026-12-04",
@@ -203,6 +283,16 @@
       "end_date": "2026-12-31",
       "date_label": "Du 01/01/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/exposition-permanente-jean-paul-belmondo-piriac-sur-mer-fr-6500516/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Marché de Noël",
+      "place": "Piriac-sur-Mer",
+      "date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_label": "20/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/marche-de-noel-piriac-sur-mer-fr-6090070/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -293,6 +383,26 @@
       "end_date": "2026-12-31",
       "date_label": "Du 01/01/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/parcours-permanent-dorientation-ppo-au-lac-de-saint-lyphard-saint-lyphard-fr-6190944/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Christmas Run des Mendul'zelles",
+      "place": "Saint-Molf",
+      "date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_label": "20/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/christmas-run-des-mendulzelles-saint-molf-fr-6908651/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "La magie de Noël",
+      "place": "Saint-Molf",
+      "date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_label": "20/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/la-magie-de-noel-saint-molf-fr-6893939/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
