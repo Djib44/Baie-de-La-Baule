@@ -1,14 +1,14 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-20T22:37:25.272846+01:00",
-  "coverage_start": "2026-12-20",
-  "coverage_end": "2027-03-20",
+  "updated": "2026-12-21T06:40:53.039372+01:00",
+  "coverage_start": "2026-12-21",
+  "coverage_end": "2027-03-21",
   "sources": [
     {
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
-      "count": 24
+      "count": 35
     },
     {
       "name": "Ville du Croisic",
@@ -17,22 +17,22 @@
       "count": 12
     },
     {
-      "name": "Ville du Pouliguen",
-      "url": "https://www.lepouliguen.fr/evenements/",
-      "status": "ok",
-      "count": 1
-    },
-    {
       "name": "Office de tourisme — billetterie",
       "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
       "status": "ok",
       "count": 13
     },
     {
+      "name": "Ville du Pouliguen",
+      "url": "https://www.lepouliguen.fr/evenements/",
+      "status": "ok",
+      "count": 1
+    },
+    {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 34
+      "count": 22
     }
   ],
   "events": [
@@ -127,56 +127,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "François Salque et Vincent Peirani - Rencontres Musicales de L’Hermitage",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "date_label": "20/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/francois-salque-et-vincent-peirani-rencontres-musicales-de-lhermitage-la-baule-escoublac-fr-6912372/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Quatuor Voce et François Salque - Rencontres Musicales de L’Hermitage",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "date_label": "20/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/quatuor-voce-et-francois-salque-rencontres-musicales-de-lhermitage-la-baule-escoublac-fr-6912371/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Rencontres Musicales de L’Hermitage",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-18",
-      "end_date": "2026-12-20",
-      "date_label": "Du 18/12/2026 au 20/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/rencontres-musicales-de-lhermitage-la-baule-escoublac-fr-6912354/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "La Nuit la plus longue",
-      "place": "La Turballe",
-      "date": "2026-12-19",
-      "end_date": "2026-12-20",
-      "date_label": "Du 19/12/2026 au 20/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/la-nuit-la-plus-longue-la-turballe-fr-6949320/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Musik'Arts",
-      "place": "La Turballe",
-      "date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "date_label": "20/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/musikarts-la-turballe-fr-6949322/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Programmation Cinéma Atlantic du 25 novembre au 22 décembre",
       "place": "La Turballe",
       "date": "2026-11-25",
@@ -207,32 +157,12 @@
       "source_key": "croisic"
     },
     {
-      "title": "Corrida de Noël - COMPLET",
-      "place": "Le Pouliguen",
-      "date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "date_label": "20/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/corrida-de-noel-complet-le-pouliguen-fr-6862618/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Exposition : Street-art de Noël",
       "place": "Le Pouliguen",
       "date": "2026-12-12",
       "end_date": "2026-12-22",
       "date_label": "Du 12/12/2026 au 22/12/2026",
       "url": "https://www.labaule-guerande.com/offres/exposition-street-art-de-noel-le-pouliguen-fr-6923894/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Ho, Ho, Ho ! Le Père Noël arrive !",
-      "place": "Le Pouliguen",
-      "date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "date_label": "20/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/ho-ho-ho-le-pere-noel-arrive-le-pouliguen-fr-6916557/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -257,26 +187,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Arbre de Noël et spectacle enfants : Zygomagique",
-      "place": "Piriac-sur-Mer",
-      "date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "date_label": "20/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/arbre-de-noel-et-spectacle-enfants-zygomagique-piriac-sur-mer-fr-6029977/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Boîte aux lettres du Père Noël",
-      "place": "Piriac-sur-Mer",
-      "date": "2026-12-04",
-      "end_date": "2026-12-20",
-      "date_label": "Du 04/12/2026 au 20/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/boite-aux-lettres-du-pere-noel-piriac-sur-mer-fr-6908652/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Exposition permanente \"Jean-Paul Belmondo\"",
       "place": "Piriac-sur-Mer",
       "date": "2026-01-01",
@@ -285,26 +195,6 @@
       "url": "https://www.labaule-guerande.com/offres/exposition-permanente-jean-paul-belmondo-piriac-sur-mer-fr-6500516/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
-    },
-    {
-      "title": "Marché de Noël",
-      "place": "Piriac-sur-Mer",
-      "date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "date_label": "20/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/marche-de-noel-piriac-sur-mer-fr-6090070/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Chorale Cantadune",
-      "place": "Pornichet",
-      "date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "date_label": "Dimanche 20 décembre 2026, à partir de 16h.",
-      "url": "https://www.pornichet.fr/agenda/chorale-cantadune",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
     },
     {
       "title": "Exposition d'Alex W. Inker",
@@ -387,26 +277,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Christmas Run des Mendul'zelles",
-      "place": "Saint-Molf",
-      "date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "date_label": "20/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/christmas-run-des-mendulzelles-saint-molf-fr-6908651/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "La magie de Noël",
-      "place": "Saint-Molf",
-      "date": "2026-12-20",
-      "end_date": "2026-12-20",
-      "date_label": "20/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/la-magie-de-noel-saint-molf-fr-6893939/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Créneaux Switch Noël",
       "place": "Le Croisic",
       "date": "2026-12-22",
@@ -485,6 +355,16 @@
       "url": "https://www.lecroisic.fr/fr/ev/748477/2032318/trains-miniatures",
       "source": "Ville du Croisic",
       "source_key": "croisic"
+    },
+    {
+      "title": "Soirée fondue savoyarde",
+      "place": "Pornichet",
+      "date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "date_label": "Samedi 26 décembre 2026.",
+      "url": "https://www.pornichet.fr/agenda/soiree-fondue-savoyarde",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
     },
     {
       "title": "Courses de galop",
