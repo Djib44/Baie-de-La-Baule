@@ -1,8 +1,8 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-21T16:21:49.975042+01:00",
-  "coverage_start": "2026-12-21",
-  "coverage_end": "2027-03-21",
+  "updated": "2026-12-22T01:36:10.467231+01:00",
+  "coverage_start": "2026-12-22",
+  "coverage_end": "2027-03-22",
   "sources": [
     {
       "name": "Ville du Croisic",
@@ -11,16 +11,16 @@
       "count": 12
     },
     {
-      "name": "Office de tourisme — billetterie",
-      "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
-      "status": "ok",
-      "count": 13
-    },
-    {
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
       "count": 46
+    },
+    {
+      "name": "Office de tourisme — billetterie",
+      "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
+      "status": "ok",
+      "count": 13
     },
     {
       "name": "Ville du Pouliguen",
@@ -32,7 +32,7 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 29
+      "count": 25
     }
   ],
   "events": [
@@ -83,26 +83,6 @@
       "end_date": "2026-12-22",
       "date_label": "Du 21/12/2026 au 22/12/2026",
       "url": "https://www.labaule-guerande.com/offres/noel-gonfle-guerande-fr-6911370/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Ouvrons les livres avec les Bébés - à Saillé",
-      "place": "Guérande",
-      "date": "2026-05-18",
-      "end_date": "2026-12-21",
-      "date_label": "Du 18/05/2026 au 21/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/ouvrons-les-livres-avec-les-bebes-a-saille-guerande-fr-6263394/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Visite guidée Le trésor du Capitaine Morgane",
-      "place": "Guérande",
-      "date": "2026-12-21",
-      "end_date": "2026-12-21",
-      "date_label": "21/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/visite-guidee-le-tresor-du-capitaine-morgane-guerande-fr-6196726/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -167,16 +147,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Visite guidée Quartier du Casino : ses hôtels et ses villas",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-21",
-      "end_date": "2026-12-21",
-      "date_label": "21/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/visite-guidee-quartier-du-casino-ses-hotels-et-ses-villas-la-baule-escoublac-fr-6182298/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Programmation Cinéma Atlantic du 25 novembre au 22 décembre",
       "place": "La Turballe",
       "date": "2026-11-25",
@@ -185,6 +155,16 @@
       "url": "https://www.labaule-guerande.com/offres/programmation-cinema-atlantic-du-25-novembre-au-22-decembre-la-turballe-fr-6928824/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
+    },
+    {
+      "title": "Créneaux Switch Noël",
+      "place": "Le Croisic",
+      "date": "2026-12-22",
+      "end_date": "2027-01-02",
+      "date_label": "Du 22/12/2026 au 02/01/2027",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1969996/creneaux-switch-noel",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
     },
     {
       "title": "Les bêtises du lutin farceur",
@@ -197,32 +177,12 @@
       "source_key": "croisic"
     },
     {
-      "title": "Un Noël de Breizh",
-      "place": "Le Croisic",
-      "date": "2026-12-19",
-      "end_date": "2026-12-22",
-      "date_label": "Du 19/12/2026 au 22/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/2029757/un-noel-de-breizh",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
       "title": "Exposition : Street-art de Noël",
       "place": "Le Pouliguen",
       "date": "2026-12-12",
       "end_date": "2026-12-22",
       "date_label": "Du 12/12/2026 au 22/12/2026",
       "url": "https://www.labaule-guerande.com/offres/exposition-street-art-de-noel-le-pouliguen-fr-6923894/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Projection d'Astérix et le royaume de Nubie",
-      "place": "Le Pouliguen",
-      "date": "2026-12-21",
-      "end_date": "2026-12-21",
-      "date_label": "21/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/projection-dasterix-et-le-royaume-de-nubie-le-pouliguen-fr-6921063/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -265,6 +225,16 @@
       "url": "https://www.labaule-guerande.com/offres/exposition-permanente-jean-paul-belmondo-piriac-sur-mer-fr-6500516/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
+    },
+    {
+      "title": "Courses de galop",
+      "place": "Pornichet",
+      "date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "date_label": "Mardi 22 décembre 2026.",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
     },
     {
       "title": "Exposition d'Alex W. Inker",
@@ -345,26 +315,6 @@
       "url": "https://www.labaule-guerande.com/offres/parcours-permanent-dorientation-ppo-au-lac-de-saint-lyphard-saint-lyphard-fr-6190944/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
-    },
-    {
-      "title": "Créneaux Switch Noël",
-      "place": "Le Croisic",
-      "date": "2026-12-22",
-      "end_date": "2027-01-02",
-      "date_label": "Du 22/12/2026 au 02/01/2027",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1969996/creneaux-switch-noel",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
-      "title": "Courses de galop",
-      "place": "Pornichet",
-      "date": "2026-12-22",
-      "end_date": "2026-12-22",
-      "date_label": "Mardi 22 décembre 2026.",
-      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
     },
     {
       "title": "Ciné-goûter - Astérix, le royaume de Nubie",
@@ -503,6 +453,16 @@
       "end_date": "2027-01-04",
       "date_label": "04/01/2027",
       "url": "https://www.lecroisic.fr/fr/ev/748477/1182963/voeux-a-la-population-5",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
+    },
+    {
+      "title": "Atelier créatif - Au cœur de l'hiver",
+      "place": "Le Croisic",
+      "date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "date_label": "09/01/2027",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1880855/atelier-creatif-au-coeur-de-l-hiver",
       "source": "Ville du Croisic",
       "source_key": "croisic"
     },
