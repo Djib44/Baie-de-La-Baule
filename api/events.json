@@ -1,6 +1,6 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-22T01:36:10.467231+01:00",
+  "updated": "2026-12-22T11:14:02.951710+01:00",
   "coverage_start": "2026-12-22",
   "coverage_end": "2027-03-22",
   "sources": [
@@ -32,7 +32,7 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 25
+      "count": 30
     }
   ],
   "events": [
@@ -83,6 +83,16 @@
       "end_date": "2026-12-22",
       "date_label": "Du 21/12/2026 au 22/12/2026",
       "url": "https://www.labaule-guerande.com/offres/noel-gonfle-guerande-fr-6911370/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Visite guidée Le trésor de Guérande",
+      "place": "Guérande",
+      "date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "date_label": "22/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/visite-guidee-le-tresor-de-guerande-guerande-fr-6196721/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -147,12 +157,32 @@
       "source_key": "tourism"
     },
     {
+      "title": "Noël magique ! Spectacle Petits contes d’hiver de Solene Wolfs & Samuel Moreto",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "date_label": "22/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/noel-magique-spectacle-petits-contes-dhiver-de-solene-wolfs-samuel-moreto-la-baule-escoublac-fr-6925085/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Programmation Cinéma Atlantic du 25 novembre au 22 décembre",
       "place": "La Turballe",
       "date": "2026-11-25",
       "end_date": "2026-12-22",
       "date_label": "Du 25/11/2026 au 22/12/2026",
       "url": "https://www.labaule-guerande.com/offres/programmation-cinema-atlantic-du-25-novembre-au-22-decembre-la-turballe-fr-6928824/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Spectacle Fables - Jean de La Fontaine - Compagnie Pois Plume",
+      "place": "La Turballe",
+      "date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "date_label": "22/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/spectacle-fables-jean-de-la-fontaine-compagnie-pois-plume-la-turballe-fr-6870859/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -175,6 +205,16 @@
       "url": "https://www.lecroisic.fr/fr/ev/748477/1969931/les-betises-du-lutin-farceur",
       "source": "Ville du Croisic",
       "source_key": "croisic"
+    },
+    {
+      "title": "Ciné Piano par Grégoire Humbert",
+      "place": "Le Pouliguen",
+      "date": "2026-12-22",
+      "end_date": "2026-12-22",
+      "date_label": "22/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/cine-piano-par-gregoire-humbert-le-pouliguen-fr-6921064/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
     },
     {
       "title": "Exposition : Street-art de Noël",
@@ -313,6 +353,16 @@
       "end_date": "2026-12-31",
       "date_label": "Du 01/01/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/parcours-permanent-dorientation-ppo-au-lac-de-saint-lyphard-saint-lyphard-fr-6190944/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Stage découverte escalade pour enfants - Noël",
+      "place": "Saint-Molf",
+      "date": "2026-12-22",
+      "end_date": "2026-12-23",
+      "date_label": "Du 22/12/2026 au 23/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/stage-decouverte-escalade-pour-enfants-noel-saint-molf-fr-6847187/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
