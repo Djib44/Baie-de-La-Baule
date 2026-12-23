@@ -1,20 +1,20 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-23T02:24:31.450466+01:00",
+  "updated": "2026-12-23T10:59:49.827526+01:00",
   "coverage_start": "2026-12-23",
   "coverage_end": "2027-03-23",
   "sources": [
-    {
-      "name": "Pornichet Tourisme",
-      "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
-      "status": "ok",
-      "count": 36
-    },
     {
       "name": "Ville du Croisic",
       "url": "https://www.lecroisic.fr/fr/",
       "status": "ok",
       "count": 12
+    },
+    {
+      "name": "Pornichet Tourisme",
+      "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
+      "status": "ok",
+      "count": 28
     },
     {
       "name": "Office de tourisme — billetterie",
@@ -32,7 +32,7 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 23
+      "count": 32
     }
   ],
   "events": [
@@ -97,6 +97,16 @@
       "source_key": "tourism"
     },
     {
+      "title": "Atelier enfants - La Table du Saint-Christophe",
+      "place": "La Baule-Escoublac",
+      "date": "2026-05-30",
+      "end_date": "2026-12-23",
+      "date_label": "Du 30/05/2026 au 23/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/atelier-enfants-la-table-du-saint-christophe-la-baule-escoublac-fr-6414764/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Collecte de jouets au profit du Secours Poulaire",
       "place": "La Baule-Escoublac",
       "date": "2026-11-23",
@@ -137,6 +147,36 @@
       "source_key": "tourism"
     },
     {
+      "title": "Noël magique ! Atelier dessin",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "date_label": "23/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/noel-magique-atelier-dessin-la-baule-escoublac-fr-6925082/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Visite guidée Quartier du centre-ville : villas et architecture",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "date_label": "23/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/visite-guidee-quartier-du-centre-ville-villas-et-architecture-la-baule-escoublac-fr-6162701/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Visite du Père-Noël",
+      "place": "La Turballe",
+      "date": "2026-12-19",
+      "end_date": "2026-12-23",
+      "date_label": "Du 19/12/2026 au 23/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/visite-du-pere-noel-la-turballe-fr-6870858/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Ciné-goûter - Astérix, le royaume de Nubie",
       "place": "Le Croisic",
       "date": "2026-12-23",
@@ -145,6 +185,16 @@
       "url": "https://www.lecroisic.fr/fr/ev/748477/1610494/cine-gouter-asterix-le-royaume-de-nubie",
       "source": "Ville du Croisic",
       "source_key": "croisic"
+    },
+    {
+      "title": "Ciné-goûter - Le Noël d'Ernest et Celestine",
+      "place": "Le Croisic",
+      "date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "date_label": "23/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/cine-gouter-le-noel-dernest-et-celestine-le-croisic-fr-6344173/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
     },
     {
       "title": "Ciné-goûter - Le Noël d'Ernest et Céléstine",
@@ -197,12 +247,42 @@
       "source_key": "croisic"
     },
     {
+      "title": "Atelier création boules de Noël",
+      "place": "Le Pouliguen",
+      "date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "date_label": "23/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/atelier-creation-boules-de-noel-le-pouliguen-fr-6921059/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Conte musical de Noël : Super Noëlle",
+      "place": "Le Pouliguen",
+      "date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "date_label": "23/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/conte-musical-de-noel-super-noelle-le-pouliguen-fr-6840135/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Exposition : Street-art de Noël",
       "place": "Le Pouliguen",
       "date": "2026-12-23",
       "end_date": "2026-12-23",
       "date_label": "23/12/2026",
       "url": "https://www.labaule-guerande.com/offres/exposition-street-art-de-noel-le-pouliguen-fr-6923894/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Quizz",
+      "place": "Le Pouliguen",
+      "date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "date_label": "23/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/quizz-le-pouliguen-fr-6940290/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -357,12 +437,32 @@
       "source_key": "croisic"
     },
     {
+      "title": "Sista' Flow",
+      "place": "Pornichet",
+      "date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "date_label": "Samedi 26 décembre 2026.",
+      "url": "https://www.pornichet.fr/agenda/sista-flow",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
       "title": "Soirée fondue savoyarde",
       "place": "Pornichet",
       "date": "2026-12-26",
       "end_date": "2026-12-26",
       "date_label": "Samedi 26 décembre 2026.",
       "url": "https://www.pornichet.fr/agenda/soiree-fondue-savoyarde",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Stand-up Micro Comedy Club",
+      "place": "Pornichet",
+      "date": "2026-12-27",
+      "end_date": "2026-12-27",
+      "date_label": "Dimanche 27 décembre 2026, à 19h.",
+      "url": "https://www.pornichet.fr/agenda/stand-micro-comedy-club",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
     },
