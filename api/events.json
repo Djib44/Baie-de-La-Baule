@@ -1,14 +1,14 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-22T20:20:12.855513+01:00",
-  "coverage_start": "2026-12-22",
-  "coverage_end": "2027-03-22",
+  "updated": "2026-12-23T02:24:31.450466+01:00",
+  "coverage_start": "2026-12-23",
+  "coverage_end": "2027-03-23",
   "sources": [
     {
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
-      "count": 46
+      "count": 36
     },
     {
       "name": "Ville du Croisic",
@@ -20,7 +20,7 @@
       "name": "Office de tourisme — billetterie",
       "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
       "status": "ok",
-      "count": 13
+      "count": 15
     },
     {
       "name": "Ville du Pouliguen",
@@ -32,7 +32,7 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 30
+      "count": 23
     }
   ],
   "events": [
@@ -73,26 +73,6 @@
       "end_date": "2026-12-23",
       "date_label": "Du 01/12/2026 au 23/12/2026",
       "url": "https://www.labaule-guerande.com/offres/le-passeport-de-noel-la-chasse-aux-nounours-guerande-fr-6921068/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Noël gonflé",
-      "place": "Guérande",
-      "date": "2026-12-21",
-      "end_date": "2026-12-22",
-      "date_label": "Du 21/12/2026 au 22/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/noel-gonfle-guerande-fr-6911370/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Visite guidée Le trésor de Guérande",
-      "place": "Guérande",
-      "date": "2026-12-22",
-      "end_date": "2026-12-22",
-      "date_label": "22/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/visite-guidee-le-tresor-de-guerande-guerande-fr-6196721/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -157,34 +137,24 @@
       "source_key": "tourism"
     },
     {
-      "title": "Noël magique ! Spectacle Petits contes d’hiver de Solene Wolfs & Samuel Moreto",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-22",
-      "end_date": "2026-12-22",
-      "date_label": "22/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/noel-magique-spectacle-petits-contes-dhiver-de-solene-wolfs-samuel-moreto-la-baule-escoublac-fr-6925085/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
+      "title": "Ciné-goûter - Astérix, le royaume de Nubie",
+      "place": "Le Croisic",
+      "date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "date_label": "23/12/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1610494/cine-gouter-asterix-le-royaume-de-nubie",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
     },
     {
-      "title": "Programmation Cinéma Atlantic du 25 novembre au 22 décembre",
-      "place": "La Turballe",
-      "date": "2026-11-25",
-      "end_date": "2026-12-22",
-      "date_label": "Du 25/11/2026 au 22/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/programmation-cinema-atlantic-du-25-novembre-au-22-decembre-la-turballe-fr-6928824/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Spectacle Fables - Jean de La Fontaine - Compagnie Pois Plume",
-      "place": "La Turballe",
-      "date": "2026-12-22",
-      "end_date": "2026-12-22",
-      "date_label": "22/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/spectacle-fables-jean-de-la-fontaine-compagnie-pois-plume-la-turballe-fr-6870859/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
+      "title": "Ciné-goûter - Le Noël d'Ernest et Céléstine",
+      "place": "Le Croisic",
+      "date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "date_label": "23/12/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1874056/cine-gouter-le-noel-d-ernest-et-celestine",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
     },
     {
       "title": "Créneaux Switch Noël",
@@ -193,6 +163,16 @@
       "end_date": "2027-01-02",
       "date_label": "Du 22/12/2026 au 02/01/2027",
       "url": "https://www.lecroisic.fr/fr/ev/748477/1969996/creneaux-switch-noel",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
+    },
+    {
+      "title": "Heure du conte de Noël",
+      "place": "Le Croisic",
+      "date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "date_label": "23/12/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1802205/heure-du-conte-de-noel",
       "source": "Ville du Croisic",
       "source_key": "croisic"
     },
@@ -207,21 +187,21 @@
       "source_key": "croisic"
     },
     {
-      "title": "Ciné Piano par Grégoire Humbert",
-      "place": "Le Pouliguen",
-      "date": "2026-12-22",
-      "end_date": "2026-12-22",
-      "date_label": "22/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/cine-piano-par-gregoire-humbert-le-pouliguen-fr-6921064/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
+      "title": "Noël au moulin de la Providence",
+      "place": "Le Croisic",
+      "date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "date_label": "23/12/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1936625/noel-au-moulin-de-la-providence",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
     },
     {
       "title": "Exposition : Street-art de Noël",
       "place": "Le Pouliguen",
-      "date": "2026-12-12",
-      "end_date": "2026-12-22",
-      "date_label": "Du 12/12/2026 au 22/12/2026",
+      "date": "2026-12-23",
+      "end_date": "2026-12-23",
+      "date_label": "23/12/2026",
       "url": "https://www.labaule-guerande.com/offres/exposition-street-art-de-noel-le-pouliguen-fr-6923894/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
@@ -267,22 +247,22 @@
       "source_key": "tourism"
     },
     {
-      "title": "Courses de galop",
-      "place": "Pornichet",
-      "date": "2026-12-22",
-      "end_date": "2026-12-22",
-      "date_label": "Mardi 22 décembre 2026.",
-      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
       "title": "Exposition d'Alex W. Inker",
       "place": "Pornichet",
       "date": "2026-12-01",
       "end_date": "2026-12-31",
       "date_label": "Du 01/12 au 31/12/2026 le mardi et mercredi de 10h à 12h30 et de 15h30 à 18h. Le jeudi de 10h à 14h. Le vendredi de 10h à 12h30 et de 15h30 à 19h. Le samedi de 10h à 12h30 et de 15h30 à 18h.",
       "url": "https://www.pornichet.fr/agenda/exposition-dalex-w-inker",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Exposition de Cendreen Mo",
+      "place": "Pornichet",
+      "date": "2026-12-01",
+      "end_date": "2027-01-04",
+      "date_label": "Du 01/12/2026 au 04/01/2027, le lundi, mardi, mercredi, jeudi, vendredi, dimanche et jours fériés de 10h à 3h. Le samedi de 10h à 4h.",
+      "url": "https://www.pornichet.fr/agenda/exposition-de-cendreen-mo",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
     },
@@ -363,56 +343,6 @@
       "end_date": "2026-12-23",
       "date_label": "Du 22/12/2026 au 23/12/2026",
       "url": "https://www.labaule-guerande.com/offres/stage-decouverte-escalade-pour-enfants-noel-saint-molf-fr-6847187/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Ciné-goûter - Astérix, le royaume de Nubie",
-      "place": "Le Croisic",
-      "date": "2026-12-23",
-      "end_date": "2026-12-23",
-      "date_label": "23/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1610494/cine-gouter-asterix-le-royaume-de-nubie",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
-      "title": "Ciné-goûter - Le Noël d'Ernest et Céléstine",
-      "place": "Le Croisic",
-      "date": "2026-12-23",
-      "end_date": "2026-12-23",
-      "date_label": "23/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1874056/cine-gouter-le-noel-d-ernest-et-celestine",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
-      "title": "Heure du conte de Noël",
-      "place": "Le Croisic",
-      "date": "2026-12-23",
-      "end_date": "2026-12-23",
-      "date_label": "23/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1802205/heure-du-conte-de-noel",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
-      "title": "Noël au moulin de la Providence",
-      "place": "Le Croisic",
-      "date": "2026-12-23",
-      "end_date": "2026-12-23",
-      "date_label": "23/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1936625/noel-au-moulin-de-la-providence",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
-      "title": "Exposition : Street-art de Noël",
-      "place": "Le Pouliguen",
-      "date": "2026-12-23",
-      "end_date": "2026-12-23",
-      "date_label": "23/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/exposition-street-art-de-noel-le-pouliguen-fr-6923894/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -723,6 +653,26 @@
       "end_date": "2027-03-06",
       "date_label": "06/03/2027",
       "url": "https://reservation.labaule-guerande.com/concert-le-choeur-des-femmes-duo-circelles.html",
+      "source": "Office de tourisme — billetterie",
+      "source_key": "tickets"
+    },
+    {
+      "title": "Comédie musicale - Mégazilla Bémol",
+      "place": "Le Pouliguen",
+      "date": "2027-03-23",
+      "end_date": "2027-03-23",
+      "date_label": "23/03/2027",
+      "url": "https://reservation.labaule-guerande.com/comedie-musicale-megazilla-bemol.html",
+      "source": "Office de tourisme — billetterie",
+      "source_key": "tickets"
+    },
+    {
+      "title": "Danse, Théâtre et Musique - Krafalt - Mardis de Baudry",
+      "place": "Le Pouliguen",
+      "date": "2027-03-23",
+      "end_date": "2027-03-23",
+      "date_label": "23/03/2027",
+      "url": "https://reservation.labaule-guerande.com/danse-theatre-et-musique-krafalt-mardis-de-baudry.html",
       "source": "Office de tourisme — billetterie",
       "source_key": "tickets"
     }
