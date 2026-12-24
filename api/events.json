@@ -1,6 +1,6 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-24T11:24:04.210474+01:00",
+  "updated": "2026-12-24T19:44:41.735605+01:00",
   "coverage_start": "2026-12-24",
   "coverage_end": "2027-03-24",
   "sources": [
@@ -11,16 +11,16 @@
       "count": 12
     },
     {
-      "name": "Office de tourisme — billetterie",
-      "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
-      "status": "ok",
-      "count": 15
-    },
-    {
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
       "count": 28
+    },
+    {
+      "name": "Office de tourisme — billetterie",
+      "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
+      "status": "ok",
+      "count": 15
     },
     {
       "name": "Ville du Pouliguen",
@@ -32,10 +32,20 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 14
+      "count": 21
     }
   ],
   "events": [
+    {
+      "title": "Collecte de jouets de seconde main pour noël",
+      "place": "Batz-sur-Mer",
+      "date": "2026-11-19",
+      "end_date": "2026-12-26",
+      "date_label": "Du 19/11/2026 au 26/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/collecte-de-jouets-de-seconde-main-pour-noel-batz-sur-mer-fr-6921058/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
     {
       "title": "Les lutins farceurs",
       "place": "Batz-sur-Mer",
@@ -67,6 +77,16 @@
       "source_key": "tourism"
     },
     {
+      "title": "Vos menus de fêtes à emporter au jardin des gourmands",
+      "place": "Herbignac",
+      "date": "2026-12-21",
+      "end_date": "2026-12-30",
+      "date_label": "Du 21/12/2026 au 30/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/vos-menus-de-fetes-a-emporter-au-jardin-des-gourmands-herbignac-fr-6140630/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Collecte de jouets au profit du Secours Poulaire",
       "place": "La Baule-Escoublac",
       "date": "2026-11-23",
@@ -93,6 +113,46 @@
       "end_date": "2026-12-30",
       "date_label": "Du 02/11/2026 au 30/12/2026",
       "url": "https://www.labaule-guerande.com/offres/exposition-sacad-la-baule-escoublac-fr-6860483/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Menu de Noël au Ruban Bleu",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-24",
+      "end_date": "2026-12-25",
+      "date_label": "Du 24/12/2026 au 25/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/menu-de-noel-au-ruban-bleu-la-baule-escoublac-fr-6110825/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Réveillon de Noël au Mercure La Baule Majestic",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "date_label": "24/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/reveillon-de-noel-au-mercure-la-baule-majestic-la-baule-escoublac-fr-6931829/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Réveillon de Noël à la Brasserie du Royal",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "date_label": "24/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/reveillon-de-noel-a-la-brasserie-du-royal-la-baule-escoublac-fr-6928831/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Vente à emporter à la Table du Saint Christophe",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-24",
+      "end_date": "2026-12-24",
+      "date_label": "24/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/vente-a-emporter-a-la-table-du-saint-christophe-la-baule-escoublac-fr-6916553/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -143,6 +203,16 @@
       "end_date": "2027-01-26",
       "date_label": "Du 15/12/2026 au 26/01/2027",
       "url": "https://www.labaule-guerande.com/offres/marche-bien-etre-mesquer-fr-6030484/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Concours de dessins enfants",
+      "place": "Piriac-sur-Mer",
+      "date": "2026-12-19",
+      "end_date": "2026-12-29",
+      "date_label": "Du 19/12/2026 au 29/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/concours-de-dessins-enfants-piriac-sur-mer-fr-6030051/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
