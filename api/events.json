@@ -1,6 +1,6 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-25T11:33:10.750101+01:00",
+  "updated": "2026-12-25T19:43:22.806380+01:00",
   "coverage_start": "2026-12-25",
   "coverage_end": "2027-03-25",
   "sources": [
@@ -17,22 +17,22 @@
       "count": 37
     },
     {
-      "name": "Ville du Pouliguen",
-      "url": "https://www.lepouliguen.fr/evenements/",
-      "status": "ok",
-      "count": 3
-    },
-    {
       "name": "Office de tourisme — billetterie",
       "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
       "status": "ok",
       "count": 15
     },
     {
+      "name": "Ville du Pouliguen",
+      "url": "https://www.lepouliguen.fr/evenements/",
+      "status": "ok",
+      "count": 3
+    },
+    {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 16
+      "count": 22
     }
   ],
   "events": [
@@ -87,6 +87,26 @@
       "source_key": "tourism"
     },
     {
+      "title": "Votre menu de Noël avec la Bonne Source",
+      "place": "Herbignac",
+      "date": "2026-12-25",
+      "end_date": "2026-12-25",
+      "date_label": "25/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/votre-menu-de-noel-avec-la-bonne-source-herbignac-fr-6956927/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Brunch de Noël à la Brasserie du Royal",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-25",
+      "end_date": "2026-12-25",
+      "date_label": "25/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/brunch-de-noel-a-la-brasserie-du-royal-la-baule-escoublac-fr-6928833/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Découverte insolite avec les habitants",
       "place": "La Baule-Escoublac",
       "date": "2026-01-01",
@@ -97,12 +117,32 @@
       "source_key": "tourism"
     },
     {
+      "title": "Déjeuner de Noël à la Table du Saint Christophe",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-25",
+      "end_date": "2026-12-25",
+      "date_label": "25/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/dejeuner-de-noel-a-la-table-du-saint-christophe-la-baule-escoublac-fr-6916554/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Exposition - Sacad'",
       "place": "La Baule-Escoublac",
       "date": "2026-11-02",
       "end_date": "2026-12-30",
       "date_label": "Du 02/11/2026 au 30/12/2026",
       "url": "https://www.labaule-guerande.com/offres/exposition-sacad-la-baule-escoublac-fr-6860483/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Jour de Noël au Mercure La Baule Majestic",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-25",
+      "end_date": "2026-12-25",
+      "date_label": "25/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/jour-de-noel-au-mercure-la-baule-majestic-la-baule-escoublac-fr-6931830/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -153,6 +193,16 @@
       "end_date": "2027-01-26",
       "date_label": "Du 15/12/2026 au 26/01/2027",
       "url": "https://www.labaule-guerande.com/offres/marche-bien-etre-mesquer-fr-6030484/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Votre Menu de Noël au Restaurant La Vieille Forge",
+      "place": "Mesquer",
+      "date": "2026-12-25",
+      "end_date": "2026-12-25",
+      "date_label": "25/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/votre-menu-de-noel-au-restaurant-la-vieille-forge-mesquer-fr-6094437/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -253,6 +303,16 @@
       "end_date": "2026-12-31",
       "date_label": "Du 01/01/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/parcours-permanent-dorientation-ppo-au-lac-de-saint-lyphard-saint-lyphard-fr-6190944/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Votre Menu de Noël à l'Auberge du Nézil",
+      "place": "Saint-Lyphard",
+      "date": "2026-12-25",
+      "end_date": "2026-12-25",
+      "date_label": "25/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/votre-menu-de-noel-a-lauberge-du-nezil-saint-lyphard-fr-6921071/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
