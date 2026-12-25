@@ -1,10 +1,10 @@
 {
   "bay": {
-    "temperature": 10.6,
+    "temperature": 11.0,
     "source": "Ville de La Baule",
     "url": "https://www.labaule.fr/decouvrir-et-sortir/meteo/",
-    "date": "2026-12-24",
-    "updated": "2026-12-24T19:44:35.060905+01:00"
+    "date": "2026-12-25",
+    "updated": "2026-12-25T02:20:12.460701+01:00"
   },
   "buoy": {
     "temperature": 12.8,

@@ -1,8 +1,8 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-24T19:44:41.735605+01:00",
-  "coverage_start": "2026-12-24",
-  "coverage_end": "2027-03-24",
+  "updated": "2026-12-25T02:20:18.852549+01:00",
+  "coverage_start": "2026-12-25",
+  "coverage_end": "2027-03-25",
   "sources": [
     {
       "name": "Ville du Croisic",
@@ -14,7 +14,7 @@
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
-      "count": 28
+      "count": 37
     },
     {
       "name": "Office de tourisme — billetterie",
@@ -32,7 +32,7 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 21
+      "count": 16
     }
   ],
   "events": [
@@ -87,16 +87,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Collecte de jouets au profit du Secours Poulaire",
-      "place": "La Baule-Escoublac",
-      "date": "2026-11-23",
-      "end_date": "2026-12-24",
-      "date_label": "Du 23/11/2026 au 24/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/collecte-de-jouets-au-profit-du-secours-poulaire-la-baule-escoublac-fr-6914281/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Découverte insolite avec les habitants",
       "place": "La Baule-Escoublac",
       "date": "2026-01-01",
@@ -123,36 +113,6 @@
       "end_date": "2026-12-25",
       "date_label": "Du 24/12/2026 au 25/12/2026",
       "url": "https://www.labaule-guerande.com/offres/menu-de-noel-au-ruban-bleu-la-baule-escoublac-fr-6110825/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Réveillon de Noël au Mercure La Baule Majestic",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "date_label": "24/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/reveillon-de-noel-au-mercure-la-baule-majestic-la-baule-escoublac-fr-6931829/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Réveillon de Noël à la Brasserie du Royal",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "date_label": "24/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/reveillon-de-noel-a-la-brasserie-du-royal-la-baule-escoublac-fr-6928831/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Vente à emporter à la Table du Saint Christophe",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "date_label": "24/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/vente-a-emporter-a-la-table-du-saint-christophe-la-baule-escoublac-fr-6916553/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -185,16 +145,6 @@
       "url": "https://www.lecroisic.fr/fr/ev/748477/2032318/trains-miniatures",
       "source": "Ville du Croisic",
       "source_key": "croisic"
-    },
-    {
-      "title": "Rencontre avec le Père Noël",
-      "place": "Le Pouliguen",
-      "date": "2026-12-19",
-      "end_date": "2026-12-24",
-      "date_label": "Du 19/12/2026 au 24/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/rencontre-avec-le-pere-noel-le-pouliguen-fr-6916556/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
     },
     {
       "title": "Marche Bien-Être",
