@@ -1,6 +1,6 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-25T02:20:18.852549+01:00",
+  "updated": "2026-12-25T11:33:10.750101+01:00",
   "coverage_start": "2026-12-25",
   "coverage_end": "2027-03-25",
   "sources": [
@@ -17,16 +17,16 @@
       "count": 37
     },
     {
-      "name": "Office de tourisme — billetterie",
-      "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
-      "status": "ok",
-      "count": 15
-    },
-    {
       "name": "Ville du Pouliguen",
       "url": "https://www.lepouliguen.fr/evenements/",
       "status": "ok",
       "count": 3
+    },
+    {
+      "name": "Office de tourisme — billetterie",
+      "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
+      "status": "ok",
+      "count": 15
     },
     {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
