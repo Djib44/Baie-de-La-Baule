@@ -1,20 +1,20 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-25T19:43:22.806380+01:00",
-  "coverage_start": "2026-12-25",
-  "coverage_end": "2027-03-25",
+  "updated": "2026-12-26T02:11:51.154699+01:00",
+  "coverage_start": "2026-12-26",
+  "coverage_end": "2027-03-26",
   "sources": [
+    {
+      "name": "Pornichet Tourisme",
+      "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
+      "status": "ok",
+      "count": 38
+    },
     {
       "name": "Ville du Croisic",
       "url": "https://www.lecroisic.fr/fr/",
       "status": "ok",
       "count": 12
-    },
-    {
-      "name": "Pornichet Tourisme",
-      "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
-      "status": "ok",
-      "count": 37
     },
     {
       "name": "Office de tourisme — billetterie",
@@ -32,7 +32,7 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 22
+      "count": 13
     }
   ],
   "events": [
@@ -43,16 +43,6 @@
       "end_date": "2026-12-26",
       "date_label": "Du 19/11/2026 au 26/12/2026",
       "url": "https://www.labaule-guerande.com/offres/collecte-de-jouets-de-seconde-main-pour-noel-batz-sur-mer-fr-6921058/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Les lutins farceurs",
-      "place": "Batz-sur-Mer",
-      "date": "2026-12-01",
-      "end_date": "2026-12-25",
-      "date_label": "Du 01/12/2026 au 25/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/les-lutins-farceurs-batz-sur-mer-fr-6916546/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -87,26 +77,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Votre menu de Noël avec la Bonne Source",
-      "place": "Herbignac",
-      "date": "2026-12-25",
-      "end_date": "2026-12-25",
-      "date_label": "25/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/votre-menu-de-noel-avec-la-bonne-source-herbignac-fr-6956927/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Brunch de Noël à la Brasserie du Royal",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-25",
-      "end_date": "2026-12-25",
-      "date_label": "25/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/brunch-de-noel-a-la-brasserie-du-royal-la-baule-escoublac-fr-6928833/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Découverte insolite avec les habitants",
       "place": "La Baule-Escoublac",
       "date": "2026-01-01",
@@ -117,42 +87,12 @@
       "source_key": "tourism"
     },
     {
-      "title": "Déjeuner de Noël à la Table du Saint Christophe",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-25",
-      "end_date": "2026-12-25",
-      "date_label": "25/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/dejeuner-de-noel-a-la-table-du-saint-christophe-la-baule-escoublac-fr-6916554/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Exposition - Sacad'",
       "place": "La Baule-Escoublac",
       "date": "2026-11-02",
       "end_date": "2026-12-30",
       "date_label": "Du 02/11/2026 au 30/12/2026",
       "url": "https://www.labaule-guerande.com/offres/exposition-sacad-la-baule-escoublac-fr-6860483/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Jour de Noël au Mercure La Baule Majestic",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-25",
-      "end_date": "2026-12-25",
-      "date_label": "25/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/jour-de-noel-au-mercure-la-baule-majestic-la-baule-escoublac-fr-6931830/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Menu de Noël au Ruban Bleu",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-24",
-      "end_date": "2026-12-25",
-      "date_label": "Du 24/12/2026 au 25/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/menu-de-noel-au-ruban-bleu-la-baule-escoublac-fr-6110825/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -193,16 +133,6 @@
       "end_date": "2027-01-26",
       "date_label": "Du 15/12/2026 au 26/01/2027",
       "url": "https://www.labaule-guerande.com/offres/marche-bien-etre-mesquer-fr-6030484/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Votre Menu de Noël au Restaurant La Vieille Forge",
-      "place": "Mesquer",
-      "date": "2026-12-25",
-      "end_date": "2026-12-25",
-      "date_label": "25/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/votre-menu-de-noel-au-restaurant-la-vieille-forge-mesquer-fr-6094437/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -257,14 +187,24 @@
       "source_key": "pornichet"
     },
     {
-      "title": "Noël à Valdys",
+      "title": "Sista' Flow",
       "place": "Pornichet",
-      "date": "2026-12-08",
-      "end_date": "2026-12-25",
-      "date_label": "Du 08/12/2026 au 25/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/noel-a-valdys-pornichet-fr-6952569/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
+      "date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "date_label": "Samedi 26 décembre 2026.",
+      "url": "https://www.pornichet.fr/agenda/sista-flow",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Soirée fondue savoyarde",
+      "place": "Pornichet",
+      "date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "date_label": "Samedi 26 décembre 2026.",
+      "url": "https://www.pornichet.fr/agenda/soiree-fondue-savoyarde",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
     },
     {
       "title": "Puzzle Participatif",
@@ -305,36 +245,6 @@
       "url": "https://www.labaule-guerande.com/offres/parcours-permanent-dorientation-ppo-au-lac-de-saint-lyphard-saint-lyphard-fr-6190944/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
-    },
-    {
-      "title": "Votre Menu de Noël à l'Auberge du Nézil",
-      "place": "Saint-Lyphard",
-      "date": "2026-12-25",
-      "end_date": "2026-12-25",
-      "date_label": "25/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/votre-menu-de-noel-a-lauberge-du-nezil-saint-lyphard-fr-6921071/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Sista' Flow",
-      "place": "Pornichet",
-      "date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "date_label": "Samedi 26 décembre 2026.",
-      "url": "https://www.pornichet.fr/agenda/sista-flow",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
-      "title": "Soirée fondue savoyarde",
-      "place": "Pornichet",
-      "date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "date_label": "Samedi 26 décembre 2026.",
-      "url": "https://www.pornichet.fr/agenda/soiree-fondue-savoyarde",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
     },
     {
       "title": "Stand-up Micro Comedy Club",
@@ -705,6 +615,16 @@
       "url": "https://reservation.labaule-guerande.com/danse-theatre-et-musique-krafalt-mardis-de-baudry.html",
       "source": "Office de tourisme — billetterie",
       "source_key": "tickets"
+    },
+    {
+      "title": "Courses de galop",
+      "place": "Pornichet",
+      "date": "2027-03-26",
+      "end_date": "2027-03-26",
+      "date_label": "Vendredi 26 mars 2027.",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
     }
   ],
   "agenda_url": "https://www.labaule-guerande.com/explorer/agenda/"
