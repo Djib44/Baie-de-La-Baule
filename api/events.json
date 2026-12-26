@@ -1,20 +1,20 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-26T10:59:21.306113+01:00",
+  "updated": "2026-12-26T18:40:38.848469+01:00",
   "coverage_start": "2026-12-26",
   "coverage_end": "2027-03-26",
   "sources": [
-    {
-      "name": "Ville du Croisic",
-      "url": "https://www.lecroisic.fr/fr/",
-      "status": "ok",
-      "count": 12
-    },
     {
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
       "count": 38
+    },
+    {
+      "name": "Ville du Croisic",
+      "url": "https://www.lecroisic.fr/fr/",
+      "status": "ok",
+      "count": 12
     },
     {
       "name": "Office de tourisme — billetterie",
@@ -32,7 +32,7 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 13
+      "count": 20
     }
   ],
   "events": [
@@ -43,6 +43,26 @@
       "end_date": "2026-12-26",
       "date_label": "Du 19/11/2026 au 26/12/2026",
       "url": "https://www.labaule-guerande.com/offres/collecte-de-jouets-de-seconde-main-pour-noel-batz-sur-mer-fr-6921058/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Enquête - Mystère à la Porte Saint-Michel",
+      "place": "Guérande",
+      "date": "2026-01-01",
+      "end_date": "2026-12-31",
+      "date_label": "Du 01/01/2026 au 31/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/enquete-mystere-a-la-porte-saint-michel-guerande-fr-6350072/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Loto de Noël par le Saint-Aubin Football club",
+      "place": "Guérande",
+      "date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "date_label": "26/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/loto-de-noel-par-le-saint-aubin-football-club-guerande-fr-6912378/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -97,6 +117,26 @@
       "source_key": "tourism"
     },
     {
+      "title": "Tea Time à la Table du Saint-Christophe",
+      "place": "La Baule-Escoublac",
+      "date": "2026-09-03",
+      "end_date": "2026-12-31",
+      "date_label": "Du 03/09/2026 au 31/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/tea-time-a-la-table-du-saint-christophe-la-baule-escoublac-fr-6565840/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Exposition Anne Régine Beaumont",
+      "place": "La Turballe",
+      "date": "2026-12-08",
+      "end_date": "2026-12-31",
+      "date_label": "Du 08/12/2026 au 31/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/exposition-anne-regine-beaumont-la-turballe-fr-6952568/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Créneaux Switch Noël",
       "place": "Le Croisic",
       "date": "2026-12-22",
@@ -125,6 +165,36 @@
       "url": "https://www.lecroisic.fr/fr/ev/748477/2032318/trains-miniatures",
       "source": "Ville du Croisic",
       "source_key": "croisic"
+    },
+    {
+      "title": "Balades en calèche de Noël",
+      "place": "Le Pouliguen",
+      "date": "2026-12-26",
+      "end_date": "2026-12-27",
+      "date_label": "Du 26/12/2026 au 27/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/balades-en-caleche-de-noel-le-pouliguen-fr-6916560/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Déambulation : La Voie Blanche",
+      "place": "Le Pouliguen",
+      "date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "date_label": "26/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/deambulation-la-voie-blanche-le-pouliguen-fr-6921060/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Fééries Pouliguennaises",
+      "place": "Le Pouliguen",
+      "date": "2026-12-11",
+      "end_date": "2026-12-31",
+      "date_label": "Du 11/12/2026 au 31/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/feeries-pouliguennaises-le-pouliguen-fr-6916545/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
     },
     {
       "title": "Marche Bien-Être",
