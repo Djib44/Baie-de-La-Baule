@@ -1,6 +1,6 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-27T14:17:23.995841+01:00",
+  "updated": "2026-12-27T20:47:44.556840+01:00",
   "coverage_start": "2026-12-27",
   "coverage_end": "2027-03-27",
   "sources": [
@@ -11,16 +11,16 @@
       "count": 36
     },
     {
-      "name": "Ville du Croisic",
-      "url": "https://www.lecroisic.fr/fr/",
-      "status": "ok",
-      "count": 12
-    },
-    {
       "name": "Office de tourisme — billetterie",
       "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
       "status": "ok",
       "count": 15
+    },
+    {
+      "name": "Ville du Croisic",
+      "url": "https://www.lecroisic.fr/fr/",
+      "status": "ok",
+      "count": 12
     },
     {
       "name": "Ville du Pouliguen",
