@@ -1,15 +1,9 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-27T06:45:44.262905+01:00",
+  "updated": "2026-12-27T14:17:23.995841+01:00",
   "coverage_start": "2026-12-27",
   "coverage_end": "2027-03-27",
   "sources": [
-    {
-      "name": "Ville du Croisic",
-      "url": "https://www.lecroisic.fr/fr/",
-      "status": "ok",
-      "count": 12
-    },
     {
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
@@ -17,10 +11,10 @@
       "count": 36
     },
     {
-      "name": "Ville du Pouliguen",
-      "url": "https://www.lepouliguen.fr/evenements/",
+      "name": "Ville du Croisic",
+      "url": "https://www.lecroisic.fr/fr/",
       "status": "ok",
-      "count": 3
+      "count": 12
     },
     {
       "name": "Office de tourisme — billetterie",
@@ -29,10 +23,16 @@
       "count": 15
     },
     {
+      "name": "Ville du Pouliguen",
+      "url": "https://www.lepouliguen.fr/evenements/",
+      "status": "ok",
+      "count": 3
+    },
+    {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 17
+      "count": 23
     }
   ],
   "events": [
@@ -43,6 +43,26 @@
       "end_date": "2026-12-31",
       "date_label": "Du 01/01/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/enquete-mystere-a-la-porte-saint-michel-guerande-fr-6350072/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Loto de Noël par le Tennis de Table Presqu'île",
+      "place": "Guérande",
+      "date": "2026-12-27",
+      "end_date": "2026-12-27",
+      "date_label": "27/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/loto-de-noel-par-le-tennis-de-table-presquile-guerande-fr-6912379/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Run & bike des chevaliers",
+      "place": "Guérande",
+      "date": "2026-12-27",
+      "end_date": "2026-12-27",
+      "date_label": "27/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/run-bike-des-chevaliers-guerande-fr-6867737/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -157,6 +177,16 @@
       "source_key": "tourism"
     },
     {
+      "title": "Déambulation : Les Fanfarfadets",
+      "place": "Le Pouliguen",
+      "date": "2026-12-27",
+      "end_date": "2026-12-27",
+      "date_label": "27/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/deambulation-les-fanfarfadets-le-pouliguen-fr-6921061/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Fééries Pouliguennaises",
       "place": "Le Pouliguen",
       "date": "2026-12-11",
@@ -237,6 +267,16 @@
       "source_key": "pornichet"
     },
     {
+      "title": "Corrida de Noël",
+      "place": "Pénestin",
+      "date": "2026-12-27",
+      "end_date": "2026-12-27",
+      "date_label": "27/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/corrida-de-noel-penestin-fr-6888407/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Puzzle Participatif",
       "place": "Pénestin",
       "date": "2026-01-01",
@@ -273,6 +313,16 @@
       "end_date": "2026-12-31",
       "date_label": "Du 01/01/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/parcours-permanent-dorientation-ppo-au-lac-de-saint-lyphard-saint-lyphard-fr-6190944/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Vos menus de fêtes à emporter à l'Auberge de Kerhinet",
+      "place": "Saint-Lyphard",
+      "date": "2026-12-15",
+      "end_date": "2026-12-31",
+      "date_label": "Du 15/12/2026 au 31/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/vos-menus-de-fetes-a-emporter-a-lauberge-de-kerhinet-saint-lyphard-fr-6121981/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
