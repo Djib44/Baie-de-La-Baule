@@ -1,15 +1,9 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-26T22:50:32.724940+01:00",
-  "coverage_start": "2026-12-26",
-  "coverage_end": "2027-03-26",
+  "updated": "2026-12-27T06:45:44.262905+01:00",
+  "coverage_start": "2026-12-27",
+  "coverage_end": "2027-03-27",
   "sources": [
-    {
-      "name": "Pornichet Tourisme",
-      "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
-      "status": "ok",
-      "count": 38
-    },
     {
       "name": "Ville du Croisic",
       "url": "https://www.lecroisic.fr/fr/",
@@ -17,10 +11,10 @@
       "count": 12
     },
     {
-      "name": "Office de tourisme — billetterie",
-      "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
+      "name": "Pornichet Tourisme",
+      "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
-      "count": 15
+      "count": 36
     },
     {
       "name": "Ville du Pouliguen",
@@ -29,23 +23,19 @@
       "count": 3
     },
     {
+      "name": "Office de tourisme — billetterie",
+      "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
+      "status": "ok",
+      "count": 15
+    },
+    {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 20
+      "count": 17
     }
   ],
   "events": [
-    {
-      "title": "Collecte de jouets de seconde main pour noël",
-      "place": "Batz-sur-Mer",
-      "date": "2026-11-19",
-      "end_date": "2026-12-26",
-      "date_label": "Du 19/11/2026 au 26/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/collecte-de-jouets-de-seconde-main-pour-noel-batz-sur-mer-fr-6921058/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
     {
       "title": "Enquête - Mystère à la Porte Saint-Michel",
       "place": "Guérande",
@@ -53,16 +43,6 @@
       "end_date": "2026-12-31",
       "date_label": "Du 01/01/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/enquete-mystere-a-la-porte-saint-michel-guerande-fr-6350072/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Loto de Noël par le Saint-Aubin Football club",
-      "place": "Guérande",
-      "date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "date_label": "26/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/loto-de-noel-par-le-saint-aubin-football-club-guerande-fr-6912378/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -177,16 +157,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Déambulation : La Voie Blanche",
-      "place": "Le Pouliguen",
-      "date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "date_label": "26/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/deambulation-la-voie-blanche-le-pouliguen-fr-6921060/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Fééries Pouliguennaises",
       "place": "Le Pouliguen",
       "date": "2026-12-11",
@@ -257,22 +227,12 @@
       "source_key": "pornichet"
     },
     {
-      "title": "Sista' Flow",
+      "title": "Stand-up Micro Comedy Club",
       "place": "Pornichet",
-      "date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "date_label": "Samedi 26 décembre 2026.",
-      "url": "https://www.pornichet.fr/agenda/sista-flow",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
-      "title": "Soirée fondue savoyarde",
-      "place": "Pornichet",
-      "date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "date_label": "Samedi 26 décembre 2026.",
-      "url": "https://www.pornichet.fr/agenda/soiree-fondue-savoyarde",
+      "date": "2026-12-27",
+      "end_date": "2026-12-27",
+      "date_label": "Dimanche 27 décembre 2026, à 19h.",
+      "url": "https://www.pornichet.fr/agenda/stand-micro-comedy-club",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
     },
@@ -317,16 +277,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Stand-up Micro Comedy Club",
-      "place": "Pornichet",
-      "date": "2026-12-27",
-      "end_date": "2026-12-27",
-      "date_label": "Dimanche 27 décembre 2026, à 19h.",
-      "url": "https://www.pornichet.fr/agenda/stand-micro-comedy-club",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
       "title": "Courses de galop",
       "place": "Pornichet",
       "date": "2026-12-28",
@@ -355,6 +305,16 @@
       "url": "https://www.lecroisic.fr/fr/ev/748477/1954929/le-nouvel-an-au-hublot-la-la-land",
       "source": "Ville du Croisic",
       "source_key": "croisic"
+    },
+    {
+      "title": "Nouvel an",
+      "place": "Pornichet",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "date_label": "Jeudi 31 décembre 2026, à partir de 19h.",
+      "url": "https://www.pornichet.fr/agenda/nouvel",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
     },
     {
       "title": "Pellgent – Pêr-Vari Kervarec en concert",
