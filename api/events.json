@@ -1,6 +1,6 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-28T12:30:16.397849+01:00",
+  "updated": "2026-12-28T23:28:38.946632+01:00",
   "coverage_start": "2026-12-28",
   "coverage_end": "2027-03-28",
   "sources": [
@@ -14,19 +14,19 @@
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
-      "count": 45
-    },
-    {
-      "name": "Office de tourisme — billetterie",
-      "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
-      "status": "ok",
-      "count": 15
+      "count": 50
     },
     {
       "name": "Ville du Pouliguen",
       "url": "https://www.lepouliguen.fr/evenements/",
       "status": "ok",
       "count": 5
+    },
+    {
+      "name": "Office de tourisme — billetterie",
+      "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
+      "status": "ok",
+      "count": 15
     },
     {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
@@ -403,6 +403,16 @@
       "end_date": "2027-01-04",
       "date_label": "Lundi 4 janvier 2027, à partir de 18h30.",
       "url": "https://www.pornichet.fr/agenda/avant-premiere-surprise",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Tournoi de Padel Americano - COMPLET",
+      "place": "Pornichet",
+      "date": "2027-01-04",
+      "end_date": "2027-01-04",
+      "date_label": "Lundi 4 janvier 2027, de 17h45 à 20h45.",
+      "url": "https://www.pornichet.fr/agenda/tournoi-de-padel-americano",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
     },
