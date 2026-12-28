@@ -1,14 +1,20 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-27T20:47:44.556840+01:00",
-  "coverage_start": "2026-12-27",
-  "coverage_end": "2027-03-27",
+  "updated": "2026-12-28T02:06:18.596184+01:00",
+  "coverage_start": "2026-12-28",
+  "coverage_end": "2027-03-28",
   "sources": [
+    {
+      "name": "Ville du Croisic",
+      "url": "https://www.lecroisic.fr/fr/",
+      "status": "ok",
+      "count": 12
+    },
     {
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
-      "count": 36
+      "count": 45
     },
     {
       "name": "Office de tourisme — billetterie",
@@ -17,22 +23,16 @@
       "count": 15
     },
     {
-      "name": "Ville du Croisic",
-      "url": "https://www.lecroisic.fr/fr/",
-      "status": "ok",
-      "count": 12
-    },
-    {
       "name": "Ville du Pouliguen",
       "url": "https://www.lepouliguen.fr/evenements/",
       "status": "ok",
-      "count": 3
+      "count": 5
     },
     {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 23
+      "count": 18
     }
   ],
   "events": [
@@ -43,26 +43,6 @@
       "end_date": "2026-12-31",
       "date_label": "Du 01/01/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/enquete-mystere-a-la-porte-saint-michel-guerande-fr-6350072/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Loto de Noël par le Tennis de Table Presqu'île",
-      "place": "Guérande",
-      "date": "2026-12-27",
-      "end_date": "2026-12-27",
-      "date_label": "27/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/loto-de-noel-par-le-tennis-de-table-presquile-guerande-fr-6912379/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Run & bike des chevaliers",
-      "place": "Guérande",
-      "date": "2026-12-27",
-      "end_date": "2026-12-27",
-      "date_label": "27/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/run-bike-des-chevaliers-guerande-fr-6867737/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -167,26 +147,6 @@
       "source_key": "croisic"
     },
     {
-      "title": "Balades en calèche de Noël",
-      "place": "Le Pouliguen",
-      "date": "2026-12-26",
-      "end_date": "2026-12-27",
-      "date_label": "Du 26/12/2026 au 27/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/balades-en-caleche-de-noel-le-pouliguen-fr-6916560/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Déambulation : Les Fanfarfadets",
-      "place": "Le Pouliguen",
-      "date": "2026-12-27",
-      "end_date": "2026-12-27",
-      "date_label": "27/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/deambulation-les-fanfarfadets-le-pouliguen-fr-6921061/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Fééries Pouliguennaises",
       "place": "Le Pouliguen",
       "date": "2026-12-11",
@@ -227,6 +187,16 @@
       "source_key": "tourism"
     },
     {
+      "title": "Courses de galop",
+      "place": "Pornichet",
+      "date": "2026-12-28",
+      "end_date": "2026-12-28",
+      "date_label": "Lundi 28 décembre 2026.",
+      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
       "title": "Exposition d'Alex W. Inker",
       "place": "Pornichet",
       "date": "2026-12-01",
@@ -245,36 +215,6 @@
       "url": "https://www.pornichet.fr/agenda/exposition-de-cendreen-mo",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
-    },
-    {
-      "title": "Marché de Noël",
-      "place": "Pornichet",
-      "date": "2026-12-18",
-      "end_date": "2026-12-27",
-      "date_label": "Du 18/12 au 27/12/2026, tous les jours de 10h à 22h.",
-      "url": "https://www.pornichet.fr/agenda/marche-de-noel",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
-      "title": "Stand-up Micro Comedy Club",
-      "place": "Pornichet",
-      "date": "2026-12-27",
-      "end_date": "2026-12-27",
-      "date_label": "Dimanche 27 décembre 2026, à 19h.",
-      "url": "https://www.pornichet.fr/agenda/stand-micro-comedy-club",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
-      "title": "Corrida de Noël",
-      "place": "Pénestin",
-      "date": "2026-12-27",
-      "end_date": "2026-12-27",
-      "date_label": "27/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/corrida-de-noel-penestin-fr-6888407/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
     },
     {
       "title": "Puzzle Participatif",
@@ -325,16 +265,6 @@
       "url": "https://www.labaule-guerande.com/offres/vos-menus-de-fetes-a-emporter-a-lauberge-de-kerhinet-saint-lyphard-fr-6121981/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
-    },
-    {
-      "title": "Courses de galop",
-      "place": "Pornichet",
-      "date": "2026-12-28",
-      "end_date": "2026-12-28",
-      "date_label": "Lundi 28 décembre 2026.",
-      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
     },
     {
       "title": "Les indispensables du cinéma - Rocky",
@@ -405,6 +335,16 @@
       "url": "https://www.lecroisic.fr/fr/ev/748477/1182963/voeux-a-la-population-5",
       "source": "Ville du Croisic",
       "source_key": "croisic"
+    },
+    {
+      "title": "Avant-première surprise !",
+      "place": "Pornichet",
+      "date": "2027-01-04",
+      "end_date": "2027-01-04",
+      "date_label": "Lundi 4 janvier 2027, à partir de 18h30.",
+      "url": "https://www.pornichet.fr/agenda/avant-premiere-surprise",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
     },
     {
       "title": "Atelier créatif - Au cœur de l'hiver",
@@ -537,6 +477,16 @@
       "source_key": "pornichet"
     },
     {
+      "title": "Avant-première surprise !",
+      "place": "Pornichet",
+      "date": "2027-02-01",
+      "end_date": "2027-02-01",
+      "date_label": "Lundi 1er février 2027.",
+      "url": "https://www.pornichet.fr/agenda/avant-premiere-surprise",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
       "title": "Courses de galop",
       "place": "Pornichet",
       "date": "2027-02-02",
@@ -647,6 +597,16 @@
       "source_key": "tickets"
     },
     {
+      "title": "Avant-première surprise !",
+      "place": "Pornichet",
+      "date": "2027-03-01",
+      "end_date": "2027-03-01",
+      "date_label": "Lundi 1er mars 2027.",
+      "url": "https://www.pornichet.fr/agenda/avant-premiere-surprise",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
       "title": "Courses de galop",
       "place": "Pornichet",
       "date": "2027-03-03",
@@ -667,6 +627,16 @@
       "source_key": "tickets"
     },
     {
+      "title": "Les mardis de Baudry : Chez Dionysos",
+      "place": "Le Pouliguen",
+      "date": "2027-03-04",
+      "end_date": "2027-03-04",
+      "date_label": "04/03/2027",
+      "url": "https://www.lepouliguen.fr/evenements/les-mardis-de-baudry-chez-dionysos/",
+      "source": "Ville du Pouliguen",
+      "source_key": "pouliguen"
+    },
+    {
       "title": "Concert - Le choeur des femmes + Duo Circelles",
       "place": "Pénestin",
       "date": "2027-03-06",
@@ -675,6 +645,16 @@
       "url": "https://reservation.labaule-guerande.com/concert-le-choeur-des-femmes-duo-circelles.html",
       "source": "Office de tourisme — billetterie",
       "source_key": "tickets"
+    },
+    {
+      "title": "Mégazilla Bémol",
+      "place": "Le Pouliguen",
+      "date": "2027-03-12",
+      "end_date": "2027-03-12",
+      "date_label": "12/03/2027",
+      "url": "https://www.lepouliguen.fr/evenements/megazilla-bemol/",
+      "source": "Ville du Pouliguen",
+      "source_key": "pouliguen"
     },
     {
       "title": "Comédie musicale - Mégazilla Bémol",
