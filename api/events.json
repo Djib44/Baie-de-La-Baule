@@ -1,6 +1,6 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-28T02:06:18.596184+01:00",
+  "updated": "2026-12-28T12:30:16.397849+01:00",
   "coverage_start": "2026-12-28",
   "coverage_end": "2027-03-28",
   "sources": [
@@ -32,7 +32,7 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 18
+      "count": 23
     }
   ],
   "events": [
@@ -97,12 +97,32 @@
       "source_key": "tourism"
     },
     {
+      "title": "Stage de natation - Vacances de Noel",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-21",
+      "end_date": "2026-12-31",
+      "date_label": "Du 21/12/2026 au 31/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/stage-de-natation-vacances-de-noel-la-baule-escoublac-fr-6970892/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Tea Time à la Table du Saint-Christophe",
       "place": "La Baule-Escoublac",
       "date": "2026-09-03",
       "end_date": "2026-12-31",
       "date_label": "Du 03/09/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/tea-time-a-la-table-du-saint-christophe-la-baule-escoublac-fr-6565840/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Water Ball",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-19",
+      "end_date": "2027-01-03",
+      "date_label": "Du 19/12/2026 au 03/01/2027",
+      "url": "https://www.labaule-guerande.com/offres/water-ball-la-baule-escoublac-fr-6970893/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -127,6 +147,16 @@
       "source_key": "croisic"
     },
     {
+      "title": "Exposition - Trains miniatures",
+      "place": "Le Croisic",
+      "date": "2026-12-24",
+      "end_date": "2026-12-31",
+      "date_label": "Du 24/12/2026 au 31/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/exposition-trains-miniatures-le-croisic-fr-6928832/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Les bêtises du lutin farceur",
       "place": "Le Croisic",
       "date": "2026-12-01",
@@ -145,6 +175,16 @@
       "url": "https://www.lecroisic.fr/fr/ev/748477/2032318/trains-miniatures",
       "source": "Ville du Croisic",
       "source_key": "croisic"
+    },
+    {
+      "title": "Concert : L'empire des chaussettes trouées",
+      "place": "Le Pouliguen",
+      "date": "2026-12-28",
+      "end_date": "2026-12-28",
+      "date_label": "28/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/concert-lempire-des-chaussettes-trouees-le-pouliguen-fr-6921065/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
     },
     {
       "title": "Fééries Pouliguennaises",
@@ -167,6 +207,16 @@
       "source_key": "tourism"
     },
     {
+      "title": "Nos suggestions pour les fêtes à emporter",
+      "place": "Mesquer",
+      "date": "2026-12-24",
+      "end_date": "2026-12-31",
+      "date_label": "Du 24/12/2026 au 31/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/nos-suggestions-pour-les-fetes-a-emporter-mesquer-fr-6137301/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Concours de dessins enfants",
       "place": "Piriac-sur-Mer",
       "date": "2026-12-19",
@@ -183,6 +233,16 @@
       "end_date": "2026-12-31",
       "date_label": "Du 01/01/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/exposition-permanente-jean-paul-belmondo-piriac-sur-mer-fr-6500516/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Menu de fêtes au restaurant La Plage - COMPLET",
+      "place": "Piriac-sur-Mer",
+      "date": "2026-12-04",
+      "end_date": "2026-12-31",
+      "date_label": "Du 04/12/2026 au 31/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/menu-de-fetes-au-restaurant-la-plage-complet-piriac-sur-mer-fr-6157678/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
