@@ -1,9 +1,15 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-28T23:28:38.946632+01:00",
-  "coverage_start": "2026-12-28",
-  "coverage_end": "2027-03-28",
+  "updated": "2026-12-29T08:08:02.962787+01:00",
+  "coverage_start": "2026-12-29",
+  "coverage_end": "2027-03-29",
   "sources": [
+    {
+      "name": "Pornichet Tourisme",
+      "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
+      "status": "ok",
+      "count": 47
+    },
     {
       "name": "Ville du Croisic",
       "url": "https://www.lecroisic.fr/fr/",
@@ -11,16 +17,10 @@
       "count": 12
     },
     {
-      "name": "Pornichet Tourisme",
-      "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
-      "status": "ok",
-      "count": 50
-    },
-    {
       "name": "Ville du Pouliguen",
       "url": "https://www.lepouliguen.fr/evenements/",
       "status": "ok",
-      "count": 5
+      "count": 6
     },
     {
       "name": "Office de tourisme — billetterie",
@@ -32,7 +32,7 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 23
+      "count": 22
     }
   ],
   "events": [
@@ -167,6 +167,16 @@
       "source_key": "croisic"
     },
     {
+      "title": "Les indispensables du cinéma - Rocky",
+      "place": "Le Croisic",
+      "date": "2026-12-29",
+      "end_date": "2026-12-29",
+      "date_label": "29/12/2026",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1575914/les-indispensables-du-cinema-rocky",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
+    },
+    {
       "title": "Trains miniatures",
       "place": "Le Croisic",
       "date": "2026-12-24",
@@ -175,16 +185,6 @@
       "url": "https://www.lecroisic.fr/fr/ev/748477/2032318/trains-miniatures",
       "source": "Ville du Croisic",
       "source_key": "croisic"
-    },
-    {
-      "title": "Concert : L'empire des chaussettes trouées",
-      "place": "Le Pouliguen",
-      "date": "2026-12-28",
-      "end_date": "2026-12-28",
-      "date_label": "28/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/concert-lempire-des-chaussettes-trouees-le-pouliguen-fr-6921065/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
     },
     {
       "title": "Fééries Pouliguennaises",
@@ -245,16 +245,6 @@
       "url": "https://www.labaule-guerande.com/offres/menu-de-fetes-au-restaurant-la-plage-complet-piriac-sur-mer-fr-6157678/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
-    },
-    {
-      "title": "Courses de galop",
-      "place": "Pornichet",
-      "date": "2026-12-28",
-      "end_date": "2026-12-28",
-      "date_label": "Lundi 28 décembre 2026.",
-      "url": "https://www.pornichet.fr/agenda/courses-de-galop",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
     },
     {
       "title": "Exposition d'Alex W. Inker",
@@ -325,16 +315,6 @@
       "url": "https://www.labaule-guerande.com/offres/vos-menus-de-fetes-a-emporter-a-lauberge-de-kerhinet-saint-lyphard-fr-6121981/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
-    },
-    {
-      "title": "Les indispensables du cinéma - Rocky",
-      "place": "Le Croisic",
-      "date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "date_label": "29/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1575914/les-indispensables-du-cinema-rocky",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
     },
     {
       "title": "Le nouvel an au Hublot - La La Land",
@@ -745,6 +725,16 @@
       "url": "https://reservation.labaule-guerande.com/danse-theatre-et-musique-krafalt-mardis-de-baudry.html",
       "source": "Office de tourisme — billetterie",
       "source_key": "tickets"
+    },
+    {
+      "title": "Les mardis de Baudry : Krafalt",
+      "place": "Le Pouliguen",
+      "date": "2027-03-23",
+      "end_date": "2027-03-23",
+      "date_label": "23/03/2027",
+      "url": "https://www.lepouliguen.fr/evenements/les-mardis-de-baudry-kraflat/",
+      "source": "Ville du Pouliguen",
+      "source_key": "pouliguen"
     },
     {
       "title": "Courses de galop",
