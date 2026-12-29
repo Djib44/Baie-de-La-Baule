@@ -1,6 +1,6 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-29T08:08:02.962787+01:00",
+  "updated": "2026-12-29T18:16:28.334198+01:00",
   "coverage_start": "2026-12-29",
   "coverage_end": "2027-03-29",
   "sources": [
@@ -17,25 +17,35 @@
       "count": 12
     },
     {
-      "name": "Ville du Pouliguen",
-      "url": "https://www.lepouliguen.fr/evenements/",
-      "status": "ok",
-      "count": 6
-    },
-    {
       "name": "Office de tourisme — billetterie",
       "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
       "status": "ok",
       "count": 15
     },
     {
+      "name": "Ville du Pouliguen",
+      "url": "https://www.lepouliguen.fr/evenements/",
+      "status": "ok",
+      "count": 6
+    },
+    {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 22
+      "count": 28
     }
   ],
   "events": [
+    {
+      "title": "Conte comment la mer est devenue salée",
+      "place": "Batz-sur-Mer",
+      "date": "2026-12-22",
+      "end_date": "2026-12-29",
+      "date_label": "Du 22/12/2026 au 29/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/conte-comment-la-mer-est-devenue-salee-batz-sur-mer-fr-6952566/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
     {
       "title": "Enquête - Mystère à la Porte Saint-Michel",
       "place": "Guérande",
@@ -77,6 +87,16 @@
       "source_key": "tourism"
     },
     {
+      "title": "Concert de Noël Chœur Euterpia",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-29",
+      "end_date": "2026-12-29",
+      "date_label": "29/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/concert-de-noel-choeur-euterpia-la-baule-escoublac-fr-6961259/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Découverte insolite avec les habitants",
       "place": "La Baule-Escoublac",
       "date": "2026-01-01",
@@ -93,6 +113,16 @@
       "end_date": "2026-12-30",
       "date_label": "Du 02/11/2026 au 30/12/2026",
       "url": "https://www.labaule-guerande.com/offres/exposition-sacad-la-baule-escoublac-fr-6860483/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Noël magique ! Atelier manuel",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-29",
+      "end_date": "2026-12-29",
+      "date_label": "29/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/noel-magique-atelier-manuel-la-baule-escoublac-fr-6925083/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -133,6 +163,16 @@
       "end_date": "2026-12-31",
       "date_label": "Du 08/12/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/exposition-anne-regine-beaumont-la-turballe-fr-6952568/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Let's talk english",
+      "place": "La Turballe",
+      "date": "2026-08-25",
+      "end_date": "2026-12-29",
+      "date_label": "Du 25/08/2026 au 29/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/lets-talk-english-la-turballe-fr-6029964/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -273,6 +313,16 @@
       "end_date": "2026-12-31",
       "date_label": "Du 01/01/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/puzzle-participatif-penestin-fr-6761725/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Cinéma tout public : Les Misérables",
+      "place": "Saint-Lyphard",
+      "date": "2026-12-29",
+      "end_date": "2026-12-29",
+      "date_label": "29/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/cinema-tout-public-les-miserables-saint-lyphard-fr-6884186/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
