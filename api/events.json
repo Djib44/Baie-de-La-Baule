@@ -1,20 +1,20 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-30T07:27:34.590902+01:00",
+  "updated": "2026-12-30T18:00:29.356833+01:00",
   "coverage_start": "2026-12-30",
   "coverage_end": "2027-03-30",
   "sources": [
-    {
-      "name": "Ville du Croisic",
-      "url": "https://www.lecroisic.fr/fr/",
-      "status": "ok",
-      "count": 12
-    },
     {
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
       "count": 39
+    },
+    {
+      "name": "Ville du Croisic",
+      "url": "https://www.lecroisic.fr/fr/",
+      "status": "ok",
+      "count": 12
     },
     {
       "name": "Office de tourisme — billetterie",
@@ -453,6 +453,16 @@
       "end_date": "2027-01-12",
       "date_label": "Du 06/01 au 12/01/2027, tous les jours.",
       "url": "https://www.pornichet.fr/agenda/les-saisons-hanabi",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Soirée Salsa & Bachata",
+      "place": "Pornichet",
+      "date": "2027-01-08",
+      "end_date": "2027-01-08",
+      "date_label": "Vendredi 8 janvier 2027, de 20h30 à 1h30.",
+      "url": "https://www.pornichet.fr/agenda/candela-salsa",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
     },
