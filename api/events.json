@@ -1,6 +1,6 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-30T00:39:02.210938+01:00",
+  "updated": "2026-12-30T07:27:34.590902+01:00",
   "coverage_start": "2026-12-30",
   "coverage_end": "2027-03-30",
   "sources": [
@@ -32,10 +32,30 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 21
+      "count": 28
     }
   ],
   "events": [
+    {
+      "title": "Stages de théâtre improvisation",
+      "place": "Férel",
+      "date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "date_label": "30/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/stages-de-theatre-improvisation-ferel-fr-6916561/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "À la découverte des ânes",
+      "place": "Guenrouet",
+      "date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "date_label": "30/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/a-la-decouverte-des-anes-guenrouet-fr-6354514/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
     {
       "title": "Enquête - Mystère à la Porte Saint-Michel",
       "place": "Guérande",
@@ -93,6 +113,16 @@
       "end_date": "2026-12-30",
       "date_label": "Du 02/11/2026 au 30/12/2026",
       "url": "https://www.labaule-guerande.com/offres/exposition-sacad-la-baule-escoublac-fr-6860483/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Grand parcours de Noël & du Nouvel an à Aquabaule",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-23",
+      "end_date": "2026-12-30",
+      "date_label": "Du 23/12/2026 au 30/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/grand-parcours-de-noel-du-nouvel-an-a-aquabaule-la-baule-escoublac-fr-6976066/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -187,6 +217,16 @@
       "source_key": "tourism"
     },
     {
+      "title": "Marché de Noël des artisans et commerçants",
+      "place": "Le Pouliguen",
+      "date": "2026-12-26",
+      "end_date": "2026-12-30",
+      "date_label": "Du 26/12/2026 au 30/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/marche-de-noel-des-artisans-et-commercants-le-pouliguen-fr-6916564/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Marche Bien-Être",
       "place": "Mesquer",
       "date": "2026-12-15",
@@ -257,6 +297,26 @@
       "source_key": "tourism"
     },
     {
+      "title": "Cinéma tout public : Mochy",
+      "place": "Saint-Lyphard",
+      "date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "date_label": "30/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/cinema-tout-public-mochy-saint-lyphard-fr-6884183/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Cinéma tout public : Quelques mots d'amour",
+      "place": "Saint-Lyphard",
+      "date": "2026-12-30",
+      "end_date": "2026-12-30",
+      "date_label": "30/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/cinema-tout-public-quelques-mots-damour-saint-lyphard-fr-6884184/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Jeu de piste numérique Baludik - Saint-Lyphard",
       "place": "Saint-Lyphard",
       "date": "2026-01-01",
@@ -305,6 +365,16 @@
       "url": "https://www.lecroisic.fr/fr/ev/748477/1954929/le-nouvel-an-au-hublot-la-la-land",
       "source": "Ville du Croisic",
       "source_key": "croisic"
+    },
+    {
+      "title": "Marché de Noël des artisans et commerçants",
+      "place": "Le Pouliguen",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "date_label": "31/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/marche-de-noel-des-artisans-et-commercants-le-pouliguen-fr-6916564/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
     },
     {
       "title": "Nouvel an",
