@@ -1,38 +1,211 @@
 {
   "source": "maree.info Pornichet / fallback Ville de Pornichet",
-  "updated": "2026-12-31T18:12:36.810976+01:00",
+  "updated": "2027-01-01T00:37:48.154379+01:00",
   "next": [
-    {
-      "type": "PM",
-      "date": "2026-12-31",
-      "time": "22:52",
-      "coefficient": 59
-    },
     {
       "type": "BM",
       "date": "2027-01-01",
-      "time": "05:14",
-      "coefficient": 51
+      "time": "05:11",
+      "height": 2.01,
+      "coefficient": 47
+    },
+    {
+      "type": "PM",
+      "date": "2027-01-01",
+      "time": "11:09",
+      "height": 4.37,
+      "coefficient": 47
     }
   ],
   "week": [
     {
+      "type": "BM",
+      "date": "2027-01-01",
+      "time": "05:11",
+      "height": 2.01,
+      "coefficient": 47
+    },
+    {
       "type": "PM",
-      "date": "2026-12-31",
-      "time": "22:52",
-      "coefficient": 59
+      "date": "2027-01-01",
+      "time": "11:09",
+      "height": 4.37,
+      "coefficient": 47
     },
     {
       "type": "BM",
       "date": "2027-01-01",
-      "time": "05:14",
-      "coefficient": 51
+      "time": "17:52",
+      "height": 2.09,
+      "coefficient": 47
     },
     {
       "type": "PM",
-      "date": "2027-01-01",
-      "time": "11:20",
-      "coefficient": 51
+      "date": "2027-01-02",
+      "time": "00:22",
+      "height": 4.28,
+      "coefficient": 45
+    },
+    {
+      "type": "BM",
+      "date": "2027-01-02",
+      "time": "06:17",
+      "height": 2.14,
+      "coefficient": 45
+    },
+    {
+      "type": "PM",
+      "date": "2027-01-02",
+      "time": "13:05",
+      "height": 4.31,
+      "coefficient": 44
+    },
+    {
+      "type": "BM",
+      "date": "2027-01-02",
+      "time": "18:57",
+      "height": 2.16,
+      "coefficient": 44
+    },
+    {
+      "type": "PM",
+      "date": "2027-01-03",
+      "time": "01:26",
+      "height": 4.37,
+      "coefficient": 45
+    },
+    {
+      "type": "BM",
+      "date": "2027-01-03",
+      "time": "07:22",
+      "height": 2.15,
+      "coefficient": 45
+    },
+    {
+      "type": "PM",
+      "date": "2027-01-03",
+      "time": "14:07",
+      "height": 4.37,
+      "coefficient": 46
+    },
+    {
+      "type": "BM",
+      "date": "2027-01-03",
+      "time": "19:58",
+      "height": 2.1,
+      "coefficient": 46
+    },
+    {
+      "type": "PM",
+      "date": "2027-01-04",
+      "time": "02:14",
+      "height": 4.53,
+      "coefficient": 49
+    },
+    {
+      "type": "BM",
+      "date": "2027-01-04",
+      "time": "08:23",
+      "height": 2.07,
+      "coefficient": 49
+    },
+    {
+      "type": "PM",
+      "date": "2027-01-04",
+      "time": "14:54",
+      "height": 4.49,
+      "coefficient": 52
+    },
+    {
+      "type": "BM",
+      "date": "2027-01-04",
+      "time": "20:51",
+      "height": 1.98,
+      "coefficient": 52
+    },
+    {
+      "type": "PM",
+      "date": "2027-01-05",
+      "time": "02:55",
+      "height": 4.72,
+      "coefficient": 55
+    },
+    {
+      "type": "BM",
+      "date": "2027-01-05",
+      "time": "09:15",
+      "height": 1.94,
+      "coefficient": 55
+    },
+    {
+      "type": "PM",
+      "date": "2027-01-05",
+      "time": "15:32",
+      "height": 4.64,
+      "coefficient": 59
+    },
+    {
+      "type": "BM",
+      "date": "2027-01-05",
+      "time": "21:36",
+      "height": 1.84,
+      "coefficient": 59
+    },
+    {
+      "type": "PM",
+      "date": "2027-01-06",
+      "time": "03:34",
+      "height": 4.9,
+      "coefficient": 62
+    },
+    {
+      "type": "BM",
+      "date": "2027-01-06",
+      "time": "09:59",
+      "height": 1.78,
+      "coefficient": 62
+    },
+    {
+      "type": "PM",
+      "date": "2027-01-06",
+      "time": "16:07",
+      "height": 4.77,
+      "coefficient": 65
+    },
+    {
+      "type": "BM",
+      "date": "2027-01-06",
+      "time": "22:15",
+      "height": 1.71,
+      "coefficient": 65
+    },
+    {
+      "type": "PM",
+      "date": "2027-01-07",
+      "time": "04:09",
+      "height": 5.04,
+      "coefficient": 68
+    },
+    {
+      "type": "BM",
+      "date": "2027-01-07",
+      "time": "10:38",
+      "height": 1.63,
+      "coefficient": 68
+    },
+    {
+      "type": "PM",
+      "date": "2027-01-07",
+      "time": "16:38",
+      "height": 4.88,
+      "coefficient": 70
+    },
+    {
+      "type": "BM",
+      "date": "2027-01-07",
+      "time": "22:52",
+      "height": 1.61,
+      "coefficient": 70
     }
   ]
 }

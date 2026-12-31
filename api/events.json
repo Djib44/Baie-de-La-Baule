@@ -1,8 +1,8 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-31T18:12:24.932811+01:00",
-  "coverage_start": "2026-12-31",
-  "coverage_end": "2027-03-31",
+  "updated": "2027-01-01T00:37:33.263432+01:00",
+  "coverage_start": "2027-01-01",
+  "coverage_end": "2027-04-01",
   "sources": [
     {
       "name": "Ville du Croisic",
@@ -14,13 +14,7 @@
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
-      "count": 38
-    },
-    {
-      "name": "Office de tourisme — billetterie",
-      "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
-      "status": "ok",
-      "count": 15
+      "count": 35
     },
     {
       "name": "Ville du Pouliguen",
@@ -29,103 +23,19 @@
       "count": 6
     },
     {
+      "name": "Office de tourisme — billetterie",
+      "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
+      "status": "ok",
+      "count": 15
+    },
+    {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 26
+      "count": 2
     }
   ],
   "events": [
-    {
-      "title": "Fest-Noz de la Saint-Sylvestre",
-      "place": "Assérac",
-      "date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "date_label": "31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/fest-noz-de-la-saint-sylvestre-asserac-fr-6937528/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Enquête - Mystère à la Porte Saint-Michel",
-      "place": "Guérande",
-      "date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "date_label": "Du 01/01/2026 au 31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/enquete-mystere-a-la-porte-saint-michel-guerande-fr-6350072/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Visite jeu La chasse au trésor en autonomie",
-      "place": "Guérande",
-      "date": "2026-01-02",
-      "end_date": "2026-12-31",
-      "date_label": "Du 02/01/2026 au 31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/visite-jeu-la-chasse-au-tresor-en-autonomie-guerande-fr-6263383/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Jeu de piste numérique Baludik - Herbignac",
-      "place": "Herbignac",
-      "date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "date_label": "Du 01/01/2026 au 31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/jeu-de-piste-numerique-baludik-herbignac-herbignac-fr-6030066/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Découverte insolite avec les habitants",
-      "place": "La Baule-Escoublac",
-      "date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "date_label": "Du 01/01/2026 au 31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/decouverte-insolite-avec-les-habitants-la-baule-escoublac-fr-6075628/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Menu du Réveillon de la Saint Sylvestre au Ruban Bleu",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "date_label": "31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/menu-du-reveillon-de-la-saint-sylvestre-au-ruban-bleu-la-baule-escoublac-fr-6110826/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Réveillon de la Saint-Sylvestre des Kids",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "date_label": "31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/reveillon-de-la-saint-sylvestre-des-kids-la-baule-escoublac-fr-6928827/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Stage de natation - Vacances de Noel",
-      "place": "La Baule-Escoublac",
-      "date": "2026-12-21",
-      "end_date": "2026-12-31",
-      "date_label": "Du 21/12/2026 au 31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/stage-de-natation-vacances-de-noel-la-baule-escoublac-fr-6970892/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Tea Time à la Table du Saint-Christophe",
-      "place": "La Baule-Escoublac",
-      "date": "2026-09-03",
-      "end_date": "2026-12-31",
-      "date_label": "Du 03/09/2026 au 31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/tea-time-a-la-table-du-saint-christophe-la-baule-escoublac-fr-6565840/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
     {
       "title": "Water Ball",
       "place": "La Baule-Escoublac",
@@ -133,16 +43,6 @@
       "end_date": "2027-01-03",
       "date_label": "Du 19/12/2026 au 03/01/2027",
       "url": "https://www.labaule-guerande.com/offres/water-ball-la-baule-escoublac-fr-6970893/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Exposition Anne Régine Beaumont",
-      "place": "La Turballe",
-      "date": "2026-12-08",
-      "end_date": "2026-12-31",
-      "date_label": "Du 08/12/2026 au 31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/exposition-anne-regine-beaumont-la-turballe-fr-6952568/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -157,56 +57,6 @@
       "source_key": "croisic"
     },
     {
-      "title": "Exposition - Trains miniatures",
-      "place": "Le Croisic",
-      "date": "2026-12-24",
-      "end_date": "2026-12-31",
-      "date_label": "Du 24/12/2026 au 31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/exposition-trains-miniatures-le-croisic-fr-6928832/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Le nouvel an au Hublot - La La Land",
-      "place": "Le Croisic",
-      "date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "date_label": "31/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1954929/le-nouvel-an-au-hublot-la-la-land",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
-      "title": "Fééries Pouliguennaises",
-      "place": "Le Pouliguen",
-      "date": "2026-12-11",
-      "end_date": "2026-12-31",
-      "date_label": "Du 11/12/2026 au 31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/feeries-pouliguennaises-le-pouliguen-fr-6916545/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Marché de Noël des artisans et commerçants",
-      "place": "Le Pouliguen",
-      "date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "date_label": "31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/marche-de-noel-des-artisans-et-commercants-le-pouliguen-fr-6916564/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Réveillon de la Saint-Sylvestre au Café de la Plage",
-      "place": "Le Pouliguen",
-      "date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "date_label": "31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/reveillon-de-la-saint-sylvestre-au-cafe-de-la-plage-le-pouliguen-fr-6952570/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Marche Bien-Être",
       "place": "Mesquer",
       "date": "2026-12-15",
@@ -217,46 +67,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Nos suggestions pour les fêtes à emporter",
-      "place": "Mesquer",
-      "date": "2026-12-24",
-      "end_date": "2026-12-31",
-      "date_label": "Du 24/12/2026 au 31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/nos-suggestions-pour-les-fetes-a-emporter-mesquer-fr-6137301/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Exposition permanente \"Jean-Paul Belmondo\"",
-      "place": "Piriac-sur-Mer",
-      "date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "date_label": "Du 01/01/2026 au 31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/exposition-permanente-jean-paul-belmondo-piriac-sur-mer-fr-6500516/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Menu de fêtes au restaurant La Plage - COMPLET",
-      "place": "Piriac-sur-Mer",
-      "date": "2026-12-04",
-      "end_date": "2026-12-31",
-      "date_label": "Du 04/12/2026 au 31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/menu-de-fetes-au-restaurant-la-plage-complet-piriac-sur-mer-fr-6157678/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Exposition d'Alex W. Inker",
-      "place": "Pornichet",
-      "date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "date_label": "Du 01/12 au 31/12/2026 le mardi et mercredi de 10h à 12h30 et de 15h30 à 18h. Le jeudi de 10h à 14h. Le vendredi de 10h à 12h30 et de 15h30 à 19h. Le samedi de 10h à 12h30 et de 15h30 à 18h.",
-      "url": "https://www.pornichet.fr/agenda/exposition-dalex-w-inker",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
       "title": "Exposition de Cendreen Mo",
       "place": "Pornichet",
       "date": "2026-12-01",
@@ -265,86 +75,6 @@
       "url": "https://www.pornichet.fr/agenda/exposition-de-cendreen-mo",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
-    },
-    {
-      "title": "Nouvel an",
-      "place": "Pornichet",
-      "date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "date_label": "Jeudi 31 décembre 2026, à partir de 19h.",
-      "url": "https://www.pornichet.fr/agenda/nouvel",
-      "source": "Pornichet Tourisme",
-      "source_key": "pornichet"
-    },
-    {
-      "title": "Puzzle Participatif",
-      "place": "Pénestin",
-      "date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "date_label": "Du 01/01/2026 au 31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/puzzle-participatif-penestin-fr-6761725/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Jeu de piste numérique Baludik - Saint-Lyphard",
-      "place": "Saint-Lyphard",
-      "date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "date_label": "Du 01/01/2026 au 31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/jeu-de-piste-numerique-baludik-saint-lyphard-saint-lyphard-fr-6030058/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Jeu de piste numérique Baludik à Kerhinet",
-      "place": "Saint-Lyphard",
-      "date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "date_label": "Du 01/01/2026 au 31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/jeu-de-piste-numerique-baludik-a-kerhinet-saint-lyphard-fr-6030340/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Parcours Permanent d'Orientation (PPO) au Lac de Saint-Lyphard",
-      "place": "Saint-Lyphard",
-      "date": "2026-01-01",
-      "end_date": "2026-12-31",
-      "date_label": "Du 01/01/2026 au 31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/parcours-permanent-dorientation-ppo-au-lac-de-saint-lyphard-saint-lyphard-fr-6190944/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Vos menus de fêtes à emporter à l'Auberge de Kerhinet",
-      "place": "Saint-Lyphard",
-      "date": "2026-12-15",
-      "end_date": "2026-12-31",
-      "date_label": "Du 15/12/2026 au 31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/vos-menus-de-fetes-a-emporter-a-lauberge-de-kerhinet-saint-lyphard-fr-6121981/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Votre réveillon de la St Sylvestre à l'Auberge \"Les Canailles du Marais\"",
-      "place": "Saint-Lyphard",
-      "date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "date_label": "31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/votre-reveillon-de-la-st-sylvestre-a-lauberge-les-canailles-du-marais-saint-lyphard-fr-6081103/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Votre soirée de la St Sylvestre au restaurant \"Les Krapados\"",
-      "place": "Saint-Lyphard",
-      "date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "date_label": "31/12/2026",
-      "url": "https://www.labaule-guerande.com/offres/votre-soiree-de-la-st-sylvestre-au-restaurant-les-krapados-saint-lyphard-fr-6090057/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
     },
     {
       "title": "Pellgent – Pêr-Vari Kervarec en concert",
@@ -605,6 +335,16 @@
       "url": "https://www.pornichet.fr/agenda/courses-de-galop",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
+    },
+    {
+      "title": "COMPLET - The Loop",
+      "place": "Le Croisic",
+      "date": "2027-02-05",
+      "end_date": "2027-02-05",
+      "date_label": "05/02/2027",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1958413/complet-the-loop",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
     },
     {
       "title": "Courses de galop",
