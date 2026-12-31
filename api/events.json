@@ -1,6 +1,6 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-31T00:38:56.308521+01:00",
+  "updated": "2026-12-31T07:22:30.894842+01:00",
   "coverage_start": "2026-12-31",
   "coverage_end": "2027-03-31",
   "sources": [
@@ -17,16 +17,16 @@
       "count": 39
     },
     {
-      "name": "Office de tourisme — billetterie",
-      "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
-      "status": "ok",
-      "count": 15
-    },
-    {
       "name": "Ville du Pouliguen",
       "url": "https://www.lepouliguen.fr/evenements/",
       "status": "ok",
       "count": 6
+    },
+    {
+      "name": "Office de tourisme — billetterie",
+      "url": "https://reservation.labaule-guerande.com/spectacles-et-concerts.html",
+      "status": "ok",
+      "count": 15
     },
     {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
@@ -143,26 +143,6 @@
       "end_date": "2026-12-31",
       "date_label": "31/12/2026",
       "url": "https://www.lecroisic.fr/fr/ev/748477/1954929/le-nouvel-an-au-hublot-la-la-land",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
-      "title": "Les bêtises du lutin farceur",
-      "place": "Le Croisic",
-      "date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "date_label": "Du 01/12/2026 au 31/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1969931/les-betises-du-lutin-farceur",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
-    },
-    {
-      "title": "Trains miniatures",
-      "place": "Le Croisic",
-      "date": "2026-12-24",
-      "end_date": "2026-12-31",
-      "date_label": "Du 24/12/2026 au 31/12/2026",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/2032318/trains-miniatures",
       "source": "Ville du Croisic",
       "source_key": "croisic"
     },
@@ -527,6 +507,16 @@
       "source_key": "pornichet"
     },
     {
+      "title": "Le dieu du carnage",
+      "place": "Le Croisic",
+      "date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "date_label": "31/01/2027",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/2045305/le-dieu-du-carnage-1-1",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
+    },
+    {
       "title": "Avant-première surprise !",
       "place": "Pornichet",
       "date": "2027-02-01",
@@ -535,6 +525,16 @@
       "url": "https://www.pornichet.fr/agenda/avant-premiere-surprise",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
+    },
+    {
+      "title": "Café littéraire",
+      "place": "Le Croisic",
+      "date": "2027-02-02",
+      "end_date": "2027-02-02",
+      "date_label": "02/02/2027",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/247054/cafe-litteraire",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
     },
     {
       "title": "Courses de galop",
