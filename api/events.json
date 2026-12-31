@@ -1,6 +1,6 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2026-12-31T07:22:30.894842+01:00",
+  "updated": "2026-12-31T18:12:24.932811+01:00",
   "coverage_start": "2026-12-31",
   "coverage_end": "2027-03-31",
   "sources": [
@@ -14,13 +14,7 @@
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
-      "count": 39
-    },
-    {
-      "name": "Ville du Pouliguen",
-      "url": "https://www.lepouliguen.fr/evenements/",
-      "status": "ok",
-      "count": 6
+      "count": 38
     },
     {
       "name": "Office de tourisme — billetterie",
@@ -29,13 +23,29 @@
       "count": 15
     },
     {
+      "name": "Ville du Pouliguen",
+      "url": "https://www.lepouliguen.fr/evenements/",
+      "status": "ok",
+      "count": 6
+    },
+    {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 20
+      "count": 26
     }
   ],
   "events": [
+    {
+      "title": "Fest-Noz de la Saint-Sylvestre",
+      "place": "Assérac",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "date_label": "31/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/fest-noz-de-la-saint-sylvestre-asserac-fr-6937528/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
     {
       "title": "Enquête - Mystère à la Porte Saint-Michel",
       "place": "Guérande",
@@ -73,6 +83,26 @@
       "end_date": "2026-12-31",
       "date_label": "Du 01/01/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/decouverte-insolite-avec-les-habitants-la-baule-escoublac-fr-6075628/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Menu du Réveillon de la Saint Sylvestre au Ruban Bleu",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "date_label": "31/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/menu-du-reveillon-de-la-saint-sylvestre-au-ruban-bleu-la-baule-escoublac-fr-6110826/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Réveillon de la Saint-Sylvestre des Kids",
+      "place": "La Baule-Escoublac",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "date_label": "31/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/reveillon-de-la-saint-sylvestre-des-kids-la-baule-escoublac-fr-6928827/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -163,6 +193,16 @@
       "end_date": "2026-12-31",
       "date_label": "31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/marche-de-noel-des-artisans-et-commercants-le-pouliguen-fr-6916564/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Réveillon de la Saint-Sylvestre au Café de la Plage",
+      "place": "Le Pouliguen",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "date_label": "31/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/reveillon-de-la-saint-sylvestre-au-cafe-de-la-plage-le-pouliguen-fr-6952570/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -283,6 +323,26 @@
       "end_date": "2026-12-31",
       "date_label": "Du 15/12/2026 au 31/12/2026",
       "url": "https://www.labaule-guerande.com/offres/vos-menus-de-fetes-a-emporter-a-lauberge-de-kerhinet-saint-lyphard-fr-6121981/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Votre réveillon de la St Sylvestre à l'Auberge \"Les Canailles du Marais\"",
+      "place": "Saint-Lyphard",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "date_label": "31/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/votre-reveillon-de-la-st-sylvestre-a-lauberge-les-canailles-du-marais-saint-lyphard-fr-6081103/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Votre soirée de la St Sylvestre au restaurant \"Les Krapados\"",
+      "place": "Saint-Lyphard",
+      "date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "date_label": "31/12/2026",
+      "url": "https://www.labaule-guerande.com/offres/votre-soiree-de-la-st-sylvestre-au-restaurant-les-krapados-saint-lyphard-fr-6090057/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
