@@ -1,15 +1,9 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2027-01-01T18:25:27.067116+01:00",
-  "coverage_start": "2027-01-01",
-  "coverage_end": "2027-04-01",
+  "updated": "2027-01-02T00:38:08.829732+01:00",
+  "coverage_start": "2027-01-02",
+  "coverage_end": "2027-04-02",
   "sources": [
-    {
-      "name": "Pornichet Tourisme",
-      "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
-      "status": "ok",
-      "count": 35
-    },
     {
       "name": "Ville du Croisic",
       "url": "https://www.lecroisic.fr/fr/",
@@ -17,10 +11,10 @@
       "count": 12
     },
     {
-      "name": "Ville du Pouliguen",
-      "url": "https://www.lepouliguen.fr/evenements/",
+      "name": "Pornichet Tourisme",
+      "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
-      "count": 6
+      "count": 45
     },
     {
       "name": "Office de tourisme — billetterie",
@@ -29,10 +23,16 @@
       "count": 15
     },
     {
+      "name": "Ville du Pouliguen",
+      "url": "https://www.lepouliguen.fr/evenements/",
+      "status": "ok",
+      "count": 6
+    },
+    {
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 14
+      "count": 6
     }
   ],
   "events": [
@@ -47,41 +47,11 @@
       "source_key": "tourism"
     },
     {
-      "title": "Brunch du Nouvel An à la Brasserie du Royal",
-      "place": "La Baule-Escoublac",
-      "date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "date_label": "01/01/2027",
-      "url": "https://www.labaule-guerande.com/offres/brunch-du-nouvel-an-a-la-brasserie-du-royal-la-baule-escoublac-fr-6928837/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Brunch du Nouvel An à la Table du Saint Christophe",
-      "place": "La Baule-Escoublac",
-      "date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "date_label": "01/01/2027",
-      "url": "https://www.labaule-guerande.com/offres/brunch-du-nouvel-an-a-la-table-du-saint-christophe-la-baule-escoublac-fr-6916555/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Brunch du Nouvel an au restaurant SCAPA",
-      "place": "La Baule-Escoublac",
-      "date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "date_label": "01/01/2027",
-      "url": "https://www.labaule-guerande.com/offres/brunch-du-nouvel-an-au-restaurant-scapa-la-baule-escoublac-fr-6970890/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Water Ball",
       "place": "La Baule-Escoublac",
-      "date": "2026-12-19",
+      "date": "2027-01-01",
       "end_date": "2027-01-03",
-      "date_label": "Du 19/12/2026 au 03/01/2027",
+      "date_label": "Du 01/01/2027 au 03/01/2027",
       "url": "https://www.labaule-guerande.com/offres/water-ball-la-baule-escoublac-fr-6970893/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
@@ -127,36 +97,6 @@
       "source_key": "tourism"
     },
     {
-      "title": "Marche Bien-Être",
-      "place": "Mesquer",
-      "date": "2026-12-15",
-      "end_date": "2027-01-26",
-      "date_label": "Du 15/12/2026 au 26/01/2027",
-      "url": "https://www.labaule-guerande.com/offres/marche-bien-etre-mesquer-fr-6030484/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Votre menu du Réveillon de la Saint-Sylvestre et du Nouvel An à la table de La Vieille Forge",
-      "place": "Mesquer",
-      "date": "2026-12-31",
-      "end_date": "2027-01-01",
-      "date_label": "Du 31/12/2026 au 01/01/2027",
-      "url": "https://www.labaule-guerande.com/offres/votre-menu-du-reveillon-de-la-saint-sylvestre-et-du-nouvel-an-a-la-table-de-la-vieille-forge-mesquer-fr-6094442/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Brunch spécial Nouvel An au restaurant La Plage",
-      "place": "Piriac-sur-Mer",
-      "date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "date_label": "01/01/2027",
-      "url": "https://www.labaule-guerande.com/offres/brunch-special-nouvel-an-au-restaurant-la-plage-piriac-sur-mer-fr-6962145/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
       "title": "Exposition de Cendreen Mo",
       "place": "Pornichet",
       "date": "2026-12-01",
@@ -165,36 +105,6 @@
       "url": "https://www.pornichet.fr/agenda/exposition-de-cendreen-mo",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
-    },
-    {
-      "title": "Votre menu pour les fêtes au restaurant La Table de Vic - A emporter",
-      "place": "Pénestin",
-      "date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "date_label": "01/01/2027",
-      "url": "https://www.labaule-guerande.com/offres/votre-menu-pour-les-fetes-au-restaurant-la-table-de-vic-a-emporter-penestin-fr-6956929/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Votre Menu de la St Sylvestre à l'Auberge du Nézil",
-      "place": "Saint-Lyphard",
-      "date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "date_label": "01/01/2027",
-      "url": "https://www.labaule-guerande.com/offres/votre-menu-de-la-st-sylvestre-a-lauberge-du-nezil-saint-lyphard-fr-6112673/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
-    },
-    {
-      "title": "Votre menu de la St Sylvestre à l'Auberge de Kerhinet",
-      "place": "Saint-Lyphard",
-      "date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "date_label": "01/01/2027",
-      "url": "https://www.labaule-guerande.com/offres/votre-menu-de-la-st-sylvestre-a-lauberge-de-kerhinet-saint-lyphard-fr-6121980/",
-      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
-      "source_key": "tourism"
     },
     {
       "title": "Pellgent – Pêr-Vari Kervarec en concert",
@@ -257,12 +167,32 @@
       "source_key": "pornichet"
     },
     {
+      "title": "Marche Bien-Être",
+      "place": "Mesquer",
+      "date": "2027-01-05",
+      "end_date": "2027-01-26",
+      "date_label": "Du 05/01/2027 au 26/01/2027",
+      "url": "https://www.labaule-guerande.com/offres/marche-bien-etre-mesquer-fr-6030484/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Les saisons Hanabi",
       "place": "Pornichet",
       "date": "2027-01-06",
       "end_date": "2027-01-12",
       "date_label": "Du 06/01 au 12/01/2027, tous les jours.",
       "url": "https://www.pornichet.fr/agenda/les-saisons-hanabi",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
+    },
+    {
+      "title": "Concert Alvy Zamé et Fred Drum",
+      "place": "Pornichet",
+      "date": "2027-01-08",
+      "end_date": "2027-01-08",
+      "date_label": "Vendredi 8 janvier 2027.",
+      "url": "https://www.pornichet.fr/agenda/concert-alvy-zame-et-fred-drum",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
     },
@@ -285,6 +215,16 @@
       "url": "https://www.lecroisic.fr/fr/ev/748477/1880855/atelier-creatif-au-coeur-de-l-hiver",
       "source": "Ville du Croisic",
       "source_key": "croisic"
+    },
+    {
+      "title": "Concert de l'Epiphanie",
+      "place": "Pornichet",
+      "date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "date_label": "Dimanche 10 janvier 2027, à partir de 16h.",
+      "url": "https://www.pornichet.fr/agenda/concert-de-lepiphanie",
+      "source": "Pornichet Tourisme",
+      "source_key": "pornichet"
     },
     {
       "title": "Courses de galop",
