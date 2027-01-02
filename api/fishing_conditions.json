@@ -1,12 +1,12 @@
 {
   "source": "Ville de La Baule",
   "url": "https://www.labaule.fr/decouvrir-et-sortir/meteo/",
-  "updated": "2027-01-02T00:38:03.549905+01:00",
+  "updated": "2027-01-02T07:15:55.588277+01:00",
   "date": "2027-01-02",
-  "wind_kmh": 27.2,
-  "gust_kmh": 40.0,
+  "wind_kmh": 25.6,
+  "gust_kmh": 49.3,
   "wind_direction_deg": 311.0,
-  "wave_height": 1.6,
-  "wave_period": 9.9,
-  "wave_direction_deg": 256.0
+  "wave_height": 1.7,
+  "wave_period": 9.6,
+  "wave_direction_deg": 261.0
 }

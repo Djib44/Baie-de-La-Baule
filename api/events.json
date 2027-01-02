@@ -1,6 +1,6 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2027-01-02T00:38:08.829732+01:00",
+  "updated": "2027-01-02T07:16:02.841283+01:00",
   "coverage_start": "2027-01-02",
   "coverage_end": "2027-04-02",
   "sources": [
@@ -65,16 +65,6 @@
       "url": "https://www.labaule-guerande.com/offres/livres-surprises-la-turballe-fr-6877502/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
-    },
-    {
-      "title": "Créneaux Switch Noël",
-      "place": "Le Croisic",
-      "date": "2026-12-22",
-      "end_date": "2027-01-02",
-      "date_label": "Du 22/12/2026 au 02/01/2027",
-      "url": "https://www.lecroisic.fr/fr/ev/748477/1969996/creneaux-switch-noel",
-      "source": "Ville du Croisic",
-      "source_key": "croisic"
     },
     {
       "title": "Créneaux Switch de Noël",
@@ -403,6 +393,16 @@
       "end_date": "2027-02-05",
       "date_label": "05/02/2027",
       "url": "https://www.lecroisic.fr/fr/ev/748477/1958413/complet-the-loop",
+      "source": "Ville du Croisic",
+      "source_key": "croisic"
+    },
+    {
+      "title": "Les clandestines de l'histoire",
+      "place": "Le Croisic",
+      "date": "2027-02-06",
+      "end_date": "2027-03-06",
+      "date_label": "Du 06/02/2027 au 06/03/2027",
+      "url": "https://www.lecroisic.fr/fr/ev/748477/1969840/les-clandestines-de-l-histoire",
       "source": "Ville du Croisic",
       "source_key": "croisic"
     },
