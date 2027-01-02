@@ -1,20 +1,20 @@
 {
   "source": "Agendas officiels de la presqu’île",
-  "updated": "2027-01-02T07:16:02.841283+01:00",
+  "updated": "2027-01-02T14:51:36.265574+01:00",
   "coverage_start": "2027-01-02",
   "coverage_end": "2027-04-02",
   "sources": [
-    {
-      "name": "Ville du Croisic",
-      "url": "https://www.lecroisic.fr/fr/",
-      "status": "ok",
-      "count": 12
-    },
     {
       "name": "Pornichet Tourisme",
       "url": "https://www.pornichet.fr/sejourner/tous-les-evenements-pornichet",
       "status": "ok",
       "count": 45
+    },
+    {
+      "name": "Ville du Croisic",
+      "url": "https://www.lecroisic.fr/fr/",
+      "status": "ok",
+      "count": 12
     },
     {
       "name": "Office de tourisme — billetterie",
@@ -32,7 +32,7 @@
       "name": "Office de tourisme La Baule–Presqu’île de Guérande",
       "url": "https://www.labaule-guerande.com/explorer/agenda/",
       "status": "ok",
-      "count": 6
+      "count": 15
     }
   ],
   "events": [
@@ -43,6 +43,36 @@
       "end_date": "2027-01-03",
       "date_label": "Du 01/01/2027 au 03/01/2027",
       "url": "https://www.labaule-guerande.com/offres/fresque-participative-batz-sur-mer-fr-6950505/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Ouverture de la chapelle de Kervalet",
+      "place": "Batz-sur-Mer",
+      "date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "date_label": "Du 01/01/2027 au 03/01/2027",
+      "url": "https://www.labaule-guerande.com/offres/ouverture-de-la-chapelle-de-kervalet-batz-sur-mer-fr-6963520/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Moment famille",
+      "place": "La Baule-Escoublac",
+      "date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "date_label": "Du 01/01/2027 au 03/01/2027",
+      "url": "https://www.labaule-guerande.com/offres/moment-famille-la-baule-escoublac-fr-6970891/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Noël magique ! Village de Noël magique",
+      "place": "La Baule-Escoublac",
+      "date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "date_label": "Du 01/01/2027 au 03/01/2027",
+      "url": "https://www.labaule-guerande.com/offres/noel-magique-village-de-noel-magique-la-baule-escoublac-fr-6906801/",
       "source": "Office de tourisme La Baule–Presqu’île de Guérande",
       "source_key": "tourism"
     },
@@ -87,6 +117,56 @@
       "source_key": "tourism"
     },
     {
+      "title": "Exposition : Alain Thomas, la symphonie de couleurs",
+      "place": "Le Pouliguen",
+      "date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "date_label": "Du 01/01/2027 au 03/01/2027",
+      "url": "https://www.labaule-guerande.com/offres/exposition-alain-thomas-la-symphonie-de-couleurs-le-pouliguen-fr-6923892/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Loto comité de jumelage franco-allemand",
+      "place": "Le Pouliguen",
+      "date": "2027-01-02",
+      "end_date": "2027-01-02",
+      "date_label": "02/01/2027",
+      "url": "https://www.labaule-guerande.com/offres/loto-comite-de-jumelage-franco-allemand-le-pouliguen-fr-6925075/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Marion Ciceron - Artiste en résidence",
+      "place": "Le Pouliguen",
+      "date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "date_label": "Du 01/01/2027 au 03/01/2027",
+      "url": "https://www.labaule-guerande.com/offres/marion-ciceron-artiste-en-residence-le-pouliguen-fr-6824654/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Desserts glacés maison pour les fêtes de fin d'année",
+      "place": "Piriac-sur-Mer",
+      "date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "date_label": "Du 01/01/2027 au 03/01/2027",
+      "url": "https://www.labaule-guerande.com/offres/desserts-glaces-maison-pour-les-fetes-de-fin-dannee-piriac-sur-mer-fr-6159939/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
+      "title": "Sentier des lutins",
+      "place": "Piriac-sur-Mer",
+      "date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "date_label": "Du 01/01/2027 au 03/01/2027",
+      "url": "https://www.labaule-guerande.com/offres/sentier-des-lutins-piriac-sur-mer-fr-6097980/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
+    },
+    {
       "title": "Exposition de Cendreen Mo",
       "place": "Pornichet",
       "date": "2026-12-01",
@@ -95,6 +175,16 @@
       "url": "https://www.pornichet.fr/agenda/exposition-de-cendreen-mo",
       "source": "Pornichet Tourisme",
       "source_key": "pornichet"
+    },
+    {
+      "title": "Exposition Carnets polaires de Claire Astigarraga",
+      "place": "Pénestin",
+      "date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "date_label": "Du 01/01/2027 au 03/01/2027",
+      "url": "https://www.labaule-guerande.com/offres/exposition-carnets-polaires-de-claire-astigarraga-penestin-fr-6888406/",
+      "source": "Office de tourisme La Baule–Presqu’île de Guérande",
+      "source_key": "tourism"
     },
     {
       "title": "Pellgent – Pêr-Vari Kervarec en concert",
